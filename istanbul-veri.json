@@ -1,72 +1,65 @@
 {
  "schema": 1,
- "updated": "2026-11-29T01:15:00+03:00",
- "updated_text": "29 Kasım 2026, 01:15",
+ "updated": "2026-11-30T07:20:00+03:00",
+ "updated_text": "30 Kasım 2026, 07:20",
  "news": [
   [
-   "Diplomasi",
-   "28 Kas",
-   "Erdoğan ile Tasulas Dolmabahçe'de görüştü",
-   "Cumhurbaşkanı Erdoğan, Fener Rum Patriği Bartholomeos'un daveti üzerine İstanbul'a gelen Yunanistan Cumhurbaşkanı Konstantinos Tasulas'ı Dolmabahçe Çalışma Ofisi'nde kabul etti.",
-   "https://www.hurriyet.com.tr/video/cumhurbaskani-erdogan-yunanistan-cumhurbaskani-konstantinos-tasulasla-istanbulda-bir-araya-geldi-43394550",
-   "Hürriyet"
+   "Ulaşım",
+   "29 Kas",
+   "Fırtına vapur seferlerini aksattı",
+   "Olumsuz hava nedeniyle Şehir Hatları'nın Beykoz–Sarıyer ve Maltepe–Adalar seferleri iptal edildi, bazı hatlarda iskeleler atlandı; İDO ve BUDO da Kadıköy, Kabataş ve Bursa arasındaki onlarca seferini yapamadı.",
+   "https://www.turkiyegazetesi.com.tr/haberler/vapurlar-calisiyor-mu-vapur-seferleri-iptal-mi-29-kasim-ido-budo-sehir-hatlari-iptal-1832437",
+   "Türkiye Gazetesi"
   ],
   [
    "Hava",
-   "27 Kas",
-   "Pazardan itibaren sert soğuma ve kuzeyli rüzgâr",
-   "Balkanlar ve Karadeniz üzerinden gelen soğuk hava pazar gününden itibaren etkili oluyor. AKOM, sıcaklıkta 8–10 derecelik ani düşüş ve 40–70 km/sa kuzeyli rüzgâr bekliyor.",
-   "https://www.hurriyet.com.tr/gundem/sicakliklar-2-dereceye-kadar-dusecek-istanbula-sibirya-soguklari-uyarisi-akom-ve-meteoroloji-tarih-verdi-saganak-ve-kar-geliyor-43392635",
-   "Hürriyet"
+   "29 Kas",
+   "Sultangazi'de rüzgâr ağacı yola devirdi",
+   "Kuvvetli yağış ve rüzgârla 50. Yıl Mahallesi'nde devrilen ağaç caddeyi trafiğe kapattı; ekipler ağacı kesip kaldırdıktan sonra yol yeniden açıldı, yaralanan olmadı.",
+   "https://www.ahaber.com.tr/yasam/2026/11/29/sultangazide-firtina-agaci-devirdi-cadde-trafige-kapandi",
+   "A Haber"
+  ],
+  [
+   "Eğitim",
+   "29 Kas",
+   "Okullar 30 Kasım'da açık",
+   "Valilik pazar akşamına kadar okulların tatil edildiğine dair bir açıklama yapmadı; yağmur, yüksek kesimlerde karla karışık yağmur ve 40–60 km/sa kuzeyli rüzgâr beklentisine rağmen dersler normal programda.",
+   "https://www.gzt.com/gundem/istanbulda-yarin-okullar-tatil-mi-30-kasim-istanbul-kar-bekleniyor-mu-istanbulda-yarin-okullar-var-mi-yok-mu-4284228",
+   "GZT"
+  ],
+  [
+   "Hava",
+   "28 Kas",
+   "Valilikten kuvvetli yağış ve fırtına uyarısı",
+   "İstanbul Valiliği, Meteoroloji verilerine dayanarak Karadeniz kıyısındaki ilçelerde kuvvetli sağanak ve 1 Aralık Salı öğlesine kadar 70–90 km/sa'e ulaşabilecek kuzeyli fırtına uyarısı yaptı; sel ve ulaşım aksamalarına karşı dikkat istendi.",
+   "https://www.cnnturk.com/turkiye/son-dakika-istanbul-icin-kuvvetli-yagis-uyarisi-3499150",
+   "CNN Türk"
   ],
   [
    "Yargı",
    "28 Kas",
-   "Zeytinburnu bombalı kargo davasında karar",
-   "Çin Konsolosluğu etiketli paketin bir sitenin danışmasında patlamasıyla ilgili davada sanık Muhammet Kartal'a toplam 16 yıl 8 ay hapis cezası verildi; iki sanık beraat etti.",
-   "https://www.hurriyet.com.tr/video/zeytinburnunda-bombali-kargo-paketi-davasinda-16-yil-8-ay-hapis-cezasi-43394443",
-   "Hürriyet"
+   "X altyapısına siber saldırı soruşturmasında 4 gözaltı kararı",
+   "İstanbul Cumhuriyet Başsavcılığı, X Corp.'un şikâyeti üzerine Türkiye'den kurulan sistemlerle şirketin altyapısına saldırıp çok sayıda hesabı ele geçirdiği iddia edilen 4 şüpheli hakkında gözaltı kararı verdi.",
+   "https://www.cnnturk.com/turkiye/istanbulda-siber-saldiri-sorusturmasi-trumpin-kabine-uyeleri-de-hedefteydi-4-gozalti-3499030",
+   "CNN Türk"
   ],
   [
-   "Asayiş",
+   "Spor",
    "28 Kas",
-   "Başakşehir'de 150 milyon liralık altın çantası çalındı",
-   "Bir kadının komşusuna emanet ettiği, yaklaşık 150 milyon lira değerinde külçe altın bulunan çantanın çalınmasıyla ilgili 6 şüpheli gözaltına alındı; çanta adli makamlara teslim edildi.",
-   "https://www.hurriyet.com.tr/video/basaksehirde-150-milyon-lira-degerinde-altinin-oldugu-canta-calindi-43394158",
-   "Hürriyet"
-  ],
-  [
-   "Asayiş",
-   "28 Kas",
-   "Fatih'te 196 sahte pasaport ele geçirildi",
-   "Hırka-i Şerif Mahallesi'ndeki bir evde yapılan aramada 196 sahte pasaport, 30 sahte kimlik ve uyuşturucu hap bulundu; bir yabancı uyruklu gözaltına alındı.",
-   "https://www.hurriyet.com.tr/gundem/istanbulda-operasyon-sahte-196-pasaport-ve-30-kimlik-ele-gecirildi-1-gozalti-43394057",
-   "Hürriyet"
-  ],
-  [
-   "Yargı",
-   "27 Kas",
-   "Kağıthane'deki çocuk ölümleri dosyası yeniden açıldı",
-   "Aynı apartmanda 2004–2005'te ölen üç küçük çocuğa ilişkin dosyalar yeniden incelendi; biri kasten öldürme, altısı delil karartma şüphesiyle 7 kişi gözaltına alındı.",
-   "https://www.hurriyet.com.tr/gundem/ayni-apartmandaki-3-cocugun-supheli-olumu-korkunc-olay-yillar-sonra-aydinliga-kavustu-7-kisi-gozaltinda-43392758",
-   "Hürriyet"
+   "Avrupa Oyunları'na 200 gün kala Galata Kulesi'nde ışık gösterisi",
+   "16–27 Haziran 2027'de İstanbul'da yapılacak Avrupa Oyunları için Galata Kulesi'ne branş görüntüleri ve animasyonlar yansıtıldı.",
+   "https://www.cnnturk.com/spor/2027-avrupa-oyunlarina-200-gun-kala-galata-kulesinde-ozel-isik-gosterisi-3499209",
+   "CNN Türk"
   ]
  ],
  "culture": {
-  "lede": "29 Kasım–6 Aralık programı ve önümüzdeki haftalardaki büyük konserler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "30 Kasım–6 Aralık programı ve önümüzdeki haftalardaki büyük konserler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
    [
     "Hafta",
     "boyu",
     "Fındıkkıran",
     "İBB Şehir Tiyatroları · Harbiye Muhsin Ertuğrul",
-    "Çocuk"
-   ],
-   [
-    "Paz",
-    "29 Kas",
-    "Sevdalı Bulut",
-    "Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
     "Çocuk"
    ],
    [
@@ -102,6 +95,13 @@
     "kadar",
     "İşi Olmayan Giremez",
     "Emek ve fabrika hafızası üzerine grup sergisi · Salt Galata, Bankalar Cad. 11",
+    "Salt Galata"
+   ],
+   [
+    "14 Şub'a",
+    "kadar",
+    "Arşivden çıktı: Türkiye'de Sanayi Mimarlığı",
+    "Sergi · Salt Galata · ücretsiz",
     "Salt Galata"
    ],
    [
@@ -319,7 +319,7 @@
   ]
  },
  "pharmacies": {
-  "lede": "29 Kasım Pazar akşamından 30 Kasım Pazartesi sabahına kadar geçerli. Bu nöbetin listeleri derleme saatinde kaynakta henüz yayımlanmamıştı; ilçeni seçip güncel nöbetçileri kaynaktan aç.",
+  "lede": "30 Kasım Pazartesi akşamından 1 Aralık Salı sabahına kadar geçerli. Bu nöbetin listeleri henüz yayımlanmadı; ilçeni seçip güncel nöbetçileri Eczacı Odası sayfasından aç.",
   "districts": {}
  }
 }
