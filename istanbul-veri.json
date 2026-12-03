@@ -1,66 +1,87 @@
 {
  "schema": 1,
- "updated": "2026-12-02T07:32:00+03:00",
- "updated_text": "2 Aralık 2026, 07:32",
+ "updated": "2026-12-03T07:26:00+03:00",
+ "updated_text": "3 Aralık 2026, 07:26",
  "news": [
   [
-   "Hava",
+   "Eğitim",
    "2 Ara",
-   "AKOM'dan 7 ilçeye kar ve karla karışık yağmur uyarısı",
-   "İBB AKOM; Silivri, Çatalca, Arnavutköy, Eyüpsultan, Sarıyer, Beykoz ve Şile'de karla karışık yağmur, yüksek kesimlerde kar bekliyor. Valilik sarı kodlu uyarı yaptı; yağışın Perşembe saat 10.00'a kadar sürmesi, poyrazın 30–65 km/sa esmesi öngörülüyor.",
-   "https://www.memurlar.net/haber/1185867/istanbul-da-kar-alarmi-7-ilce-icin-kritik-uyari.html",
-   "Memurlar.net (AA)"
-  ],
-  [
-   "Kültür",
-   "2 Ara",
-   "Şehir Tiyatroları Aralık'ta 7 sahnede 34 oyun sahneliyor",
-   "Program Harbiye'de \"Gözlerimi Kaparım Vazifemi Yaparım\" (2–5 Aralık) ile açılıyor; Tecer'in \"Köşebaşı\", Miller'ın \"Cadı Kazanı\" ve yeni oyun \"İstila!\" de ay içinde sahnede. Biletler resmi site ve biletinial'da.",
-   "https://www.haberturk.com/kultur-sanat/ibb-sehir-tiyatrolari-nda-aralik-ta-34-oyun-var-3931060",
-   "Habertürk"
+   "Okullar 3 Aralık'ta açık",
+   "Valilik Perşembe için tatil kararı açıklamadı; tüm kademelerde dersler normal sürüyor. Çatalca, Silivri ve Arnavutköy'ün yüksek kesimleri için karla karışık yağmur ve kar uyarısı bulunuyor; olası değişiklikler resmi kanallardan duyurulacak.",
+   "https://www.milligazete.com.tr/istanbul-kar-tatili-son-dakika-3-aralik-2026-okullar-acik-mi-hangi-ilcelerde-kar-bekleniyor-tatil-karari-var-mi-valil",
+   "Milli Gazete"
   ],
   [
    "Hava",
-   "1 Ara",
-   "Mevsimin ilk karı Aydos'a düştü",
-   "Kartal ve Sancaktepe yakınındaki yüksek kesim Aydos'ta kar yağışı görüntülendi. Haberde, kentin genelinde kar örtüsü oluşmadığı, yağışın yüksek bölgelerle sınırlı kaldığı vurgulanıyor.",
-   "https://www.cumhuriyet.com.tr/yasam/istanbul-a-kar-mi-yagdi-1-aralik-2026-istanbul-un-ilk-kari-hangi-ilcelere-yagdi-2561129",
+   "2 Ara",
+   "AKOM: Hafta sonundan sonra karla karışık yağmur, sıcaklık 0°'ye iniyor",
+   "AKOM'un haftalık tahminine göre Perşembe çok bulutlu ve hafif yağmurlu, 5–9°. Cuma ve Cumartesi 4–8° ve yağmurlu; 7–8 Aralık'ta karla karışık yağmur ve 0°'ye inen sıcaklık bekleniyor. Poyraz zaman zaman 30–65 km/sa esecek.",
+   "https://www.cumhuriyet.com.tr/turkiye/akom-dan-istanbul-a-firtina-ve-kar-uyarisi-sicaklik-0-dereceye-inecek-2561250",
    "Cumhuriyet"
   ],
   [
-   "Ulaşım",
-   "1 Ara",
-   "Rüzgâr vapur seferlerini yine aksattı",
-   "Şehir Hatları Büyükada–Sedef Adası seferlerini iptal etti; Emirgan, Kuzguncuk ve Moda iskelelerine bazı hatlarda uğranmadı. Meteoroloji Marmara'da 90 km/sa'e varan rüzgâr ve 3,5 metrelik dalga uyarısı yapmıştı.",
-   "https://anlatilaninotesi.com.tr/20261201/karsiya-gececekler-dikkat-istanbulda-iptal-edilen-vapur-seferleri-aciklandi-1110711418.html",
-   "Sputnik Türkiye"
-  ],
-  [
    "Su",
-   "1 Ara",
-   "Barajlarda doluluk %66,8",
-   "İSKİ verilerine göre İstanbul barajlarının ortalama doluluğu %66,8. Istrancalar (%97,8) ve Darlık (%96,7) neredeyse dolu, Pabuçdere (%20,6) ve Kazandere (%37,5) en düşük seviyede.",
-   "https://cnnturk.com/turkiye/baraj-doluluk-oranlari-1-aralik-istanbul-ankara-izmir-ve-bursa-barajlarinda-son-durum-ne-iste-guncel-veriler-3500213",
+   "2 Ara",
+   "Baraj doluluğu %68,96 ile son 10 yılın zirvesinde",
+   "İSKİ verilerine göre İstanbul barajlarının doluluğu bir günde %2'den fazla artarak %68,96'ya çıktı; bu, son 10 yılda bu tarihteki en yüksek seviye. Geçen yıl aynı gün oran yaklaşık %18'di.",
+   "https://cnnturk.com/turkiye/iski-baraj-doluluk-oranlari-2-aralik-2026-istanbul-barajlarinda-son-durum-ne-iski-verilerine-gore-istanbulda-su-seviyesi-rekor-kirdi-3500475",
    "CNN Türk"
   ],
   [
-   "Eğitim",
-   "1 Ara",
-   "Okullar 2 Aralık'ta açık",
-   "Valilik Çarşamba için tatil kararı açıklamadı; kent genelinde yağışın çoğunlukla yağmur olarak geçmesi bekleniyor. Üniversiteler için de genel bir ara verilmedi.",
-   "https://www.sabah.com.tr/yasam/yarin-istanbulda-okullar-tatil-mi-gozler-2-aralik-valilik-aciklamasinda-balkanlardan-soguk-hava-geliyor-7713294",
-   "Sabah"
+   "Ulaşım",
+   "2 Ara",
+   "Vapur seferlerinde iptaller; 3 Aralık için yeni karar yok",
+   "Kuvvetli rüzgâr ve yağış nedeniyle Büyükada–Sedef Adası seferleri ve Boğaz turları iptal edildi, Kuzguncuk, Moda ve Emirgan'a bazı hatlarda uğranmadı, 12 BUDO seferi yapılmadı. Perşembe için yeni iptal duyurulmadı.",
+   "https://www.milligazete.com.tr/3-aralik-vapur-seferleri-iptal-mi-var-mi-istanbulda-adalar-vapuru-calisiyor-mu-hangi-seferler-yapilmayacak",
+   "Milli Gazete"
+  ],
+  [
+   "Trafik",
+   "2 Ara",
+   "Sarı kodlu uyarı ve yağmur trafiği kilitledi",
+   "Meteorolojinin sarı kodlu uyarısı altında kent sabah yağmurla uyandı; İBB yoğunluk haritasında trafik erken saatlerde %75'e ulaştı, E-5'te uzun kuyruklar oluştu. Marmara için 60–80 km/sa, hamlelerde 90 km/sa rüzgâr uyarısı var.",
+   "https://www.hurriyet.com.tr/gundem/live-dondurucu-soguk-etkisini-artiriyor-istanbul-dahil-19-ilde-alarm-meteoroloji-saat-verdi-kar-saganak-yagis-ve-firtina-bazi-il-ve-43398035",
+   "Hürriyet"
+  ],
+  [
+   "Enerji",
+   "3 Ara",
+   "Birçok ilçede planlı elektrik kesintisi",
+   "BEDAŞ ve AYEDAŞ bugün Arnavutköy, Avcılar, Sarıyer, Kadıköy, Kartal ve Ümraniye'nin bazı mahallelerinde, çoğunlukla 09.00–17.30 arasında planlı kesinti yapacak. Saatler değişebilir; güncel bilgi ALO 186'da.",
+   "https://mansethaber.com/haber/3-aralik-2026-elektrik-kesintisi-hangi-ilcelerde",
+   "Manşet Haber"
   ]
  ],
  "culture": {
-  "lede": "2–6 Aralık programı ve önümüzdeki haftalardaki büyük konserler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "3–6 Aralık programı ve önümüzdeki haftalardaki büyük konserler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
    [
-    "Hafta",
-    "boyu",
-    "Fındıkkıran",
-    "İBB Şehir Tiyatroları · Harbiye Muhsin Ertuğrul",
-    "Çocuk"
+    "3–6",
+    "Ara",
+    "7. IAAF İstanbul Sanat Fuarı",
+    "Lütfi Kırdar Kongre Merkezi · genel ziyaret 3–6 Aralık",
+    "Fuar"
+   ],
+   [
+    "Cum",
+    "4 Ara",
+    "DakhaBrakha",
+    "Konser · Fiba Salon İKSV",
+    "Konser"
+   ],
+   [
+    "Cum",
+    "4 Ara",
+    "Carmina Burana",
+    "İstanbul Devlet Senfoni Orkestrası · AKM",
+    "Konser"
+   ],
+   [
+    "Cmt",
+    "5 Ara",
+    "Romeo ve Juliet",
+    "İstanbul Devlet Opera ve Balesi · AKM",
+    "Bale"
    ],
    [
     "2–5",
@@ -70,11 +91,25 @@
     "Tiyatro"
    ],
    [
-    "3 Ara'ya",
-    "kadar",
-    "30. İstanbul Tiyatro Festivali",
-    "İKSV · Alan Kadıköy ve kentin farklı sahneleri",
-    "Festival"
+    "2–5",
+    "Ara",
+    "Yenilmez",
+    "İBB Şehir Tiyatroları · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+    "Müze Gazhane"
+   ],
+   [
+    "2–5",
+    "Ara",
+    "Gidion'un Düğümü",
+    "İBB Şehir Tiyatroları · Müze Gazhane Meydan Sahne",
+    "Müze Gazhane"
+   ],
+   [
+    "Paz",
+    "6 Ara",
+    "İstanbul Şiirle Buluşuyor: Birdenbire Orhan Veli",
+    "Şiir programı · Müze Gazhane Meydan Sahne",
+    "Müze Gazhane"
    ],
    [
     "Cmt",
@@ -127,11 +162,6 @@
    ]
   ],
   "upcoming": [
-   [
-    "2026-12-02",
-    "Şebnem Ferah",
-    "Volkswagen Arena"
-   ],
    [
     "2026-12-04",
     "Jan Garbarek",
@@ -195,7 +225,7 @@
   ]
  },
  "cinema": {
-  "lede": "Bu hafta (27 Kasım Cuma) vizyona giren filmler turuncu çizgiyle, son üç haftada girip hâlâ gösterimde olabilecekler gri çizgiyle.",
+  "lede": "Bu hafta (27 Kasım Cuma, Hopeu 2 Aralık) vizyona giren filmler turuncu çizgiyle, son üç haftada girip hâlâ gösterimde olabilecekler gri çizgiyle.",
   "films": [
    [
     1,
@@ -217,6 +247,13 @@
     "Alphan Eşeli",
     "Dram, gerilim · Hazar Ergüçlü, Güven Kıraç",
     "Kadıköy Sineması · 20:30"
+   ],
+   [
+    1,
+    "Hopeu",
+    "Na Hong-jin · 2 Aralık",
+    "Aksiyon, bilimkurgu, gerilim · Hwang Jung-min, Zo In-sung",
+    "Gösterimde"
    ],
    [
     1,
@@ -265,7 +302,7 @@
     "Artakalan",
     "Yeşim Ustaoğlu · 20 Kasım",
     "Dram · Öykü Karayel, Metin Akdülger",
-    "Kadıköy Sineması · 13:40, 18:00, 21:15"
+    "Kadıköy Sineması · 13:40, 18:00, 21:15, 23:30"
    ],
    [
     0,
