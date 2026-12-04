@@ -1,65 +1,65 @@
 {
  "schema": 1,
- "updated": "2026-12-03T07:26:00+03:00",
- "updated_text": "3 Aralık 2026, 07:26",
+ "updated": "2026-12-04T07:35:00+03:00",
+ "updated_text": "4 Aralık 2026, 07:35",
  "news": [
   [
-   "Eğitim",
-   "2 Ara",
-   "Okullar 3 Aralık'ta açık",
-   "Valilik Perşembe için tatil kararı açıklamadı; tüm kademelerde dersler normal sürüyor. Çatalca, Silivri ve Arnavutköy'ün yüksek kesimleri için karla karışık yağmur ve kar uyarısı bulunuyor; olası değişiklikler resmi kanallardan duyurulacak.",
-   "https://www.milligazete.com.tr/istanbul-kar-tatili-son-dakika-3-aralik-2026-okullar-acik-mi-hangi-ilcelerde-kar-bekleniyor-tatil-karari-var-mi-valil",
-   "Milli Gazete"
-  ],
-  [
-   "Hava",
-   "2 Ara",
-   "AKOM: Hafta sonundan sonra karla karışık yağmur, sıcaklık 0°'ye iniyor",
-   "AKOM'un haftalık tahminine göre Perşembe çok bulutlu ve hafif yağmurlu, 5–9°. Cuma ve Cumartesi 4–8° ve yağmurlu; 7–8 Aralık'ta karla karışık yağmur ve 0°'ye inen sıcaklık bekleniyor. Poyraz zaman zaman 30–65 km/sa esecek.",
-   "https://www.cumhuriyet.com.tr/turkiye/akom-dan-istanbul-a-firtina-ve-kar-uyarisi-sicaklik-0-dereceye-inecek-2561250",
+   "Deniz",
+   "3 Ara",
+   "Kilyos'ta karaya oturan gemideki 10 denizci 35 saat sonra kurtarıldı",
+   "Fırtınada sürüklenip 2 Aralık sabahı Kilyos açıklarında karaya oturan 78 metrelik tahıl yüklü Alya Beren'in 10 kişilik mürettebatı, kıyıdan gemiye kurulan halat hattıyla tek tek karaya çıkarıldı. Operasyona 53 personel katıldı; mürettebatın sağlık durumu iyi.",
+   "https://www.cumhuriyet.com.tr/turkiye/35-saat-sonra-gemide-mahsur-kalan-10-murettebat-varagele-sistemiyle-tahliye-edildi-2561736",
    "Cumhuriyet"
   ],
   [
    "Su",
-   "2 Ara",
-   "Baraj doluluğu %68,96 ile son 10 yılın zirvesinde",
-   "İSKİ verilerine göre İstanbul barajlarının doluluğu bir günde %2'den fazla artarak %68,96'ya çıktı; bu, son 10 yılda bu tarihteki en yüksek seviye. Geçen yıl aynı gün oran yaklaşık %18'di.",
-   "https://cnnturk.com/turkiye/iski-baraj-doluluk-oranlari-2-aralik-2026-istanbul-barajlarinda-son-durum-ne-iski-verilerine-gore-istanbulda-su-seviyesi-rekor-kirdi-3500475",
+   "3 Ara",
+   "Baraj doluluğu %71,78'e çıktı",
+   "İSKİ verilerine göre on ana barajın ortalama doluluğu %71,78'e yükseldi. Darlık %99,54 ile tamamen dolmaya yaklaştı, Istrancalar %96,68'de.",
+   "https://www.cumhuriyet.com.tr/turkiye/iski-acikladi-3-aralik-2026-istanbul-baraj-doluluk-oranlari-yuzde-kac-oldu-barajlarda-son-durum-2561552",
+   "Cumhuriyet"
+  ],
+  [
+   "Eğitim",
+   "3 Ara",
+   "Okullar 4 Aralık Cuma günü açık",
+   "İstanbul için Cuma günü kar tatili kararı açıklanmadı; dersler normal sürüyor. Tatil kararları valilikler tarafından duyuruluyor, olası değişiklikler resmi kanallardan takip edilmeli.",
+   "https://www.cnnturk.com/egitim/yarin-okullar-tatil-mi-4-aralik-cuma-4-aralik-hangi-illerde-kar-tatili-var-istanbul-ankara-izmir-kirklareli-edirnede-okullar-tatil-mi-3501092",
    "CNN Türk"
+  ],
+  [
+   "Hava",
+   "3 Ara",
+   "Hafta sonu sağanak, 7–8 Aralık'ta karla karışık yağmur bekleniyor",
+   "AKOM'un haftalık tahminine göre sağanaklar hafta sonu sürecek, Pazar günü sıcaklık daha da düşecek. 7 Aralık'ta 1–4°, 8 Aralık'ta 0–4° ile karla karışık yağmur, yüksek kesimlerde kar ihtimali var; kenti kaplayacak yoğun kar öngörülmüyor.",
+   "https://www.sabah.com.tr/yasam/istanbula-kar-ne-zaman-yagacak-megakent-icin-yeni-tarih-verildi-7714350",
+   "Sabah"
+  ],
+  [
+   "Yargı",
+   "3 Ara",
+   "İBB ihale davasında son tutuklu sanık tahliye edildi",
+   "İBB Basın Yayın ve Halkla İlişkiler Daire Başkanlığı ihalelerine fesat karıştırıldığı iddiasıyla 37 sanığın yargılandığı davada mahkeme, tutuklu sanık Fikri Murat Demir'in tahliyesine karar verdi ve duruşmayı 26 Mart 2027'ye erteledi.",
+   "https://www.milliyet.com.tr/yerel-haberler/istanbul/ibbdeki-ihalelere-fesat-karistirildigi-iddiasi-7713753",
+   "Milliyet"
   ],
   [
    "Ulaşım",
    "2 Ara",
-   "Vapur seferlerinde iptaller; 3 Aralık için yeni karar yok",
-   "Kuvvetli rüzgâr ve yağış nedeniyle Büyükada–Sedef Adası seferleri ve Boğaz turları iptal edildi, Kuzguncuk, Moda ve Emirgan'a bazı hatlarda uğranmadı, 12 BUDO seferi yapılmadı. Perşembe için yeni iptal duyurulmadı.",
-   "https://www.milligazete.com.tr/3-aralik-vapur-seferleri-iptal-mi-var-mi-istanbulda-adalar-vapuru-calisiyor-mu-hangi-seferler-yapilmayacak",
-   "Milli Gazete"
-  ],
-  [
-   "Trafik",
-   "2 Ara",
-   "Sarı kodlu uyarı ve yağmur trafiği kilitledi",
-   "Meteorolojinin sarı kodlu uyarısı altında kent sabah yağmurla uyandı; İBB yoğunluk haritasında trafik erken saatlerde %75'e ulaştı, E-5'te uzun kuyruklar oluştu. Marmara için 60–80 km/sa, hamlelerde 90 km/sa rüzgâr uyarısı var.",
-   "https://www.hurriyet.com.tr/gundem/live-dondurucu-soguk-etkisini-artiriyor-istanbul-dahil-19-ilde-alarm-meteoroloji-saat-verdi-kar-saganak-yagis-ve-firtina-bazi-il-ve-43398035",
-   "Hürriyet"
-  ],
-  [
-   "Enerji",
-   "3 Ara",
-   "Birçok ilçede planlı elektrik kesintisi",
-   "BEDAŞ ve AYEDAŞ bugün Arnavutköy, Avcılar, Sarıyer, Kadıköy, Kartal ve Ümraniye'nin bazı mahallelerinde, çoğunlukla 09.00–17.30 arasında planlı kesinti yapacak. Saatler değişebilir; güncel bilgi ALO 186'da.",
-   "https://mansethaber.com/haber/3-aralik-2026-elektrik-kesintisi-hangi-ilcelerde",
-   "Manşet Haber"
+   "Havaist'ten Beyazıt Meydanı–İstanbul Havalimanı seferi",
+   "Havaist araçları Beyazıt Meydanı ile İstanbul Havalimanı arasında karşılıklı sefer yapmaya başladı. Güzergâhta İBB, Vefa, Fener-Balat, Alibeyköy Metro ve Bayramoğlu durakları var; bilet hava.ist ve mobil uygulamadan ya da araçta alınabiliyor.",
+   "https://www.milliyet.com.tr/yerel-haberler/istanbul/havaist-istanbul-havalimani-ile-beyazit-meydan-7712265",
+   "Milliyet"
   ]
  ],
  "culture": {
-  "lede": "3–6 Aralık programı ve önümüzdeki haftalardaki büyük konserler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "4–6 Aralık programı ve önümüzdeki haftalardaki büyük konserler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
    [
-    "3–6",
+    "4–6",
     "Ara",
     "7. IAAF İstanbul Sanat Fuarı",
-    "Lütfi Kırdar Kongre Merkezi · genel ziyaret 3–6 Aralık",
+    "Lütfi Kırdar Kongre Merkezi · genel ziyaret 6 Aralık'a kadar",
     "Fuar"
    ],
    [
@@ -84,32 +84,46 @@
     "Bale"
    ],
    [
-    "2–5",
+    "4–5",
     "Ara",
     "Gözlerimi Kaparım Vazifemi Yaparım",
-    "Haldun Taner · İBB Şehir Tiyatroları · Harbiye Muhsin Ertuğrul Sahnesi",
+    "Haldun Taner · İBB Şehir Tiyatroları · Harbiye Muhsin Ertuğrul Sahnesi · tükendi",
     "Tiyatro"
    ],
    [
-    "2–5",
+    "4–5",
     "Ara",
     "Yenilmez",
-    "İBB Şehir Tiyatroları · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+    "İBB Şehir Tiyatroları · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · Cum 20.00, Cmt 15.00/20.00",
     "Müze Gazhane"
    ],
    [
-    "2–5",
+    "4–5",
     "Ara",
     "Gidion'un Düğümü",
-    "İBB Şehir Tiyatroları · Müze Gazhane Meydan Sahne",
+    "İBB Şehir Tiyatroları · Müze Gazhane Meydan Sahne · tükendi",
+    "Müze Gazhane"
+   ],
+   [
+    "Paz",
+    "6 Ara",
+    "Doğaçlama Tiyatro Atölyesi",
+    "Selin Akoğlu ile üç saatlik atölye · Müze Gazhane · 15.00 · ücretsiz",
     "Müze Gazhane"
    ],
    [
     "Paz",
     "6 Ara",
     "İstanbul Şiirle Buluşuyor: Birdenbire Orhan Veli",
-    "Şiir programı · Müze Gazhane Meydan Sahne",
+    "Şiir programı · Müze Gazhane Meydan Sahne · 20.00",
     "Müze Gazhane"
+   ],
+   [
+    "5–6",
+    "Ara",
+    "Dalí atölyeleri",
+    "Çocuklar 13.30, yetişkinler 15.00 · Dijital Deneyim Merkezi · biletli",
+    "Atölye"
    ],
    [
     "Cmt",
@@ -131,6 +145,13 @@
     "Salt'ta 15 Yıl: Sergi Afişleri",
     "Sergi · Salt Beyoğlu · ücretsiz",
     "Salt"
+   ],
+   [
+    "10 Oca'ya",
+    "kadar",
+    "Mutluluk Garanti!",
+    "24 sanatçının 34 eseri · Taksim Sanat · ücretsiz",
+    "Sergi"
    ],
    [
     "14 Şub'a",
@@ -225,68 +246,117 @@
   ]
  },
  "cinema": {
-  "lede": "Bu hafta (27 Kasım Cuma, Hopeu 2 Aralık) vizyona giren filmler turuncu çizgiyle, son üç haftada girip hâlâ gösterimde olabilecekler gri çizgiyle.",
+  "lede": "Bu hafta (4 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları 3 Aralık programından; 4 Aralık seansları henüz yayımlanmadı.",
   "films": [
    [
     1,
+    "2 Aile Arasında",
+    "Ozan Açıktan",
+    "Aile, komedi · Engin Günaydın, Demet Evgar, Erdal Özyağcılar",
+    "Seanslar için Beyazperde"
+   ],
+   [
+    1,
+    "Vahşi Gece 2",
+    "Violent Night 2 · Tommy Wirkola",
+    "Aksiyon, komedi · David Harbour, Kristen Bell, Jared Harris",
+    "Seanslar için Beyazperde"
+   ],
+   [
+    1,
+    "Karanlıkta Islık Çalanlar",
+    "Those Who Whistle After Dark · Pınar Yorgancıoğlu",
+    "Dram, komedi · Müfit Kayacan, İnci Sefa Cingöz",
+    "Seanslar için Beyazperde"
+   ],
+   [
+    1,
+    "Bir Arada Yalnız",
+    "Ali Vatansever",
+    "Dram · Fatih Al, Esra Kızıldoğan, Onur Gözeten",
+    "Seanslar için Beyazperde"
+   ],
+   [
+    1,
+    "Kanlı Oyun",
+    "Bloody Tennis · Nikias Chryssos",
+    "Fantastik, gerilim, korku · Sandra Guldberg Kampp, Elina Löwensohn",
+    "Seanslar için Beyazperde"
+   ],
+   [
+    1,
+    "Okyanus Çetesi: Batık Hazine",
+    "Raziye Sultan",
+    "Animasyon, macera",
+    "Seanslar için Beyazperde"
+   ],
+   [
+    1,
+    "Nils ve Uçan Kaz: Bulutların Ötesinde",
+    "Jason A. Reisig, Leo Lewis Liao",
+    "Animasyon, aile",
+    "Seanslar için Beyazperde"
+   ],
+   [
+    0,
     "Kağıttan Kaplan",
-    "Paper Tiger · James Gray",
+    "Paper Tiger · James Gray · 27 Kasım",
     "Dedektif, dram, gerilim · Adam Driver, Scarlett Johansson",
     "Kadıköy Sineması · 11:30, 17:10"
    ],
    [
-    1,
+    0,
     "İdeal Koca",
-    "Wicker",
+    "Wicker · 27 Kasım",
     "Dram, fantastik, komedi · Olivia Colman, Alexander Skarsgård",
     "Kadıköy Sineması · 16:00, 19:15, 23:40"
    ],
    [
-    1,
+    0,
     "Mutter: Bir Annenin Hatıra Defteri",
-    "Alphan Eşeli",
+    "Alphan Eşeli · 27 Kasım",
     "Dram, gerilim · Hazar Ergüçlü, Güven Kıraç",
     "Kadıköy Sineması · 20:30"
    ],
    [
-    1,
+    0,
     "Hopeu",
     "Na Hong-jin · 2 Aralık",
     "Aksiyon, bilimkurgu, gerilim · Hwang Jung-min, Zo In-sung",
     "Gösterimde"
    ],
    [
-    1,
+    0,
     "Zor Baba 4",
-    "Focker In-Law · John Hamburg",
+    "Focker In-Law · John Hamburg · 27 Kasım",
     "Komedi · Robert De Niro, Ben Stiller",
     "Zincir salonlarda"
    ],
    [
-    1,
+    0,
     "Hexe: Sihir Krallığı",
-    "Disney's Hexed",
+    "Disney's Hexed · 27 Kasım",
     "Aile, animasyon · Hailee Steinfeld, Jodie Foster",
     "Zincir salonlarda"
    ],
    [
-    1,
+    0,
     "Buddy",
-    "Casper Kelly",
+    "Casper Kelly · 27 Kasım",
     "Korku · Cristin Milioti, Topher Grace",
     "Zincir salonlarda"
    ],
    [
-    1,
+    0,
     "Tasallut: İloğlu Vakaları",
-    "Fatih Gülaydın",
+    "Fatih Gülaydın · 27 Kasım",
     "Korku",
     "Zincir salonlarda"
    ],
    [
-    1,
+    0,
     "Hikaye",
-    "Hadoota · Mazen Ashraf",
+    "Hadoota · Mazen Ashraf · 27 Kasım",
     "Dram, komedi",
     "Seçili salonlarda"
    ],
