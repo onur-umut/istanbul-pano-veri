@@ -1,23 +1,47 @@
 {
  "schema": 1,
- "updated": "2026-12-05T07:32:00+03:00",
- "updated_text": "5 Aralık 2026, 07:32",
+ "updated": "2026-12-06T07:31:00+03:00",
+ "updated_text": "6 Aralık 2026, 07:31",
  "news": [
   [
    "Hava",
-   "4 Ara",
-   "AKOM'dan sarı kodlu kar uyarısı: Pazartesi ve Salı sabahına dikkat",
-   "Sibirya kaynaklı soğuk hava dalgasıyla sıcaklığın Pazar gecesinden itibaren 0–4°'ye düşmesi bekleniyor. Pazar 16.00'dan yüksek kesimlerde karla karışık yağmur, Pazartesi 03.00'ten kent genelinde kar öngörülüyor; en yoğun dönem iki günün 06.00–11.00 arası. Karın Salı 17.00 civarında etkisini yitirmesi, rüzgârın 40–60 km/sa esmesi bekleniyor.",
-   "https://www.aa.com.tr/tr/gundem/akomdan-istanbul-icin-kar-yagisi-uyarisi/4148052",
-   "Anadolu Ajansı"
+   "5 Ara",
+   "AKOM: Kar Pazartesi 03.00'te başlıyor, yaklaşık 38 saat sürecek",
+   "Bugün aralıklı yağmur ve sağanak bekleniyor; 16.00'dan itibaren yüksek kesimlerde yağmurun karla karışık yağmur ve kara dönmesi öngörülüyor. Kent genelinde kar Pazartesi 03.00'ten Salı 17.00'ye kadar sürecek, en yoğun dönem iki günün 06.00–11.00 arası. Kuzeyli rüzgâr 40–60 km/sa, sıcaklıklar bu geceden itibaren 0–4°.",
+   "https://www.sabah.com.tr/trend/galeri/yasam/son-dakika-hava-durumu-istanbula-38-saatlik-kar-alarmi-en-kritik-saatler-belli-oldu-o-3-gune-dikkat-yagmur-kar-firtina",
+   "Sabah"
   ],
   [
    "Eğitim",
    "5 Ara",
-   "7 Aralık için henüz kar tatili kararı yok",
-   "İstanbul Valiliği Pazartesi günü eğitime ara verildiğine dair resmi bir karar açıklamadı; aksi duyurulmadıkça dersler normal sürecek. Bu tür kararlar genellikle Pazar akşamı ya da Pazartesi sabahı erken saatte duyuruluyor.",
-   "https://www.tgrthaber.com/egitim/7-aralik-pazartesi-okullar-tatil-mi-istanbulda-kar-tatili-olacak-mi-3375333",
-   "TGRT Haber"
+   "Vali Gül: Kar tatili değerlendirilebilir, henüz karar yok",
+   "İstanbul Valisi Davut Gül, az miktarda karın bile trafiği aksatabileceğini, öğrencilerin etkilenmemesi için tatilin gündeme gelebileceğini ancak henüz karar alınmadığını söyledi. Valilik aksini duyurmadıkça okullar normal takvimle sürüyor; kararın Pazar akşamı koşullara göre verilmesi bekleniyor.",
+   "https://www.sabah.com.tr/yasam/7-aralik-pazartesi-istanbulda-okullar-tatil-olacak-mi-istanbul-valisi-davut-gulden-kar-tatili-aciklamasi-7715918",
+   "Sabah"
+  ],
+  [
+   "Afet",
+   "5 Ara",
+   "Kartal'da sağanak sonrası toprak kayması",
+   "Hürriyet Mahallesi Alev Sokak'ta beş katlı bir binanın önünde öğle saatlerinde toprak kaydı. İtfaiye bölgeyi şeritle kapattı; binanın boşaltılıp boşaltılmayacağına belediye ekiplerinin incelemesinin ardından karar verilecek.",
+   "https://www.milliyet.com.tr/yerel-haberler/istanbul/kartal/kartalda-saganak-sonrasi-toprak-kaydi-5-katli-7714879",
+   "Milliyet (DHA)"
+  ],
+  [
+   "Su",
+   "5 Ara",
+   "Yağışlarla barajlarda doluluk yüzde 70'i aştı",
+   "İSKİ verilerine göre İstanbul barajlarında doluluk yüzde 71,78; haber bunu son 10 yılın bu dönemdeki en yüksek seviyesi olarak veriyor. Darlık Barajı tamamen dolu, en düşük oran yaklaşık yüzde 22 ile Pabuçdere'de; Ömerli yüzde 92, Terkos yüzde 65 civarında.",
+   "https://www.haberturk.com/bilgi/foto/iski-istanbul-baraj-doluluk-orani-yagisin-ardindan-5-aralik-istanbul-baraj-doluluk-orani-yuzde-kac-oldu-en-yuksek-ve-dusuk-baraj-hangisi-3932617",
+   "Habertürk"
+  ],
+  [
+   "Gastronomi",
+   "4 Ara",
+   "Michelin 2027 Türkiye seçkisi İstanbul'da açıklandı",
+   "Divan Kuruçeşme'deki törende açıklanan, ilk kez tüm Türkiye'yi kapsayan seçkide 286 restoran yer aldı: 19 yıldızlı (3'ü iki yıldızlı), 75 Bib Gourmand. İstanbul'dan TURK Fatih Tutak iki yıldızını korudu; Kontuar Pera ve Fauna ilk kez yıldız aldı.",
+   "https://www.diken.com.tr/michelin-rehberi-2027-seckisi-aciklandi/",
+   "Diken"
   ],
   [
    "Ulaşım",
@@ -26,52 +50,21 @@
    "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu'nun katıldığı törenle Avcılar Ispartakule şantiyesinde ray montajı başladı. Yaklaşık 9 km'lik hattın 6,4 km'si çift tüp tünel; Esenyurt ve Bahçeşehir'i raylı sisteme bağlayacak hattın 2027'de açılması hedefleniyor.",
    "https://www.istanbulgazetesi.com.tr/istanbulun-ulasiminda-yeni-donem-halkali-ispartakule-hatti-2027de-aciliyor",
    "İstanbul Gazetesi"
-  ],
-  [
-   "Yerel yönetim",
-   "4 Ara",
-   "Eyüpsultan'da başkanvekili seçimine yürütmeyi durdurma",
-   "İstanbul 10. İdare Mahkemesi, YENİ Parti ve CHP'nin ortak adayı Cafer Parlak'ın başkanvekili seçildiği meclis kararının yürütmesini durdurdu. Mahkeme, Cumhur İttifakı adayı Muhammet Çakır'ın üçüncü turda 19 oyla salt çoğunluğa ulaştığına ve seçimin dördüncü tura taşınmasının hukuka aykırı olduğuna hükmetti.",
-   "https://www.birgun.net/haber/mahkemeden-eyupsultan-da-baskanvekili-secimine-durdurma-karari-akp-li-adayin-3-turda-secildigine-hukmedildi-750145",
-   "BirGün"
-  ],
-  [
-   "Yargı",
-   "4 Ara",
-   "İBB davasında aylık tutukluluk incelemesi: bir sanık tahliye edildi",
-   "İstanbul 33. Ağır Ceza Mahkemesi, aralarında Ekrem İmamoğlu'nun da bulunduğu 38 tutuklu sanığın durumunu dosya üzerinden inceledi. İş insanı Bulut Aydöner konutu terk etmeme ve yurt dışı çıkış yasağıyla tahliye edildi, 37 sanığın tutukluluğu sürdü. Sonraki duruşma 4 Ocak 2027'de.",
-   "https://www.star.com.tr/guncel/imamoglu-cikar-amacli-suc-orgutu-davasinda-aylik-tutukluluk-incelemesi-yapildi-haber-2057658/",
-   "Star (AA)"
-  ],
-  [
-   "Altyapı",
-   "5 Ara",
-   "Cumartesi iki yakada planlı elektrik kesintileri",
-   "Avrupa yakasında 14, Anadolu yakasında 10 ilçede bazı mahallelerde bugün planlı kesinti var; süre yer yer 9 saate çıkıyor. Örneğin Avcılar Cihangir'de 09.00–17.00, Arnavutköy Ömerli'de 09.30–16.30, Fatih Topkapı'da 13.30–19.30.",
-   "https://www.gencgazete.net/istanbulun-23-ilcesinde-elektrik-kesintisi-5-aralik-2026-cumartesi-mahalle-mahalle-kesinti-listesi",
-   "Genç Gazete"
   ]
  ],
  "culture": {
-  "lede": "5–6 Aralık hafta sonu programı ve önümüzdeki haftalardaki büyük konserler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "6–13 Aralık haftasının programı ve önümüzdeki haftalardaki büyük konserler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
    [
-    "5–6",
-    "Ara",
+    "Paz",
+    "6 Ara",
     "7. IAAF İstanbul Sanat Fuarı",
-    "Lütfi Kırdar Kongre Merkezi · genel ziyaret 6 Aralık'a kadar",
+    "Lütfi Kırdar Kongre Merkezi · son gün",
     "Fuar"
    ],
    [
-    "Cmt",
-    "5 Ara",
-    "Romeo ve Juliet",
-    "İstanbul Devlet Opera ve Balesi · AKM",
-    "Bale"
-   ],
-   [
-    "5–6",
-    "Ara",
+    "Paz",
+    "6 Ara",
     "Tan Taşçı",
     "Konser · Volkswagen Arena · 21.00",
     "Konser"
@@ -91,27 +84,6 @@
     "Opera"
    ],
    [
-    "Cmt",
-    "5 Ara",
-    "Gözlerimi Kaparım Vazifemi Yaparım",
-    "Haldun Taner · İBB Şehir Tiyatroları · Harbiye Muhsin Ertuğrul Sahnesi · tükendi",
-    "Tiyatro"
-   ],
-   [
-    "Cmt",
-    "5 Ara",
-    "Yenilmez",
-    "İBB Şehir Tiyatroları · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 15.00 ve 20.00",
-    "Müze Gazhane"
-   ],
-   [
-    "Cmt",
-    "5 Ara",
-    "Gidion'un Düğümü",
-    "İBB Şehir Tiyatroları · Müze Gazhane Meydan Sahne · tükendi",
-    "Müze Gazhane"
-   ],
-   [
     "Paz",
     "6 Ara",
     "Doğaçlama Tiyatro Atölyesi",
@@ -122,22 +94,50 @@
     "Paz",
     "6 Ara",
     "İstanbul Şiirle Buluşuyor: Birdenbire Orhan Veli",
-    "Şiir programı · Müze Gazhane Meydan Sahne · 20.00",
+    "Şiir programı · Müze Gazhane Meydan Sahne · 20.00 · tükendi",
     "Müze Gazhane"
    ],
    [
-    "5–6",
-    "Ara",
+    "Paz",
+    "6 Ara",
     "Dalí atölyeleri",
     "Çocuklar 13.30, yetişkinler 15.00 · Dijital Deneyim Merkezi · biletli",
     "Atölye"
    ],
    [
-    "Cmt",
-    "5 Ara",
-    "Su Etrafında Sunum ve Performans",
-    "Performans forumu · Salt Galata · 16.00 · ücretsiz",
-    "Salt Galata"
+    "Sal",
+    "8 Ara",
+    "Neva Klasik Takım ve Bayati Araban Köçekçeler",
+    "İstanbul Devlet Türk Müziği Topluluğu · AKM Tiyatro Salonu · 20.00",
+    "Konser"
+   ],
+   [
+    "Çar",
+    "9 Ara",
+    "Gala Konser: G. Puccini",
+    "AKM Türk Telekom Opera Salonu · 20.00",
+    "Opera"
+   ],
+   [
+    "Per",
+    "10 Ara",
+    "Edusa",
+    "Opera · AKM Türk Telekom Opera Salonu · 20.00 (12 Aralık 15.00'te de)",
+    "Opera"
+   ],
+   [
+    "Per",
+    "10 Ara",
+    "Ayça Telgeren ile söyleşi",
+    "\"Yapım Aşamasında\" sergisi, sanatçı eşliğinde tur ve sohbet · Arter · 19.00 · ücretsiz, kayıtlı",
+    "Arter"
+   ],
+   [
+    "Cum",
+    "11 Ara",
+    "Lysistrata",
+    "Tiyatro · AKM Tiyatro Salonu · 20.00 (12 Aralık 15.00 ve 20.00)",
+    "Tiyatro"
    ],
    [
     "Cum",
@@ -145,6 +145,27 @@
     "2026 Salt Araştırma Fonları Proje Sunumları",
     "Sunum · Salt Galata · 13.30",
     "Salt Galata"
+   ],
+   [
+    "Cmt",
+    "12 Ara",
+    "Queen For Strings",
+    "AKM Türk Telekom Opera Salonu · 21.30",
+    "Konser"
+   ],
+   [
+    "Paz",
+    "13 Ara",
+    "Milli Reasürans Oda Orkestrası 30. Yıl Konseri",
+    "AKM Tiyatro Salonu · 20.30",
+    "Konser"
+   ],
+   [
+    "13 Ara'ya",
+    "kadar",
+    "Hayat Ağacı",
+    "Sergi · AKM Galeri",
+    "Sergi"
    ],
    [
     "27 Ara'ya",
@@ -182,19 +203,21 @@
     "Salt"
    ],
    [
-    "8 Eki'den",
-    "beri",
+    "28 Mar'a",
+    "kadar",
     "Sonra yok. Sonrası şimdi.",
     "Dünyanın sonu fikrini sorgulayan grup sergisi · Arter Galeri 3, Dolapdere",
+    "Arter"
+   ],
+   [
+    "Sürüyor",
+    "",
+    "Yapım Aşamasında",
+    "Koç Topluluğu'nun 100. yılı için grup sergisi, ikinci bölüm · Arter · Perşembe herkese ücretsiz",
     "Arter"
    ]
   ],
   "upcoming": [
-   [
-    "2026-12-05",
-    "Norm Ender",
-    "Bostancı Showland · Kadıköy'e yakın"
-   ],
    [
     "2026-12-10",
     "Saint Levant",
@@ -248,7 +271,7 @@
   ]
  },
  "cinema": {
-  "lede": "Bu hafta (4 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları 3 Aralık programından; güncel seans sayfasına 5 Aralık sabahı ulaşılamadı.",
+  "lede": "Bu hafta (4 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 5 Aralık programından; yeni filmler 11 Aralık Cuma vizyona girecek.",
   "films": [
    [
     1,
@@ -269,14 +292,14 @@
     "Karanlıkta Islık Çalanlar",
     "Those Who Whistle After Dark · Pınar Yorgancıoğlu",
     "Dram, komedi · Müfit Kayacan, İnci Sefa Cingöz",
-    "Seanslar için Beyazperde"
+    "Kadıköy Sineması · 18:15"
    ],
    [
     1,
     "Bir Arada Yalnız",
     "Ali Vatansever",
     "Dram · Fatih Al, Esra Kızıldoğan, Onur Gözeten",
-    "Seanslar için Beyazperde"
+    "Kadıköy Sineması · 16:30"
    ],
    [
     1,
@@ -304,21 +327,21 @@
     "Kağıttan Kaplan",
     "Paper Tiger · James Gray · 27 Kasım",
     "Dedektif, dram, gerilim · Adam Driver, Scarlett Johansson",
-    "Kadıköy Sineması · 11:30, 17:10"
+    "Seanslar için Beyazperde"
    ],
    [
     0,
     "İdeal Koca",
     "Wicker · 27 Kasım",
     "Dram, fantastik, komedi · Olivia Colman, Alexander Skarsgård",
-    "Kadıköy Sineması · 16:00, 19:15, 23:40"
+    "Kadıköy Sineması · 12:00, 16:15, 21:00"
    ],
    [
     0,
     "Mutter: Bir Annenin Hatıra Defteri",
     "Alphan Eşeli · 27 Kasım",
     "Dram, gerilim · Hazar Ergüçlü, Güven Kıraç",
-    "Kadıköy Sineması · 20:30"
+    "Seanslar için Beyazperde"
    ],
    [
     0,
@@ -374,14 +397,14 @@
     "Artakalan",
     "Yeşim Ustaoğlu · 20 Kasım",
     "Dram · Öykü Karayel, Metin Akdülger",
-    "Kadıköy Sineması · 13:40, 18:00, 21:15, 23:30"
+    "Kadıköy Sineması · 13:50, 18:40"
    ],
    [
     0,
     "Ben, Rocky",
     "Peter Farrelly · 20 Kasım",
     "Biyografik · Matt Dillon",
-    "Kadıköy Sineması · 14:50"
+    "Seanslar için Beyazperde"
    ],
    [
     0,
@@ -410,18 +433,15 @@
     "Kadıköy Sineması",
     "Kadıköy Pasajı No:25, General Asım Gündüz Cad. · 2 salon",
     [
-     "Kağıttan Kaplan 11:30",
-     "Her Şey Ortada 11:30",
-     "Artakalan 13:40",
-     "Ben Rocky 14:50",
-     "İdeal Koca 16:00",
-     "Kağıttan Kaplan 17:10",
-     "Artakalan 18:00",
-     "İdeal Koca 19:15",
-     "Mutter 20:30",
-     "Artakalan 21:15",
-     "Artakalan 23:30",
-     "İdeal Koca 23:40"
+     "İdeal Koca 12:00",
+     "Her Şey Ortada 12:10",
+     "Artakalan 13:50",
+     "İdeal Koca 16:15",
+     "Bir Arada Yalnız 16:30",
+     "Karanlıkta Islık Çalanlar 18:15",
+     "Artakalan 18:40",
+     "İdeal Koca 21:00",
+     "Duvara Karşı 23:00"
     ],
     "https://www.beyazperde.com/sinemalar/sinema-T0194/"
    ],
