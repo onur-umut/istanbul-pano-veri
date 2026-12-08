@@ -1,73 +1,80 @@
 {
  "schema": 1,
- "updated": "2026-12-07T07:27:00+03:00",
- "updated_text": "7 Aralık 2026, 07:27",
+ "updated": "2026-12-08T07:37:00+03:00",
+ "updated_text": "8 Aralık 2026, 07:37",
  "news": [
+  [
+   "Eğitim",
+   "7 Ara",
+   "Vali Gül: Salı günü 39 ilçede okullar açık",
+   "Vali Davut Gül, meteorolojik verilerin değerlendirildiğini belirterek 8 Aralık Salı günü İstanbul'un tüm ilçelerinde eğitimin süreceğini açıkladı. Gül, kar tatilinin gerçekten kar yağan günlere saklanması gerektiğini söyledi.",
+   "https://www.sozcu.com.tr/istanbul-da-8-aralik-2026-sali-gunu-okullar-tatil-edilecek-mi-p387567",
+   "Sözcü / AA"
+  ],
   [
    "Hava",
    "7 Ara",
-   "Valilik: Kent merkezinde karla karışık yağmur, kuzeyde kar; buzlanmaya dikkat",
-   "Valilik Pazartesi yağışın çoğunlukla karla karışık yağmur, yüksek kesimlerde kar olacağını; Çatalca, Silivri, Arnavutköy, Başakşehir, Beykoz, Ümraniye, Sancaktepe ve Aydos'ta kar ihtimalinin yüksek olduğunu duyurdu. Kuzey ve kuzeydoğulu rüzgâr 50–70 km/sa, sıcaklık 0–6°; yağışın Salı öğlene kadar sürmesi, Çarşamba'dan itibaren ısınma bekleniyor.",
-   "https://www.haberturk.com/bilgi/foto/akom-ve-valilikten-uyari-istanbul-da-kar-yagisi-devam-edecek-mi-7-aralik-pazartesi-istanbul-da-hava-nasil-olacak-3932801",
-   "Habertürk"
-  ],
-  [
-   "Eğitim",
-   "6 Ara",
-   "Çatalca ve Silivri'de okullar bir gün tatil",
-   "Vali Davut Gül, olumsuz hava nedeniyle Çatalca ve Silivri kaymakamlıklarının 7 Aralık Pazartesi eğitime bir gün ara verdiğini açıkladı. İki ilçede hamile, engelli ve kronik rahatsızlığı olan kamu çalışanları da idari izinli sayılacak; diğer ilçelerde eğitim sürüyor.",
-   "https://www.milliyet.com.tr/gundem/live-egitime-kar-engeli-valilikler-pese-acikliyor-vali-gul-acikladi-istanbulda-iki-ilcede-okullar-tatil-7715588",
-   "Milliyet"
-  ],
-  [
-   "Hava",
-   "6 Ara",
-   "Kar yüksek kesimlerden başladı",
-   "Kar Pazar gecesi Arnavutköy'de başladı, sabah Sarıyer, Beykoz, Aydos, Pendik ve Kartal'a, öğlen saatlerinde Çatalca, Sancaktepe ve Silivri'ye yayıldı. AKOM sarı uyarı verdi; yoğun kar için Pazartesi ve Salı 06.00–11.00 arası işaret edildi.",
-   "https://www.hurriyet.com.tr/gundem/live-istanbulda-kar-yagisi-basladi-hava-sicakligi-0in-altina-dusecek-bu-aksama-dikkat-43403191",
+   "Kar 1–3 cm'de kaldı; Arnavutköy'de öğleden sonra dersler durdu",
+   "İBB'ye göre kar örtüsü 1–3 cm oldu; en yoğun yağış Silivri ve Çatalca'nın kuzeyindeki yüksek kesimlerde görüldü. Çatalca ve Silivri'deki tatile ek olarak Arnavutköy'de ikili öğretim yapan okullarda öğleden sonra derslerine ara verildi. Kentte toplu taşıma seferi iptal edilmedi.",
+   "https://www.hurriyet.com.tr/gundem/live-istanbulda-kar-bastirdi-3-ilcede-egitime-ara-verildi-donduran-soguklar-geldi-iste-okullarin-tatil-edildigi-iller-kar-yagisi-icin-43404193",
    "Hürriyet"
   ],
   [
-   "Ulaşım",
+   "Trafik",
    "7 Ara",
-   "BUDO ve İDO'da Bursa seferleri iptal",
-   "Fırtına ve kar nedeniyle BUDO Mudanya–Kabataş ve Armutlu hatlarında 8, İDO Bursa–Kadıköy/Kabataş hatlarında 5 sefer iptal edildi. Şehir Hatları için 7 Aralık'a dair iptal listelenmedi; yolcuların güncel duyuruları izlemesi isteniyor.",
-   "https://www.milligazete.com.tr/7-aralik-vapur-seferleri-iptal-mi-budo-ve-idoda-iptal-edilen-seferler-sehir-hatlari-ve-gestasta-son-durum",
-   "Milli Gazete"
+   "Karlı sabahta trafik yoğunluğu %74'e çıktı",
+   "İBB CepTrafik verilerine göre haftanın ilk iş gününde kent genelinde yoğunluk %74'e, Anadolu yakasında %80'e ulaştı. D-100, TEM ve 15 Temmuz Şehitler Köprüsü bağlantılarında uzun kuyruklar oluştu; Şehir Hatları bazı seferleri iptal etti, Kuzguncuk, Moda ve Emirgan iskelelerine uğranmadı.",
+   "https://www.star.com.tr/guncel/istanbulda-kar-ulasimi-etkiledi-trafik-yogunlugu-yuzde-80e-cikti-haber-2058190/",
+   "Star / AA"
   ],
   [
    "Belediye",
-   "6 Ara",
-   "İBB kar mesaisinde 12.838 personel ve 3.323 araç",
-   "AKOM ve İBB, kar yağışı süresince zorunlu olmadıkça yola çıkılmamasını istedi. Valilik Marmara'da Pazartesi öğlene kadar 6–8 kuvvetinde fırtına uyarısı yaptı; BUDO Pazar günü de 14 seferini iptal etmişti.",
-   "https://www.hurriyet.com.tr/gundem/live-istanbulda-kar-yagisi-basladi-hava-sicakligi-0in-altina-dusecek-bu-aksama-dikkat-43403191",
-   "Hürriyet"
+   "7 Ara",
+   "İBB 4.278 km yolda gece boyu tuzlama yaptı",
+   "Başkanvekili Nuri Aslan AKOM'da ekiplerin kar ve buzlanmaya karşı nöbette olduğunu söyledi, zorunlu olmadıkça araçla yola çıkılmamasını istedi. Çalışmalar kuzey ve yüksek kesimlerde yoğunlaştı; komuta merkezlerine 157 ihbar ulaştı, depoda 262 bin ton tuz bulunuyor.",
+   "https://rayhaber.com/2026/12/istanbul-ibb-kar-tedbirleri-aslan-akom-trafik-uyarisi-aralik-2026/",
+   "RayHaber"
+  ],
+  [
+   "Hava",
+   "7 Ara",
+   "AKOM: Soğuk Çarşamba'ya kadar, Cuma ve Pazar kuvvetli sağanak",
+   "AKOM'a göre sıcaklıklar Çarşamba'ya kadar 0–5° arasında kalacak; Salı sabah kar, ardından karla karışık yağmur bekleniyor. Çarşamba'dan itibaren kademeli ısınma öngörülürken Cuma ve Pazar için metrekareye 10–25 kg yağış uyarısı yapıldı.",
+   "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-kar-yagisi-ne-kadar-surecek-akom-acikladi-2562649",
+   "Cumhuriyet"
   ],
   [
    "Su",
-   "6 Ara",
-   "Barajlarda ortalama doluluk yüzde 72,6",
-   "İSKİ'nin günlük ölçümüne göre on ana barajda doluluk yüzde 72,6'ya çıktı. Darlık tamamen dolu, Ömerli yüzde 92,37, Istrancalar yüzde 88,66; en düşük oranlar Pabuçdere (yüzde 22,13) ve Kazandere'de (yüzde 39,88).",
-   "https://www.cumhuriyet.com.tr/turkiye/iski-acikladi-6-aralik-2026-istanbul-baraj-doluluk-oranlari-yuzde-kac-oldu-barajlarda-son-durum-2562359",
-   "Cumhuriyet"
+   "7 Ara",
+   "Barajlarda doluluk yüzde 74'e yükseldi",
+   "Son günlerin yağmur ve karıyla İstanbul barajlarında ortalama doluluk yüzde 74'e çıktı; geçen yılın aynı döneminde oran yüzde 25 civarındaydı. Darlık tamamen dolu, Ömerli yüzde 97, Istrancalar yüzde 83, Alibeyköy yüzde 77.",
+   "https://www.sabah.com.tr/yasam/istanbul-gune-karla-uyandi-baraj-doluluk-orani-yuzde-74-oldu-7717158",
+   "Sabah"
   ]
  ],
  "culture": {
-  "lede": "7–13 Aralık haftasının programı ve önümüzdeki haftalardaki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "8–14 Aralık haftasının programı ve önümüzdeki haftalardaki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
-   [
-    "Pzt",
-    "7 Ara",
-    "Seyfi Bey",
-    "Tiyatro · Leyla Gencer Opera ve Sanat Merkezi · 20.30",
-    "Tiyatro"
-   ],
    [
     "Sal",
     "8 Ara",
     "Neva Klasik Takım ve Bayati Araban Köçekçeler",
     "İstanbul Devlet Türk Müziği Topluluğu · AKM Tiyatro Salonu · 20.00",
     "Konser"
+   ],
+   [
+    "Sal",
+    "8 Ara",
+    "Şerefe!",
+    "İstanbul Devlet Tiyatrosu · Mecidiyeköy Stüdyo Sahne · 8–11 Aralık",
+    "Tiyatro"
+   ],
+   [
+    "Sal",
+    "8 Ara",
+    "TOZ",
+    "Tek kişilik oyun · Zorlu PSM Turkcell Platinum Sahnesi",
+    "Tiyatro"
    ],
    [
     "Çar",
@@ -89,6 +96,13 @@
     "Ağrı Dağı Efsanesi",
     "İBB Şehir Tiyatroları · Harbiye Muhsin Ertuğrul Sahnesi · 9–12 Aralık, 20.00 (9 ve 12 Aralık 15.00'te de)",
     "Tiyatro"
+   ],
+   [
+    "Çar",
+    "9 Ara",
+    "İkinci Perdenin Başı · Oscar",
+    "İBB Şehir Tiyatroları · Müze Gazhane Meydan Sahne ve Prof. Dr. Sevda Şener Sahnesi · 9–12 Aralık",
+    "Müze Gazhane"
    ],
    [
     "Per",
@@ -121,6 +135,13 @@
    [
     "Cum",
     "11 Ara",
+    "Allaturca 80'ler",
+    "Modern Halk Müziği Topluluğu · AKM Çok Amaçlı Salon",
+    "Konser"
+   ],
+   [
+    "Cum",
+    "11 Ara",
     "2026 Salt Araştırma Fonları Proje Sunumları",
     "Sunum · Salt Galata · 13.30",
     "Salt Galata"
@@ -135,6 +156,20 @@
    [
     "Cmt",
     "12 Ara",
+    "Şarkılı Bahçe",
+    "2–3 yaş çocuk atölyesi · Arter, -1. kat Atölye · 12.00",
+    "Arter"
+   ],
+   [
+    "Cmt",
+    "12 Ara",
+    "Chromas",
+    "Vokal grubu konseri · Zorlu PSM Turkcell Platinum Sahnesi",
+    "Konser"
+   ],
+   [
+    "Cmt",
+    "12 Ara",
     "Queen For Strings",
     "AKM Türk Telekom Opera Salonu · 21.30",
     "Konser"
@@ -142,8 +177,29 @@
    [
     "Paz",
     "13 Ara",
+    "Gez, Bak, Çiz",
+    "6–11 yaş çocuk atölyesi · Arter · 14.00",
+    "Arter"
+   ],
+   [
+    "Paz",
+    "13 Ara",
+    "Çöpsüz Dünya",
+    "İBB Şehir Tiyatroları çocuk oyunu · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+    "Müze Gazhane"
+   ],
+   [
+    "Paz",
+    "13 Ara",
     "Milli Reasürans Oda Orkestrası 30. Yıl Konseri",
     "AKM Tiyatro Salonu · 20.30",
+    "Konser"
+   ],
+   [
+    "Paz",
+    "13 Ara",
+    "Müziğin Parfümü",
+    "Konser · AKM Tiyatro Salonu",
     "Konser"
    ],
    [
@@ -180,6 +236,13 @@
     "Arşivden çıktı: Türkiye'de Sanayi Mimarlığı",
     "Sergi · Salt Galata · ücretsiz",
     "Salt Galata"
+   ],
+   [
+    "28 Şub'a",
+    "kadar",
+    "Kazlıçeşme'nin Altı Asırlık Hafızası",
+    "Sergi · Kazlıçeşme Sanat",
+    "Sergi"
    ],
    [
     "14 Mar'a",
@@ -235,6 +298,11 @@
     "İBB'nin duyurduğu tarih"
    ],
    [
+    "2026-12-19",
+    "Aile Ağacımda Kimler Var?",
+    "4–6 yaş çocuk atölyesi · Arter · 12.00"
+   ],
+   [
     "2026-12-20",
     "Duman",
     "Volkswagen Arena"
@@ -267,7 +335,7 @@
   ]
  },
  "cinema": {
-  "lede": "Bu hafta (4 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 6 Aralık programından; yeni filmler (aralarında Fatih Akın'ın Geister'i ve Gregg Araki'nin Seni İstiyorum'u) 11 Aralık Cuma vizyona girecek.",
+  "lede": "Bu hafta (4 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 8 Aralık programından; yeni haftanın filmleri 11 Aralık Cuma vizyona girecek.",
   "films": [
    [
     1,
@@ -288,14 +356,14 @@
     "Karanlıkta Islık Çalanlar",
     "Those Who Whistle After Dark · Pınar Yorgancıoğlu",
     "Dram, komedi · Müfit Kayacan, İnci Sefa Cingöz",
-    "Kadıköy Sineması · 16:30, 18:15"
+    "Kadıköy Sineması · 18:15"
    ],
    [
     1,
     "Bir Arada Yalnız",
     "Ali Vatansever",
     "Dram · Fatih Al, Esra Kızıldoğan, Onur Gözeten",
-    "Kadıköy Sineması · 16:30, 18:30"
+    "Kadıköy Sineması · 16:30"
    ],
    [
     1,
@@ -330,7 +398,7 @@
     "İdeal Koca",
     "Wicker · 27 Kasım",
     "Dram, fantastik, komedi · Olivia Colman, Alexander Skarsgård",
-    "Kadıköy Sineması · 12:00, 16:15, 21:00"
+    "Kadıköy Sineması · 12:00, 16:15"
    ],
    [
     0,
@@ -400,7 +468,7 @@
     "Ben, Rocky",
     "Peter Farrelly · 20 Kasım",
     "Biyografik · Matt Dillon",
-    "Seanslar için Beyazperde"
+    "Kadıköy Sineması · 21:00"
    ],
    [
     0,
@@ -427,13 +495,9 @@
      "Artakalan 13:50",
      "İdeal Koca 16:15",
      "Bir Arada Yalnız 16:30",
-     "Karanlıkta Islık Çalanlar 16:30",
      "Karanlıkta Islık Çalanlar 18:15",
-     "Bir Arada Yalnız 18:30",
      "Artakalan 18:40",
-     "İdeal Koca 21:00",
-     "Duvara Karşı 23:00",
-     "Duvara Karşı 23:30"
+     "Ben, Rocky 21:00"
     ],
     "https://www.beyazperde.com/sinemalar/sinema-T0194/"
    ],
