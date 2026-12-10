@@ -1,86 +1,72 @@
 {
  "schema": 1,
- "updated": "2026-12-09T07:26:00+03:00",
- "updated_text": "9 Aralık 2026, 07:26",
+ "updated": "2026-12-10T07:35:00+03:00",
+ "updated_text": "10 Aralık 2026, 07:35",
  "news": [
   [
-   "Asayiş",
+   "Yapı",
    "9 Ara",
-   "Kadıköy Erenköy'de 14 katlı binada yangın: 23 kişi tahliye edildi",
-   "Gece saatlerinde Tellikavak Sokak'taki bir sitede binanın 8. katındaki dairede çıkan yangın balkon ve cepheye sıçradı. İtfaiye binada mahsur kalan 23 kişiyi tahliye etti, dumandan etkilenen 2 kişi olay yerinde tedavi edildi; yangın yaklaşık bir saatte söndürüldü, nedeni araştırılıyor.",
-   "https://tgrthaber.com/3-sayfa/kadikoyde-14-katli-binada-korkutan-yangin-3376051",
-   "TGRT Haber / AA"
-  ],
-  [
-   "Elektrik",
-   "9 Ara",
-   "Avrupa Yakası'nda 23 ilçede planlı elektrik kesintisi",
-   "BEDAŞ bugün 23 ilçede 50 planlı kesinti yapıyor; liste Beşiktaş, Beyoğlu, Fatih, Şişli, Sarıyer, Kağıthane ve Esenyurt'u da kapsıyor. Kesintilerin çoğu 08.00–17.00 arasında; Bayrampaşa, Beyoğlu, Esenyurt ve Zeytinburnu'nda gece 00.00–07.00 arası kesintiler de var.",
-   "https://www.sabirgazetesi.com/istanbul-elektrik-kesintisi-9-aralik-2026",
-   "Sabır Gazetesi"
+   "Bayrampaşa'da 5 katlı iş hanında kısmi çökme: 35 kişi tahliye edildi",
+   "Genç Sanayi Sitesi'ndeki iş hanının 2. ve 3. katlarında akşam saatlerinde çökme yaşandı, sokaktaki 4 araç enkaz altında kaldı. Valilik, arama-kurtarma çalışmalarında kimsenin mahsur kalmadığını, binanın kontrollü şekilde yıkılacağını ve çökme nedenine ilişkin soruşturma başlatıldığını açıkladı.",
+   "https://www.haberturk.com/gundem/bayrampasa-da-5-katli-binada-kismi-cokme-meydana-geldi-3933686",
+   "Habertürk"
   ],
   [
    "Belediye",
-   "8 Ara",
-   "İBB'ye yeni operasyon: Genel Sekreter Volkan Demir dahil 20 gözaltı",
-   "İstanbul Cumhuriyet Başsavcılığı, suç gelirlerinin kripto platformlar üzerinden yurt dışına aktarıldığı iddiasıyla 32 kişi hakkında gözaltı kararı verdi; 20 kişi gözaltına alındı, 6 kişinin zaten cezaevinde olduğu belirlendi. İBB, belediyeye yönelik bir kara para soruşturması bulunmadığını ve kasasının kamu bankalarında tutulduğunu açıkladı.",
-   "https://www.cumhuriyet.com.tr/turkiye/son-dakika-ibb-ye-yonelik-yeni-operasyon-genel-sekreter-volkan-demir-dahil-20-gozalti-2562950",
+   "9 Ara",
+   "Silivri Belediye Başkanı Bora Balcıoğlu tahliye edildi",
+   "Haziranda görevden uzaklaştırılan ve yaklaşık altı aydır Silivri Cezaevi'nde tutuklu bulunan Balcıoğlu, çarşamba gecesi tahliye edildiğini sosyal medyadan duyurdu. Balcıoğlu suç örgütü kurmak, rüşvet ve suç gelirlerini aklama iddialarıyla yargılanıyor.",
+   "https://www.cumhuriyet.com.tr/siyaset/son-dakika-silivri-belediye-baskani-bora-balcioglu-tahliye-edildi-2563594",
    "Cumhuriyet"
   ],
   [
-   "Hava",
-   "8 Ara",
-   "Meteoroloji: Çarşamba hafif yağmur, Marmara'da kuvvetli rüzgâr",
-   "Tahmine göre İstanbul'da Çarşamba parçalı ve çok bulutlu, sıcaklık 4–8° arasında; sabahtan itibaren hafif yağmur, yüksek kesimlerde karla karışık yağmur bekleniyor. Marmara'da yer yer 40–60 km/sa kuvvetli rüzgâr öngörülürken sıcaklıkların Perşembe'den itibaren artması bekleniyor.",
-   "https://www.hurriyet.com.tr/bilgi/son-dakika-hava-durumu-tahminleri-il-il-yarin-9-aralik-hava-nasil-olacak-istanbula-kar-yagacak-mi-meteorolojiden-yeni-uyari-43406985",
-   "Hürriyet"
+   "Elektrik",
+   "10 Ara",
+   "İki yakada 31 ilçede planlı elektrik kesintisi",
+   "BEDAŞ Avrupa Yakası'nda 21, AYEDAŞ Anadolu Yakası'nda 10 ilçede bakım çalışması yapıyor; Fatih, Beşiktaş, Beyoğlu, Kadıköy, Kartal ve Pendik de listede. Kesintilerin çoğu 09.00–17.00 arasında; Bayrampaşa, Esenyurt ve Zeytinburnu'nda gece 00.00–07.00 kesintisi var.",
+   "https://dokuzeylul.com/istanbulda-10-aralik-elektrik-kesintisi-fatih-sirinevler-ve-iki-yakada-saatler",
+   "Dokuz Eylül"
   ],
   [
    "Hava",
-   "7 Ara",
-   "AKOM: Soğuk Çarşamba'ya kadar, Cuma ve Pazar kuvvetli sağanak",
-   "AKOM'a göre sıcaklıklar Çarşamba'ya kadar 0–5° arasında kalacak; Salı sabah kar, ardından karla karışık yağmur bekleniyor. Çarşamba'dan itibaren kademeli ısınma öngörülürken Cuma ve Pazar için metrekareye 10–25 kg yağış uyarısı yapıldı.",
-   "https://www.cumhuriyet.com.tr/turkiye/istanbul-da-kar-yagisi-ne-kadar-surecek-akom-acikladi-2562649",
+   "9 Ara",
+   "AKOM: Cumartesi çok kuvvetli sağanak bekleniyor",
+   "AKOM'a göre Perşembe akşam yağmur başlayacak, Cuma büyük ölçüde kuru geçecek. 12 Aralık Cumartesi için metrekareye 20–45 kg kuvvetli sağanak uyarısı yapıldı; hafta sonu sıcaklıkların 3–9° arasına düşmesi bekleniyor.",
+   "https://www.cumhuriyet.com.tr/turkiye/akom-istanbul-icin-tarih-verdi-cok-kuvvetli-saganak-geliyor-2563309",
    "Cumhuriyet"
   ],
   [
-   "Su",
-   "7 Ara",
-   "Barajlarda doluluk yüzde 74'e yükseldi",
-   "Son günlerin yağmur ve karıyla İstanbul barajlarında ortalama doluluk yüzde 74'e çıktı; geçen yılın aynı döneminde oran yüzde 25 civarındaydı. Darlık tamamen dolu, Ömerli yüzde 97, Istrancalar yüzde 83, Alibeyköy yüzde 77.",
-   "https://www.sabah.com.tr/yasam/istanbul-gune-karla-uyandi-baraj-doluluk-orani-yuzde-74-oldu-7717158",
-   "Sabah"
+   "Ekonomi",
+   "9 Ara",
+   "TÜİK: Milli gelirin yüzde 29,2'si İstanbul'dan",
+   "2025 il bazında GSYH verilerine göre İstanbul yaklaşık 18,5 trilyon liralık hasılayla ilk sırada; Ankara yüzde 10,2, İzmir yüzde 5,8 payla izliyor. Kişi başına GSYH'de de İstanbul 1,14 milyon lirayla birinci.",
+   "https://www.memurlar.net/haber/1186642/milli-gelirin-yuzde-29-2-si-istanbul-dan.html",
+   "Memurlar.net"
+  ],
+  [
+   "Ulaşım",
+   "9 Ara",
+   "İstanbul–Çanakkale yolu 54 kilometre kısalacak",
+   "Ulaştırma Bakanı Uraloğlu, yapımı süren 127 km'lik Kınalı–Malkara Otoyolu tamamlandığında İstanbul–Çanakkale mesafesinin 334 km'den 280 km'ye, yolculuk süresinin 3,5 saatten 2 saate ineceğini açıkladı; İstanbul–Tekirdağ bir saatin altına düşecek.",
+   "https://www.memurlar.net/haber/1186692/istanbul-canakkale-yolu-54-kilometre-kisalacak.html",
+   "Memurlar.net"
   ]
  ],
  "culture": {
-  "lede": "9–14 Aralık haftasının programı ve önümüzdeki haftalardaki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "10–14 Aralık haftasının programı ve önümüzdeki haftalardaki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
    [
-    "Çar",
-    "9 Ara",
-    "Gala Konser: G. Puccini",
-    "İstanbul Devlet Opera ve Balesi Orkestrası · AKM Türk Telekom Opera Salonu · 20.00",
-    "Opera"
-   ],
-   [
-    "Çar",
-    "9 Ara",
-    "Özgün Müzikte Bir Portre: Ahmet Kaya",
-    "Konser · AKM Tiyatro Salonu · 20.00",
-    "Konser"
-   ],
-   [
-    "Çar",
-    "9 Ara",
+    "Per",
+    "10 Ara",
     "Ağrı Dağı Efsanesi",
-    "İBB Şehir Tiyatroları · Harbiye Muhsin Ertuğrul Sahnesi · 9–12 Aralık, 20.00 (9 ve 12 Aralık 15.00'te de)",
+    "İBB Şehir Tiyatroları · Harbiye Muhsin Ertuğrul Sahnesi · 12 Aralık'a kadar, 20.00 (12 Aralık 15.00'te de)",
     "Tiyatro"
    ],
    [
-    "Çar",
-    "9 Ara",
+    "Per",
+    "10 Ara",
     "İkinci Perdenin Başı · Oscar",
-    "İBB Şehir Tiyatroları · Müze Gazhane Meydan Sahne ve Prof. Dr. Sevda Şener Sahnesi · 9–12 Aralık",
+    "İBB Şehir Tiyatroları · Müze Gazhane Meydan Sahne ve Prof. Dr. Sevda Şener Sahnesi · 12 Aralık'a kadar",
     "Müze Gazhane"
    ],
    [
@@ -274,9 +260,24 @@
     "Slavs and Tatars, konuşma-performans · Salt Beyoğlu · 18.30"
    ],
    [
+    "2026-12-16",
+    "Bize Yalan Söylediler: Mimarlıkta Emek Üzerine",
+    "Kitap lansmanı ve söyleşi · Salt Galata · 18.30"
+   ],
+   [
     "2026-12-17",
     "İşi Olmayan Giremez sergi turu",
     "Aslı Odman ve Görkem Akgöz ile · Salt Galata · 18.30"
+   ],
+   [
+    "2026-12-17",
+    "Sezer Tansuğ filmleri",
+    "Gösterim · Salt Beyoğlu · 18.30"
+   ],
+   [
+    "2026-12-17",
+    "Cemal Kafadar söyleşisi",
+    "Salt Beyoğlu · 19.00"
    ],
    [
     "2026-12-19",
@@ -287,6 +288,11 @@
     "2026-12-19",
     "Aile Ağacımda Kimler Var?",
     "4–6 yaş çocuk atölyesi · Arter · 12.00"
+   ],
+   [
+    "2026-12-19",
+    "Mimari maketler üzerine Kamil Dalkır",
+    "Salt Galata · 15.00"
    ],
    [
     "2026-12-20",
@@ -321,7 +327,7 @@
   ]
  },
  "cinema": {
-  "lede": "Bu hafta (4 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 9 Aralık programından. 11 Aralık Cuma vizyona girecekler: Hayalet Şarkısı (Fatih Akın), Günahkâr Üçlü, Seni İstiyorum, Kadim Mavi, Karanlığa Çizilen Adam ve Finnik: Görünmezlik Macerası.",
+  "lede": "Bu hafta (4 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 10 Aralık programından. Yarın (11 Aralık Cuma) vizyona girecekler: Hayalet Şarkısı (Fatih Akın), Günahkâr Üçlü (Richard Gray), Seni İstiyorum (Gregg Araki), Kadim Mavi (Emir Ziyalar) ve Finnik: Görünmezlik Macerası.",
   "films": [
    [
     1,
@@ -384,7 +390,7 @@
     "İdeal Koca",
     "Wicker · 27 Kasım",
     "Dram, fantastik, komedi · Olivia Colman, Alexander Skarsgård",
-    "Kadıköy Sineması · 12:00, 16:15, 21:15"
+    "Kadıköy Sineması · 12:00, 16:15"
    ],
    [
     0,
@@ -447,7 +453,7 @@
     "Artakalan",
     "Yeşim Ustaoğlu · 20 Kasım",
     "Dram · Öykü Karayel, Metin Akdülger",
-    "Kadıköy Sineması · 13:50, 20:30"
+    "Kadıköy Sineması · 13:50, 18:40, 20:30"
    ],
    [
     0,
@@ -482,9 +488,9 @@
      "İdeal Koca 16:15",
      "Bir Arada Yalnız 16:30",
      "Karanlıkta Islık Çalanlar 18:15",
-     "İçimdeki Yabancı 18:40",
+     "Artakalan 18:40",
      "Artakalan 20:30",
-     "İdeal Koca 21:15"
+     "Boyalı Kuş 21:00"
     ],
     "https://www.beyazperde.com/sinemalar/sinema-T0194/"
    ],
