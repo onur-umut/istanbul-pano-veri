@@ -1,108 +1,94 @@
 {
  "schema": 1,
- "updated": "2026-12-11T07:32:00+03:00",
- "updated_text": "11 Aralık 2026, 07:32",
+ "updated": "2026-12-12T07:30:00+03:00",
+ "updated_text": "12 Aralık 2026, 07:30",
  "news": [
   [
-   "Ulaşım",
-   "10 Ara",
-   "Ümraniye'de buzlanan yolda kayan otomobil dereye düştü",
-   "Hekimbaşı Mahallesi Gündoğdu Caddesi'nde sabah 09.00 sıralarında kayganlaşan yolda önce bir motosikletli düştü; ona çarpmamak için yavaşlayan otomobil kontrolden çıkıp dereye yuvarlandı. Otomobil sürücüsü yara almadan kurtuldu, motosikletli hafif yaralandı.",
-   "https://www.milliyet.com.tr/yerel-haberler/istanbul/umraniye/umraniyede-buzlanan-yolda-kayan-otomobil-derey-7718672",
-   "Milliyet"
-  ],
-  [
-   "Yangın",
-   "10 Ara",
-   "Çekmeköy'de 4 katlı binada yangın: 2 yaralı",
-   "Mehmet Akif Mahallesi Bilgin Sokak'taki binanın giriş katında öğle saatlerinde çıkan yangına itfaiye müdahale etti. İki kişi yaralandı, bir kişi dumandan etkilendi; yaralılar hastaneye kaldırıldı. Yangının nedeni araştırılıyor.",
-   "https://www.milliyet.com.tr/yerel-haberler/istanbul/cekmekoy/cekmekoyde-4-katli-binada-yangin-2-yarali-7718861",
-   "Milliyet"
-  ],
-  [
    "Hava",
-   "9 Ara",
-   "AKOM: Cumartesi çok kuvvetli sağanak bekleniyor",
-   "AKOM'a göre Perşembe akşam yağmur başlayacak, Cuma büyük ölçüde kuru geçecek. 12 Aralık Cumartesi için metrekareye 20–45 kg kuvvetli sağanak uyarısı yapıldı; hafta sonu sıcaklıkların 3–9° arasına düşmesi bekleniyor.",
-   "https://www.cumhuriyet.com.tr/turkiye/akom-istanbul-icin-tarih-verdi-cok-kuvvetli-saganak-geliyor-2563309",
-   "Cumhuriyet"
+   "11 Ara",
+   "AKOM'dan Cumartesi için sarı kodlu sağanak uyarısı",
+   "AKOM'a göre yağış 12 Aralık Cumartesi 14.00 civarında başlayacak, 17.00–22.00 arasında yer yer kuvvetli sağanak şeklinde sürecek ve gece yarısına doğru sona erecek. Metrekareye 15–35 kg yağış, saatte 30–60 km kuzeyli rüzgâr ve Balkanlar üzerinden gelen soğuk hava ile sıcaklıkların 10–12°'den 5–7°'ye düşmesi bekleniyor.",
+   "https://www.internethaber.com/akom-istanbulu-12-aralik-icin-uyardi-kuvvetli-saganak-o-saatte-baslayacak-2471845h.htm",
+   "İnternet Haber"
   ],
   [
    "Su",
-   "9 Ara",
-   "Baraj doluluğu yüzde 74,5 ile son 10 yılın zirvesinde",
-   "İSKİ verilerine göre yıl başında yüzde 18,71 olan ortalama doluluk yağışlarla yüzde 74,5'e çıktı; bu, son 10 yılın aynı dönemindeki en yüksek seviye. Darlık yüzde 100, Ömerli yüzde 92,7 dolu; en düşük oran yüzde 22,6 ile Pabuçdere'de.",
-   "https://www.cnnturk.com/turkiye/10-yillik-rekor-istanbuldaki-barajlarin-doluluk-orani-zirvede-3504401",
-   "CNN Türk"
+   "11 Ara",
+   "Barajlarda doluluk yüzde 74,67'ye çıktı",
+   "İSKİ verilerine göre İstanbul barajlarının ortalama doluluğu bir gün önceki yüzde 74,50'den yüzde 74,67'ye yükseldi. Darlık Barajı yüzde 100 dolu; en düşük oran yüzde 22,70 ile Pabuçdere'de.",
+   "https://sabah.com.tr/galeri/yasam/11-aralik-2026-baraj-doluluk-oranlari-aciklandi-istanbul-ankara-izmir-ve-bursada-son-durum",
+   "Sabah"
   ],
   [
-   "Kent",
-   "9 Ara",
-   "Süleymaniye'de öğrencilere ücretsiz gençlik merkezi açıldı",
-   "İstanbul Tasarım Müzesi'nin Süleymaniye Sıra Dükkanları'ndaki ikinci etabında Hub Öğrenci Gençlik Merkezi ve ilk İBB Kafe hizmete girdi. Yaklaşık 700 m²'lik alanda atölye, söyleşi, kulüp çalışmaları ve serbest çalışma alanları yer alacak; programlar ücretsiz.",
-   "https://www.milliyet.com.tr/yerel-haberler/istanbul/istanbul-tasarim-muzesinin-ikinci-etabinda-ogr-7718440",
-   "Milliyet"
+   "Güvenlik",
+   "11 Ara",
+   "İstanbul ve Tekirdağ'da suç örgütü operasyonu: 14 gözaltı",
+   "Gaziosmanpaşa Cumhuriyet Başsavcılığı koordinasyonunda 18 adrese düzenlenen operasyonda 14 şüpheli yakalandı. Soruşturma Sultangazi'de iş yerlerine yönelik silahlı saldırılar, Arnavutköy'de bir araca takip cihazı yerleştirilmesi ve Başakşehir'de seyir halindeki araca ateş açılmasını kapsıyor; 4 ruhsatsız tabanca ve 1.230 fişek ele geçirildi.",
+   "https://www.hurriyet.com.tr/yerel-haberler/istanbul/istanbul-ve-tekirdagda-suc-orgutu-operasyonund-43410319",
+   "Hürriyet"
   ],
   [
-   "Yapı",
-   "9 Ara",
-   "Bayrampaşa'da 5 katlı iş hanında kısmi çökme: 35 kişi tahliye edildi",
-   "Genç Sanayi Sitesi'ndeki iş hanının 2. ve 3. katlarında akşam saatlerinde çökme yaşandı, sokaktaki 4 araç enkaz altında kaldı. Valilik, arama-kurtarma çalışmalarında kimsenin mahsur kalmadığını, binanın kontrollü şekilde yıkılacağını ve çökme nedenine ilişkin soruşturma başlatıldığını açıkladı.",
-   "https://www.haberturk.com/gundem/bayrampasa-da-5-katli-binada-kismi-cokme-meydana-geldi-3933686",
-   "Habertürk"
+   "Yangın",
+   "11 Ara",
+   "Sultangazi'de tekstil atölyesinin deposunda yangın",
+   "İsmetpaşa Mahallesi'ndeki 5 katlı tekstil atölyesinin bodrum katında bulunan yaklaşık 1.000 m²'lik depoda yangın çıktı. Bölgeye çok sayıda itfaiye, polis ve sağlık ekibi sevk edildi; habere göre yaralı bildirilmedi, yangının nedeni araştırılıyor.",
+   "https://tr.shafaqna.com/archives/505318/istanbulda-korkutan-yangin-bolgeye-cok-sayida-itfaiye-ve-acil-mudahale-ekibi-sevk-edildi/",
+   "Shafaqna"
+  ],
+  [
+   "Ulaşım",
+   "12 Ara",
+   "Söğütlüçeşme–Haydarpaşa arasında test sürüşü",
+   "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu'nun bugünkü programında Söğütlüçeşme İstasyonu'ndan Haydarpaşa Garı'na test sürüşü ve ardından Haydarpaşa'da basın açıklaması yer alıyor.",
+   "https://www.memurlar.net/haber/1186955/12-aralik-2026-dan-onemli-gundem-basliklari.html",
+   "Memurlar.net"
+  ],
+  [
+   "Elektrik",
+   "12 Ara",
+   "Dört ilçede planlı elektrik kesintisi",
+   "Cumartesi günü Avcılar (Ambarlı çevresi, 09.00–17.00), Bağcılar (Kemalpaşa ve Fatih mahallelerindeki bazı sokaklar, 10.00–18.00), Bahçelievler (09.00–17.00) ve Kadıköy Erenköy'de (09.30–12.30) belirli adreslerde planlı kesinti var. Kesintiler ilçenin tamamını kapsamıyor; adres sorgusu için BEDAŞ ve AYEDAŞ'a bakılmalı.",
+   "https://dokuzeylul.com/istanbulda-12-aralik-elektrik-kesintisi-avcilar-bagcilar-ve-kadikoyde-saatler",
+   "Dokuz Eylül"
   ]
  ],
  "culture": {
-  "lede": "11–13 Aralık hafta sonu programı, süren sergiler ve önümüzdeki haftalardaki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "12–13 Aralık hafta sonu programı, süren sergiler ve önümüzdeki haftalardaki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
    [
     "12 Ara'ya",
     "kadar",
     "Ağrı Dağı Efsanesi",
-    "İBB Şehir Tiyatroları · Harbiye Muhsin Ertuğrul Sahnesi · 20.00 (12 Aralık 15.00'te de)",
+    "İBB Şehir Tiyatroları · Harbiye Muhsin Ertuğrul Sahnesi · 12 Aralık 15.00 ve 20.00",
     "Tiyatro"
    ],
    [
-    "12 Ara'ya",
-    "kadar",
-    "İkinci Perdenin Başı · Oscar",
-    "İBB Şehir Tiyatroları · Müze Gazhane Meydan Sahne ve Prof. Dr. Sevda Şener Sahnesi",
+    "Cmt",
+    "12 Ara",
+    "Oscar",
+    "İBB Şehir Tiyatroları · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 15.00 ve 20.00 (biletler tükendi)",
     "Müze Gazhane"
    ],
    [
-    "Cum",
-    "11 Ara",
+    "Cmt",
+    "12 Ara",
+    "İkinci Perdenin Başı",
+    "İBB Şehir Tiyatroları · Müze Gazhane Meydan Sahne · son gün",
+    "Müze Gazhane"
+   ],
+   [
+    "Cmt",
+    "12 Ara",
     "Lysistrata",
-    "Tiyatro · AKM Tiyatro Salonu · 20.00 (12 Aralık 15.00 ve 20.00)",
+    "İstanbul Devlet Tiyatrosu · AKM Tiyatro Salonu · 15.00 ve 20.00",
     "Tiyatro"
    ],
    [
-    "Cum",
-    "11 Ara",
-    "İDSO DenizBank Konseri",
-    "Mozart, Haydn, Strauss · AKM Türk Telekom Opera Salonu · 20.00",
-    "Konser"
-   ],
-   [
-    "Cum",
-    "11 Ara",
-    "Allaturca 80'ler",
-    "Modern Halk Müziği Topluluğu · AKM Çok Amaçlı Salon",
-    "Konser"
-   ],
-   [
-    "Cum",
-    "11 Ara",
-    "2026 Salt Araştırma Fonları Proje Sunumları",
-    "Sunum · Salt Galata · 13.30",
-    "Salt Galata"
-   ],
-   [
-    "Cum",
-    "11 Ara",
-    "Yalın",
-    "Konser · Volkswagen Arena · 11, 12 ve 13 Aralık",
-    "Konser"
+    "Cmt",
+    "12 Ara",
+    "Aslan Kral Kork",
+    "İstanbul Devlet Tiyatrosu · Mecidiyeköy Stüdyo Sahne",
+    "Tiyatro"
    ],
    [
     "Cmt",
@@ -129,7 +115,7 @@
     "Cmt",
     "12 Ara",
     "Chromas",
-    "Vokal grubu konseri · Zorlu PSM Turkcell Platinum Sahnesi",
+    "Vokal grubu konseri, yeni eser dünya prömiyeri · Zorlu PSM Turkcell Platinum Sahnesi",
     "Konser"
    ],
    [
@@ -137,6 +123,13 @@
     "12 Ara",
     "Queen For Strings",
     "AKM Türk Telekom Opera Salonu · 21.30",
+    "Konser"
+   ],
+   [
+    "Cmt",
+    "12 Ara",
+    "Yalın",
+    "Konser · Volkswagen Arena · 13 Aralık'ta da",
     "Konser"
    ],
    [
@@ -150,8 +143,15 @@
     "Paz",
     "13 Ara",
     "Çöpsüz Dünya",
-    "İBB Şehir Tiyatroları çocuk oyunu · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi",
+    "İBB Şehir Tiyatroları çocuk oyunu · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 13.00 ve 16.00",
     "Müze Gazhane"
+   ],
+   [
+    "Paz",
+    "13 Ara",
+    "Misafir",
+    "İstanbul Devlet Tiyatrosu · Bahçelievler Nurettin Topçu Kültür Merkezi · son gün",
+    "Tiyatro"
    ],
    [
     "Paz",
@@ -168,17 +168,17 @@
     "Konser"
    ],
    [
-    "11 Ara'ya",
-    "kadar",
-    "Şerefe!",
-    "İstanbul Devlet Tiyatrosu · Mecidiyeköy Stüdyo Sahne · 8–11 Aralık",
-    "Tiyatro"
-   ],
-   [
     "13 Ara'ya",
     "kadar",
     "Hayat Ağacı",
     "Sergi · AKM Galeri",
+    "Sergi"
+   ],
+   [
+    "14 Ara'ya",
+    "kadar",
+    "İbrahim Zaman'a Saygı",
+    "Sergi · Türkiye Fotoğraf Vakfı",
     "Sergi"
    ],
    [
@@ -189,10 +189,31 @@
     "Salt"
    ],
    [
+    "29 Ara'ya",
+    "kadar",
+    "İkinci Bakış",
+    "Sergi · Sevan Bıçakçı, Galataport İstanbul Paket Postanesi",
+    "Sergi"
+   ],
+   [
     "10 Oca'ya",
     "kadar",
     "Mutluluk Garanti!",
     "24 sanatçının 34 eseri · Taksim Sanat · ücretsiz",
+    "Sergi"
+   ],
+   [
+    "7 Şub'a",
+    "kadar",
+    "Yerli Sanayi, Uluslararası İtibar",
+    "Sergi · Rahmi M. Koç Müzesi",
+    "Sergi"
+   ],
+   [
+    "12 Şub'a",
+    "kadar",
+    "Ara Güler: Küçük Macaristan",
+    "Fotoğraf sergisi · Macar Kültür Merkezi, Kağıthane",
     "Sergi"
    ],
    [
@@ -247,7 +268,7 @@
    [
     "2026-12-16",
     "Öylece Durur Zaman",
-    "İBB Şehir Tiyatroları · Müze Gazhane · 16–19 Aralık"
+    "İBB Şehir Tiyatroları · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 16–19 Aralık"
    ],
    [
     "2026-12-16",
@@ -295,9 +316,24 @@
     "Volkswagen Arena"
    ],
    [
+    "2026-12-20",
+    "Zamanın Tınıları",
+    "Rezonans, ses ve müzik performansı · Salt Galata · 16.00"
+   ],
+   [
+    "2026-12-20",
+    "Sevdalı Bulut",
+    "İBB Şehir Tiyatroları çocuk oyunu · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 13.00 ve 16.00"
+   ],
+   [
     "2026-12-23",
     "İstila!",
     "İBB Şehir Tiyatroları yeni oyun · Müze Gazhane Meydan Sahne · 2 Ocak'a kadar"
+   ],
+   [
+    "2026-12-23",
+    "Kahvaltıya Kalsana",
+    "İBB Şehir Tiyatroları · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 23–30 Aralık"
    ],
    [
     "2026-12-24",
@@ -327,21 +363,21 @@
   ]
  },
  "cinema": {
-  "lede": "Bu hafta (11 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 11 Aralık programından.",
+  "lede": "Bu hafta (11 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 12 Aralık programından.",
   "films": [
    [
     1,
     "Hayalet Şarkısı",
     "Geister · Fatih Akın",
     "Dram, fantastik, romantik · Eren M. Güvercin, Mariam Dawoud, Lama Alhalabi",
-    "Kadıköy Sineması · 13:50, 19:20"
+    "Kadıköy Sineması · 13:00"
    ],
    [
     1,
     "Seni İstiyorum",
     "I Want Your Sex · Gregg Araki",
     "Gerilim, komedi · Olivia Wilde, Cooper Hoffman, Mason Gooding",
-    "Kadıköy Sineması · 13:20, 17:40, 23:45"
+    "Kadıköy Sineması · 11:00, 23:45"
    ],
    [
     1,
@@ -365,11 +401,32 @@
     "Seanslar için Beyazperde"
    ],
    [
+    1,
+    "Das geträumte Abenteuer",
+    "Valeska Grisebach",
+    "Yana Radeva, Syuleyman Alilov Letifov, Hristo Dimitrov",
+    "Seanslar için Beyazperde"
+   ],
+   [
+    1,
+    "Dune: Çöl Gezegeni",
+    "Dune · Denis Villeneuve",
+    "Bilimkurgu · Timothée Chalamet, Rebecca Ferguson, Oscar Isaac",
+    "Seanslar için Beyazperde"
+   ],
+   [
+    1,
+    "Dune: Çöl Gezegeni Bölüm İki",
+    "Dune: Part Two · Denis Villeneuve",
+    "Bilimkurgu · Timothée Chalamet, Zendaya, Rebecca Ferguson",
+    "Seanslar için Beyazperde"
+   ],
+   [
     0,
     "2 Aile Arasında",
     "Ozan Açıktan · 4 Aralık",
     "Aile, komedi · Engin Günaydın, Demet Evgar, Erdal Özyağcılar",
-    "Kadıköy Sineması · 11:00, 15:00, 17:45, 21:15, 23:00"
+    "Kadıköy Sineması · 11:00, 15:00, 18:00, 21:00, 23:00"
    ],
    [
     0,
@@ -425,7 +482,7 @@
     "İdeal Koca",
     "Wicker · 27 Kasım",
     "Dram, fantastik, komedi · Olivia Colman, Alexander Skarsgård",
-    "Kadıköy Sineması · 15:45"
+    "Seanslar için Beyazperde"
    ],
    [
     0,
@@ -488,7 +545,7 @@
     "Artakalan",
     "Yeşim Ustaoğlu · 20 Kasım",
     "Dram · Öykü Karayel, Metin Akdülger",
-    "Kadıköy Sineması · 11:00"
+    "Seanslar için Beyazperde"
    ],
    [
     0,
@@ -504,15 +561,11 @@
     "Kadıköy Pasajı No:25, General Asım Gündüz Cad. · 2 salon",
     [
      "2 Aile Arasında 11:00",
-     "Artakalan 11:00",
-     "Seni İstiyorum 13:20",
-     "Hayalet Şarkısı 13:50",
+     "Seni İstiyorum 11:00",
+     "Hayalet Şarkısı 13:00",
      "2 Aile Arasında 15:00",
-     "İdeal Koca 15:45",
-     "Seni İstiyorum 17:40",
-     "2 Aile Arasında 17:45",
-     "Hayalet Şarkısı 19:20",
-     "2 Aile Arasında 21:15",
+     "2 Aile Arasında 18:00",
+     "2 Aile Arasında 21:00",
      "2 Aile Arasında 23:00",
      "Seni İstiyorum 23:45"
     ],
