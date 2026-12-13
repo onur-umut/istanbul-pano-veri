@@ -1,137 +1,60 @@
 {
  "schema": 1,
- "updated": "2026-12-12T07:30:00+03:00",
- "updated_text": "12 Aralık 2026, 07:30",
+ "updated": "2026-12-13T07:30:00+03:00",
+ "updated_text": "13 Aralık 2026, 07:30",
  "news": [
   [
    "Hava",
-   "11 Ara",
-   "AKOM'dan Cumartesi için sarı kodlu sağanak uyarısı",
-   "AKOM'a göre yağış 12 Aralık Cumartesi 14.00 civarında başlayacak, 17.00–22.00 arasında yer yer kuvvetli sağanak şeklinde sürecek ve gece yarısına doğru sona erecek. Metrekareye 15–35 kg yağış, saatte 30–60 km kuzeyli rüzgâr ve Balkanlar üzerinden gelen soğuk hava ile sıcaklıkların 10–12°'den 5–7°'ye düşmesi bekleniyor.",
-   "https://www.internethaber.com/akom-istanbulu-12-aralik-icin-uyardi-kuvvetli-saganak-o-saatte-baslayacak-2471845h.htm",
-   "İnternet Haber"
+   "12 Ara",
+   "Akşam sağanağı: Beylikdüzü'nde yol çöktü, Kadıköy'de ağaç devrildi",
+   "Cumartesi akşamı etkili olan sağanakta Beylikdüzü Dereağzı Mahallesi'nde yol çöktü, çukura düşen bir otomobil ekiplerce çıkarıldı; Kadıköy'de bir ağaç devrildi. Levent ve Beşiktaş'ta otobüs gecikmeleri nedeniyle yolcular duraklarda ve metro girişlerinde bekledi. Habere göre yaralı bildirilmedi.",
+   "https://www.memurlar.net/haber/1187043/istanbul-da-saganak-hayati-olumsuz-etkiledi.html",
+   "Memurlar.net (AA)"
   ],
   [
-   "Su",
-   "11 Ara",
-   "Barajlarda doluluk yüzde 74,67'ye çıktı",
-   "İSKİ verilerine göre İstanbul barajlarının ortalama doluluğu bir gün önceki yüzde 74,50'den yüzde 74,67'ye yükseldi. Darlık Barajı yüzde 100 dolu; en düşük oran yüzde 22,70 ile Pabuçdere'de.",
-   "https://sabah.com.tr/galeri/yasam/11-aralik-2026-baraj-doluluk-oranlari-aciklandi-istanbul-ankara-izmir-ve-bursada-son-durum",
-   "Sabah"
-  ],
-  [
-   "Güvenlik",
-   "11 Ara",
-   "İstanbul ve Tekirdağ'da suç örgütü operasyonu: 14 gözaltı",
-   "Gaziosmanpaşa Cumhuriyet Başsavcılığı koordinasyonunda 18 adrese düzenlenen operasyonda 14 şüpheli yakalandı. Soruşturma Sultangazi'de iş yerlerine yönelik silahlı saldırılar, Arnavutköy'de bir araca takip cihazı yerleştirilmesi ve Başakşehir'de seyir halindeki araca ateş açılmasını kapsıyor; 4 ruhsatsız tabanca ve 1.230 fişek ele geçirildi.",
-   "https://www.hurriyet.com.tr/yerel-haberler/istanbul/istanbul-ve-tekirdagda-suc-orgutu-operasyonund-43410319",
-   "Hürriyet"
-  ],
-  [
-   "Yangın",
-   "11 Ara",
-   "Sultangazi'de tekstil atölyesinin deposunda yangın",
-   "İsmetpaşa Mahallesi'ndeki 5 katlı tekstil atölyesinin bodrum katında bulunan yaklaşık 1.000 m²'lik depoda yangın çıktı. Bölgeye çok sayıda itfaiye, polis ve sağlık ekibi sevk edildi; habere göre yaralı bildirilmedi, yangının nedeni araştırılıyor.",
-   "https://tr.shafaqna.com/archives/505318/istanbulda-korkutan-yangin-bolgeye-cok-sayida-itfaiye-ve-acil-mudahale-ekibi-sevk-edildi/",
-   "Shafaqna"
+   "Afet",
+   "13 Ara",
+   "Ümraniye'de istinat duvarı çöktü, evde mahsur kalan 3 kişi kurtarıldı",
+   "Topağacı Mahallesi'nde sağanağın ardından kayan toprak bir gecekondunun önündeki istinat duvarını yıktı ve evin girişini kapattı. Saat 22.30 sıralarındaki olayda dışarı çıkamayan 3 kişiyi itfaiye ekipleri kurtardı.",
+   "https://www.memurlar.net/haber/1187057/umraniye-de-istinat-duvari-coktu-evde-mahsur-kalan-3-kisi-kurtarildi.html",
+   "Memurlar.net"
   ],
   [
    "Ulaşım",
    "12 Ara",
-   "Söğütlüçeşme–Haydarpaşa arasında test sürüşü",
-   "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu'nun bugünkü programında Söğütlüçeşme İstasyonu'ndan Haydarpaşa Garı'na test sürüşü ve ardından Haydarpaşa'da basın açıklaması yer alıyor.",
-   "https://www.memurlar.net/haber/1186955/12-aralik-2026-dan-onemli-gundem-basliklari.html",
-   "Memurlar.net"
+   "Haydarpaşa Garı'na 13 yıl sonra ilk test sürüşü",
+   "Bakanlar Abdulkadir Uraloğlu ve Mehmet Nuri Ersoy, yerli hızlı tren setiyle Söğütlüçeşme'den Haydarpaşa'ya yapılan test sürüşüne katıldı. Uraloğlu, çalışmalar tamamlanınca garın şehirlerarası ve uluslararası seferlerle buluşacağını söyledi; kesin tarih verilmedi.",
+   "https://www.aa.com.tr/tr/ekonomi/bakan-uraloglu-haydarpasa-garini-yeniden-tren-sesiyle-bulusturmanin-mutlulugunu-yasiyoruz/4156782",
+   "AA"
   ],
   [
-   "Elektrik",
+   "Soruşturma",
    "12 Ara",
-   "Dört ilçede planlı elektrik kesintisi",
-   "Cumartesi günü Avcılar (Ambarlı çevresi, 09.00–17.00), Bağcılar (Kemalpaşa ve Fatih mahallelerindeki bazı sokaklar, 10.00–18.00), Bahçelievler (09.00–17.00) ve Kadıköy Erenköy'de (09.30–12.30) belirli adreslerde planlı kesinti var. Kesintiler ilçenin tamamını kapsamıyor; adres sorgusu için BEDAŞ ve AYEDAŞ'a bakılmalı.",
-   "https://dokuzeylul.com/istanbulda-12-aralik-elektrik-kesintisi-avcilar-bagcilar-ve-kadikoyde-saatler",
-   "Dokuz Eylül"
+   "İBB kripto para soruşturmasında 11 tutuklama",
+   "Suçtan elde edildiği öne sürülen gelirin kripto para platformlarıyla yurt dışına aktarıldığı iddiasıyla yürütülen soruşturmada adliyeye sevk edilen şüphelilerden 11'i tutuklandı, 9'u hakkında adli kontrol uygulandı. İBB Genel Sekreteri Volkan Demir daha önce yurt dışı yasağıyla serbest bırakılmıştı.",
+   "https://www.ntv.com.tr/turkiye/ibbye-kripto-para-sorusturmasi-11-kisi-tutuklandi-1754990",
+   "NTV"
+  ],
+  [
+   "Havalimanı",
+   "13 Ara",
+   "İstanbul Havalimanı'nda boarding masasında doğum",
+   "Taşkent'e gitmek üzere uçağa binen 7 aylık hamile bir yolcunun sancıları başlayınca kabin ekibi ilk müdahaleyi yaptı; yolcu indirildi ve B1B körükte boarding masasında kız bebeğini dünyaya getirdi. Anne ve bebeğin durumunun iyi olduğu, tedbiren hastaneye kaldırıldıkları bildirildi.",
+   "https://www.haberler.com/guncel/istanbul-havalimani-nda-7-aylik-hamile-yolcu-20520173-haberi/",
+   "Haberler.com"
+  ],
+  [
+   "Hava",
+   "13 Ara",
+   "Pazar: sabah yağmur diniyor, akşam açık ve soğuk",
+   "Tahminlere göre yağış en çok 04.00–06.00 arasında etkili olacak, 07.00'den itibaren azalacak. Öğleden itibaren bulutlar dağılıp hava parçalı bulutlu ve yer yer güneşli olacak; öğleden sonra yağış beklenmiyor, akşam gökyüzü açık ama hava oldukça soğuk.",
+   "https://www.karar.com/guncel-haberler/istanbulda-13-aralik-pazar-gunu-disari-cikacaklar-saatlere-dikkat-sabah-2089866",
+   "Karar"
   ]
  ],
  "culture": {
-  "lede": "12–13 Aralık hafta sonu programı, süren sergiler ve önümüzdeki haftalardaki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "13 Aralık Pazar programı, 14–17 Aralık'ta öne çıkan oyunlar, süren sergiler ve önümüzdeki haftalardaki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
-   [
-    "12 Ara'ya",
-    "kadar",
-    "Ağrı Dağı Efsanesi",
-    "İBB Şehir Tiyatroları · Harbiye Muhsin Ertuğrul Sahnesi · 12 Aralık 15.00 ve 20.00",
-    "Tiyatro"
-   ],
-   [
-    "Cmt",
-    "12 Ara",
-    "Oscar",
-    "İBB Şehir Tiyatroları · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 15.00 ve 20.00 (biletler tükendi)",
-    "Müze Gazhane"
-   ],
-   [
-    "Cmt",
-    "12 Ara",
-    "İkinci Perdenin Başı",
-    "İBB Şehir Tiyatroları · Müze Gazhane Meydan Sahne · son gün",
-    "Müze Gazhane"
-   ],
-   [
-    "Cmt",
-    "12 Ara",
-    "Lysistrata",
-    "İstanbul Devlet Tiyatrosu · AKM Tiyatro Salonu · 15.00 ve 20.00",
-    "Tiyatro"
-   ],
-   [
-    "Cmt",
-    "12 Ara",
-    "Aslan Kral Kork",
-    "İstanbul Devlet Tiyatrosu · Mecidiyeköy Stüdyo Sahne",
-    "Tiyatro"
-   ],
-   [
-    "Cmt",
-    "12 Ara",
-    "Edusa",
-    "Opera · AKM Türk Telekom Opera Salonu · 15.00",
-    "Opera"
-   ],
-   [
-    "Cmt",
-    "12 Ara",
-    "Denizaşırı sergi turu",
-    "Özer Kabaş ve Zamanları · Salt Beyoğlu · 13.30",
-    "Salt"
-   ],
-   [
-    "Cmt",
-    "12 Ara",
-    "Şarkılı Bahçe",
-    "2–3 yaş çocuk atölyesi · Arter, -1. kat Atölye · 12.00",
-    "Arter"
-   ],
-   [
-    "Cmt",
-    "12 Ara",
-    "Chromas",
-    "Vokal grubu konseri, yeni eser dünya prömiyeri · Zorlu PSM Turkcell Platinum Sahnesi",
-    "Konser"
-   ],
-   [
-    "Cmt",
-    "12 Ara",
-    "Queen For Strings",
-    "AKM Türk Telekom Opera Salonu · 21.30",
-    "Konser"
-   ],
-   [
-    "Cmt",
-    "12 Ara",
-    "Yalın",
-    "Konser · Volkswagen Arena · 13 Aralık'ta da",
-    "Konser"
-   ],
    [
     "Paz",
     "13 Ara",
@@ -166,6 +89,34 @@
     "Müziğin Parfümü",
     "Konser · AKM Tiyatro Salonu",
     "Konser"
+   ],
+   [
+    "Pzt",
+    "14 Ara",
+    "Baba",
+    "Tiyatro · Zorlu PSM Turkcell Platinum Sahnesi",
+    "Tiyatro"
+   ],
+   [
+    "Sal",
+    "15 Ara",
+    "Satıcının Ölümü",
+    "Tiyatro · Zorlu PSM Turkcell Sahnesi",
+    "Tiyatro"
+   ],
+   [
+    "Çar",
+    "16 Ara",
+    "Seyfi Bey",
+    "Tiyatro · Beşiktaş Belediyesi Akatlar Kültür Merkezi",
+    "Tiyatro"
+   ],
+   [
+    "Per",
+    "17 Ara",
+    "Shirley Valentine",
+    "Tiyatro · Ses 1885 – Ortaoyuncular Tiyatrosu",
+    "Tiyatro"
    ],
    [
     "13 Ara'ya",
@@ -261,11 +212,6 @@
   ],
   "upcoming": [
    [
-    "2026-12-12",
-    "Kovacs",
-    "IF Performance Hall"
-   ],
-   [
     "2026-12-16",
     "Öylece Durur Zaman",
     "İBB Şehir Tiyatroları · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 16–19 Aralık"
@@ -311,6 +257,11 @@
     "Salt Galata · 15.00"
    ],
    [
+    "2026-12-19",
+    "Levent Yüksel",
+    "Konser · Jolly Joker Atakent Tema"
+   ],
+   [
     "2026-12-20",
     "Duman",
     "Volkswagen Arena"
@@ -324,6 +275,11 @@
     "2026-12-20",
     "Sevdalı Bulut",
     "İBB Şehir Tiyatroları çocuk oyunu · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 13.00 ve 16.00"
+   ],
+   [
+    "2026-12-20",
+    "Evgeny Grinko",
+    "Konser · Maximum UNIQ Hall"
    ],
    [
     "2026-12-23",
@@ -359,11 +315,16 @@
     "2026-12-27",
     "Dolu Kadehi Ters Tut",
     "Bostancı Gösteri Merkezi · 20.00"
+   ],
+   [
+    "2026-12-30",
+    "Kenan Doğulu · Symphonity",
+    "Zorlu PSM Turkcell Sahnesi"
    ]
   ]
  },
  "cinema": {
-  "lede": "Bu hafta (11 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 12 Aralık programından.",
+  "lede": "Bu hafta (11 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 12 Aralık programından; 13 Aralık programına ulaşılamadı.",
   "films": [
    [
     1,
