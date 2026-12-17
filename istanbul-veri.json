@@ -1,81 +1,60 @@
 {
  "schema": 1,
- "updated": "2026-12-16T07:28:00+03:00",
- "updated_text": "16 Aralık 2026, 07:28",
+ "updated": "2026-12-17T07:26:00+03:00",
+ "updated_text": "17 Aralık 2026, 07:26",
  "news": [
   [
    "Hava",
-   "16 Ara",
-   "Marmara'daki fırtına uyarısı sabah 10.00'da sona eriyor",
-   "24 Saat Gazetesi'nin Meteoroloji verilerine dayanan haberine göre fırtına etkisini kaybediyor; İstanbul bugün bulutlu ve soğuk, sıcaklık ilçelere göre 2–4° ile 7–9° arasında. Yer yer sis bekleniyor; sürücülere köprü ve viyadüklerde dikkatli olmaları öneriliyor.",
-   "https://www.24saatgazetesi.com/istanbul-16-aralik-2026-ilce-ilce-hava-durumu-firtina-etkisini-kaybediyor-soguk-hava-suruyor",
+   "17 Ara",
+   "Soğuk hava etkisini yitiriyor: sabah sis ve kırağı, gündüz güneşli",
+   "24 Saat'in AKOM verilerine dayanan haberine göre kent genelinde sıcaklık bugün 5–9° arasında; sabah 0–5° ile hissedilen sıcaklık yer yer -2°'ye iniyor. Gece ve sabah saatlerinde sis, yüksek nem ve kırağı bekleniyor; 17–22 Aralık arasında yağış öngörülmüyor.",
+   "https://www.24saatgazetesi.com/17-aralik-2026-persembe-istanbul-hava-durumu-soguk-hava-etkisini-yitiriyor",
    "24 Saat"
+  ],
+  [
+   "Ulaşım",
+   "16 Ara",
+   "M12 Göztepe–Ümraniye metrosu yılbaşına kadar ücretsiz",
+   "İBB Meclisi, 19 Aralık'ta hizmete girmesi planlanan Ümraniye–Ataşehir–Göztepe metro hattının açılıştan yılbaşına kadar ücretsiz olmasını oy birliğiyle kabul etti. Amaç, yolcuların yeni hattı kullanma alışkanlığı kazanması.",
+   "https://www.tv100.com/ibb-meclisinden-karar-cikti-yilbasina-kadar-ucretsiz-olacak-haber-883560",
+   "TV100"
+  ],
+  [
+   "Hava",
+   "16 Ara",
+   "AKOM: sıcaklıklar mevsim normallerinin üzerine, 16°'ye kadar çıkacak",
+   "AKOM'un haftalık tahminine göre Perşembeden itibaren hava büyük ölçüde güneşli; 22 Aralık Salı'ya kadar kent genelinde yağış beklenmiyor. Sıcaklık 13–16°'ye yükselecek, poyraz saatte 20–50 km hızla esecek.",
+   "https://www.karar.com/sehir-haberleri/akom-duyurdu-istanbulda-sicakliklar-16-dereceye-kadar-cikacak-2090563",
+   "Karar"
   ],
   [
    "Eğitim",
-   "16 Ara",
-   "İstanbul'da okullar Çarşamba günü açık",
-   "Yeni Alanya'nın 16 Aralık sabahı yayımladığı habere göre Valilikten kent genelinde tatil açıklaması gelmedi; 16 Aralık MEB takviminde olağan ders günü. Bir sonraki planlı ara 25 Ocak–5 Şubat yarıyıl tatili.",
-   "https://www.yenialanya.com/bugun-istanbulda-okullar-tatil-mi-16-aralik-2026-carsamba",
+   "17 Ara",
+   "İstanbul'da okullar Perşembe günü açık",
+   "Yeni Alanya'nın 17 Aralık sabahı yayımladığı habere göre Valilikten kent genelinde tatil kararı açıklanmadı; Perşembe MEB takviminde olağan ders günü. Olası kararlar Valilik ve kaymakamlıkların resmi hesaplarından duyuruluyor.",
+   "https://www.yenialanya.com/bugun-istanbulda-okullar-tatil-mi-17-aralik-2026-persembe",
    "Yeni Alanya"
   ],
   [
-   "Ulaşım",
-   "15 Ara",
-   "Yağmurlu akşamda trafik yoğunluğu yüzde 89'a çıktı",
-   "İBB trafik yoğunluk haritasına göre iş çıkışı saatlerinde yağmurun da etkisiyle yoğunluk kent genelinde ve her iki yakada %89'a ulaştı; ana arterlerde ve sahil yollarında araçlar yer yer durma noktasına geldi.",
-   "https://www.sozcu.com.tr/istanbul-trafik-15-aralik-2026-p389896",
-   "Sözcü"
+   "Altyapı",
+   "16 Ara",
+   "32 ilçede planlı elektrik kesintisi",
+   "BEDAŞ ve AYEDAŞ'ın planlı bakım ve şebeke çalışmaları nedeniyle Avrupa Yakası'nda 20, Anadolu Yakası'nda 12 ilçede kesinti yapıldı; bazı mahallelerde elektrik 8 saate kadar verilemedi. Güncel saatler dağıtım şirketlerinin duyurularında.",
+   "https://www.cnnturk.com/turkiye/galeri/istanbul-elektrik-kesintisi-16-aralik-bedas-ve-ayedas-duyurdu-32-ilcede-elektrikler-ne-zaman-gelecek-3507935",
+   "CNN Türk"
   ],
   [
-   "Hava",
-   "15 Ara",
-   "Valilikten fırtına uyarısı: rüzgâr saatte 75 km'ye ulaşabilir",
-   "İstanbul Valiliği, Marmara ve Batı Karadeniz'in batısında Salı akşamından itibaren kuzey ve kuzeydoğu yönlerden 50–75 km/sa hızla fırtına beklendiğini, rüzgârın Çarşamba sabahı zayıflayacağını duyurdu ve vatandaşları tedbirli olmaya çağırdı.",
-   "https://www.dunya.com/gundem/istanbula-firtina-geliyor-saat-verildi-valilik-meteoroloji-ve-akomdan-pes-pese-uyarilar-haberi-851056",
-   "Dünya"
-  ],
-  [
-   "Hava",
-   "15 Ara",
-   "AKOM: Perşembeden itibaren güneşli, sıcaklık 16°'ye kadar",
-   "İBB AKOM'un haftalık tahminine göre Çarşambadan sonraki günlerde yağış beklenmiyor; 17 Aralık'tan itibaren hava büyük ölçüde açık, en yüksek sıcaklık 21 Aralık'ta 16° civarına çıkıyor.",
-   "https://www.sozcu.com.tr/valilikten-3-gun-uyarisi-bir-gunumuz-digerini-tutmayacak-p389812",
-   "Sözcü"
-  ],
-  [
-   "Ulaşım",
-   "15 Ara",
-   "Fırtına uyarısına rağmen vapur seferlerinde iptal yok",
-   "24 Saat'in Şehir Hatları'nın iptal listesine dayanan haberine göre 15 Aralık öğleden sonra itibarıyla iptal edilen sefer bulunmuyordu; Üsküdar–Beşiktaş hattı da çalışıyordu. Yolculara kalkış öncesi duyuruları takip etmeleri öneriliyor.",
-   "https://www.24saatgazetesi.com/15-aralik-istanbulda-vapurlar-calisiyor-mu-istanbul-vapur-seferleri",
-   "24 Saat"
+   "Kent",
+   "17 Ara",
+   "Arnavutköy'de Kardeş Aile Sosyal Konut projesinin temeli atılıyor",
+   "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Arnavutköy Sazlıbosna'daki projenin temel atma törenine 14.30'da katılacak. Günün diğer İstanbul gündeminde TCMB veri açıklamaları ve Eczacıbaşı ile VakıfBank'ın CEV Kadınlar Şampiyonlar Ligi maçları var.",
+   "https://www.memurlar.net/haber/1187472/17-aralik-2026-dan-onemli-gundem-basliklari.html",
+   "Memurlar.net"
   ]
  ],
  "culture": {
-  "lede": "16–20 Aralık günlerinde öne çıkan oyunlar, AKM programı, süren sergiler ve önümüzdeki haftalardaki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "17–20 Aralık günlerinde öne çıkan oyunlar, AKM programı, süren sergiler ve önümüzdeki haftalardaki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
-   [
-    "Çar",
-    "16 Ara",
-    "Seyfi Bey",
-    "Tiyatro · Beşiktaş Belediyesi Akatlar Kültür Merkezi",
-    "Tiyatro"
-   ],
-   [
-    "Çar",
-    "16 Ara",
-    "Süt Kardeşler",
-    "Tiyatro · Küçükçekmece Cennet Kültür ve Sanat Merkezi · 20.30",
-    "Tiyatro"
-   ],
-   [
-    "Çar",
-    "16 Ara",
-    "Toprağın Sesi",
-    "Dans gösterisi · AKM Tiyatro Salonu · 20.00",
-    "Dans"
-   ],
    [
     "Per",
     "17 Ara",
@@ -105,6 +84,27 @@
     "Tiyatro"
    ],
    [
+    "Per",
+    "17 Ara",
+    "Sivrisinekler",
+    "İBB Şehir Tiyatroları · Müze Gazhane · 16–19 Aralık",
+    "Tiyatro"
+   ],
+   [
+    "Per",
+    "17 Ara",
+    "Fark Yok Sevgi Var",
+    "Sergi · AKM Tiyatro Fuaye · 17–20 Aralık",
+    "Sergi"
+   ],
+   [
+    "Cum",
+    "18 Ara",
+    "Bergüzar Korel · Hatırladıkça",
+    "Zorlu PSM Vestel Amfi",
+    "Konser"
+   ],
+   [
     "Cum",
     "18 Ara",
     "Sevgili Arsız Ölüm Dirmit",
@@ -119,11 +119,25 @@
     "Konser"
    ],
    [
+    "Cmt",
+    "19 Ara",
+    "Adı Güzel Kendi Güzel",
+    "Ebru ve hilye-i şerif sergisi açılıyor · Hırka-i Şerif Vakfı Kültür Merkezi, Fatih",
+    "Sergi"
+   ],
+   [
     "Paz",
     "20 Ara",
     "Fındıkkıran Müzikali",
     "AKM Tiyatro Salonu · 15.00",
     "Müzikal"
+   ],
+   [
+    "Paz",
+    "20 Ara",
+    "Hüzzam Ayini",
+    "Dede Efendi · AKM Tiyatro Salonu",
+    "Konser"
    ],
    [
     "Paz",
@@ -247,21 +261,6 @@
   ],
   "upcoming": [
    [
-    "2026-12-16",
-    "Öylece Durur Zaman",
-    "İBB Şehir Tiyatroları · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 16–19 Aralık"
-   ],
-   [
-    "2026-12-16",
-    "Hung Tongue",
-    "Slavs and Tatars, konuşma-performans · Salt Beyoğlu · 18.30"
-   ],
-   [
-    "2026-12-16",
-    "Bize Yalan Söylediler: Mimarlıkta Emek Üzerine",
-    "Kitap lansmanı ve söyleşi · Salt Galata · 18.30"
-   ],
-   [
     "2026-12-17",
     "İşi Olmayan Giremez sergi turu",
     "Aslı Odman ve Görkem Akgöz ile · Salt Galata · 18.30"
@@ -278,13 +277,13 @@
    ],
    [
     "2026-12-18",
-    "Avengers: Doomsday ve Dune: Çöl Gezegeni Bölüm Üç",
+    "Avengers: Doomsday, Dune: Çöl Gezegeni Bölüm Üç, Her Defa",
     "Vizyona giriyor · Beyazperde vizyon takvimi"
    ],
    [
     "2026-12-19",
     "M12 Göztepe–Ümraniye metrosu açılışı",
-    "İBB'nin duyurduğu tarih"
+    "İBB'nin duyurduğu tarih · İBB Meclisi kararıyla yılbaşına kadar ücretsiz"
    ],
    [
     "2026-12-19",
@@ -369,21 +368,21 @@
   ]
  },
  "cinema": {
-  "lede": "Bu hafta (11 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 15 Aralık Salı programından; 16 Aralık programına ulaşılamadı. 18 Aralık Cuma'nın öne çıkanları: Avengers: Doomsday ve Dune: Çöl Gezegeni Bölüm Üç.",
+  "lede": "Bu hafta (11 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 17 Aralık Perşembe programından. Yarın (18 Aralık Cuma) vizyona girenler: Avengers: Doomsday, Dune: Çöl Gezegeni Bölüm Üç ve Her Defa.",
   "films": [
    [
     1,
     "Hayalet Şarkısı",
     "Geister · Fatih Akın",
     "Dram, fantastik, romantik · Eren M. Güvercin, Mariam Dawoud, Lama Alhalabi",
-    "Kadıköy Sineması · 13:50, 19:20, 21:15"
+    "Kadıköy Sineması · 13:50, 19:20"
    ],
    [
     1,
     "Seni İstiyorum",
     "I Want Your Sex · Gregg Araki",
     "Gerilim, komedi · Olivia Wilde, Cooper Hoffman, Mason Gooding",
-    "Kadıköy Sineması · 17:40"
+    "Kadıköy Sineması · 13:20, 17:40"
    ],
    [
     1,
@@ -432,7 +431,7 @@
     "2 Aile Arasında",
     "Ozan Açıktan · 4 Aralık",
     "Aile, komedi · Engin Günaydın, Demet Evgar, Erdal Özyağcılar",
-    "Kadıköy Sineması · 11:00, 13:45, 18:30, 21:30"
+    "Kadıköy Sineması · 11:00, 15:00, 18:00, 21:00"
    ],
    [
     0,
@@ -568,14 +567,15 @@
     [
      "2 Aile Arasında 11:00",
      "Artakalan 11:00",
-     "2 Aile Arasında 13:45",
+     "Seni İstiyorum 13:20",
      "Hayalet Şarkısı 13:50",
+     "2 Aile Arasında 15:00",
      "İdeal Koca 15:45",
      "Seni İstiyorum 17:40",
-     "2 Aile Arasında 18:30",
+     "2 Aile Arasında 18:00",
      "Hayalet Şarkısı 19:20",
-     "Hayalet Şarkısı 21:15",
-     "2 Aile Arasında 21:30"
+     "2 Aile Arasında 21:00",
+     "Aç Gözünü 21:15"
     ],
     "https://www.beyazperde.com/sinemalar/sinema-T0194/"
    ],
