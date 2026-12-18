@@ -1,15 +1,39 @@
 {
  "schema": 1,
- "updated": "2026-12-17T07:26:00+03:00",
- "updated_text": "17 Aralık 2026, 07:26",
+ "updated": "2026-12-18T07:32:00+03:00",
+ "updated_text": "18 Aralık 2026, 07:32",
  "news": [
   [
    "Hava",
-   "17 Ara",
-   "Soğuk hava etkisini yitiriyor: sabah sis ve kırağı, gündüz güneşli",
-   "24 Saat'in AKOM verilerine dayanan haberine göre kent genelinde sıcaklık bugün 5–9° arasında; sabah 0–5° ile hissedilen sıcaklık yer yer -2°'ye iniyor. Gece ve sabah saatlerinde sis, yüksek nem ve kırağı bekleniyor; 17–22 Aralık arasında yağış öngörülmüyor.",
-   "https://www.24saatgazetesi.com/17-aralik-2026-persembe-istanbul-hava-durumu-soguk-hava-etkisini-yitiriyor",
+   "18 Ara",
+   "Güne pus ve sisle başlayan İstanbul'da hava parçalı bulutlu",
+   "24 Saat'in MGM değerlendirmelerine dayanan raporuna göre ilçelerde sıcaklık 3 ile 12° arasında. Kuzeydoğulu serin rüzgâr Sarıyer, Beykoz, Şile ve Adalar'da daha belirgin; sabah kuzey ve yüksek kesimlerde pus ve yer yer sis, bazı ilçelerde hafif sağanak bekleniyor.",
+   "https://www.24saatgazetesi.com/18-aralik-istanbul-hava-durumu-avrupa-ve-anadolu-yakasinda-bugun-yagmur-var-mi",
    "24 Saat"
+  ],
+  [
+   "Eğitim",
+   "18 Ara",
+   "İstanbul'da okullar Cuma günü açık",
+   "Yeni Alanya'nın sabah 06.36'da yayımladığı habere göre Valilikten tatil kararı açıklanmadı; 18 Aralık MEB takviminde olağan ders günü. Meteoroloji'nin uyarı listesinde İstanbul için kayıt bulunmuyor.",
+   "https://www.yenialanya.com/bugun-istanbulda-okullar-tatil-mi-18-aralik-2026-cuma",
+   "Yeni Alanya"
+  ],
+  [
+   "Kent",
+   "17 Ara",
+   "Arnavutköy'de 167 sosyal konutun temeli atıldı",
+   "Bakan Mahinur Özdemir Göktaş, Valilik öncülüğünde Sazlıbosna'da yapılacak Kardeş Aile Sosyal Konut Projesi'nin temel atma törenine katıldı. Yetim ve öksüz çocukların aileleri için yapılacak 2+1 konutların yaklaşık 10 ayda bitmesi, anahtarların gelecek yıl teslim edilmesi planlanıyor.",
+   "https://www.dha.com.tr/yerel-haberler/istanbul/bakan-goktas-kardes-aile-sosyal-konut-projesi-3002560",
+   "DHA"
+  ],
+  [
+   "Kent",
+   "17 Ara",
+   "Esenyurt'ta 15 katlı bina kontrollü yıkımda çöktü",
+   "Kentsel dönüşüm kapsamında boşaltılan bina 16 Aralık öğleden sonra saniyeler içinde yıkıldı, çevrede yoğun toz bulutu oluştu. Alınan güvenlik önlemleri sayesinde düşen moloz kimseye zarar vermedi.",
+   "https://www.dha.com.tr/yerel-haberler/istanbul/esenyurtta-15-katli-bina-kontrollu-yikim-siras-3002504",
+   "DHA"
   ],
   [
    "Ulaşım",
@@ -20,81 +44,36 @@
    "TV100"
   ],
   [
-   "Hava",
-   "16 Ara",
-   "AKOM: sıcaklıklar mevsim normallerinin üzerine, 16°'ye kadar çıkacak",
-   "AKOM'un haftalık tahminine göre Perşembeden itibaren hava büyük ölçüde güneşli; 22 Aralık Salı'ya kadar kent genelinde yağış beklenmiyor. Sıcaklık 13–16°'ye yükselecek, poyraz saatte 20–50 km hızla esecek.",
-   "https://www.karar.com/sehir-haberleri/akom-duyurdu-istanbulda-sicakliklar-16-dereceye-kadar-cikacak-2090563",
-   "Karar"
-  ],
-  [
-   "Eğitim",
-   "17 Ara",
-   "İstanbul'da okullar Perşembe günü açık",
-   "Yeni Alanya'nın 17 Aralık sabahı yayımladığı habere göre Valilikten kent genelinde tatil kararı açıklanmadı; Perşembe MEB takviminde olağan ders günü. Olası kararlar Valilik ve kaymakamlıkların resmi hesaplarından duyuruluyor.",
-   "https://www.yenialanya.com/bugun-istanbulda-okullar-tatil-mi-17-aralik-2026-persembe",
-   "Yeni Alanya"
-  ],
-  [
-   "Altyapı",
-   "16 Ara",
-   "32 ilçede planlı elektrik kesintisi",
-   "BEDAŞ ve AYEDAŞ'ın planlı bakım ve şebeke çalışmaları nedeniyle Avrupa Yakası'nda 20, Anadolu Yakası'nda 12 ilçede kesinti yapıldı; bazı mahallelerde elektrik 8 saate kadar verilemedi. Güncel saatler dağıtım şirketlerinin duyurularında.",
-   "https://www.cnnturk.com/turkiye/galeri/istanbul-elektrik-kesintisi-16-aralik-bedas-ve-ayedas-duyurdu-32-ilcede-elektrikler-ne-zaman-gelecek-3507935",
-   "CNN Türk"
-  ],
-  [
-   "Kent",
-   "17 Ara",
-   "Arnavutköy'de Kardeş Aile Sosyal Konut projesinin temeli atılıyor",
-   "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş, Arnavutköy Sazlıbosna'daki projenin temel atma törenine 14.30'da katılacak. Günün diğer İstanbul gündeminde TCMB veri açıklamaları ve Eczacıbaşı ile VakıfBank'ın CEV Kadınlar Şampiyonlar Ligi maçları var.",
-   "https://www.memurlar.net/haber/1187472/17-aralik-2026-dan-onemli-gundem-basliklari.html",
-   "Memurlar.net"
+   "Spor",
+   "18 Ara",
+   "Kasımpaşa–Fenerbahçe ve Anadolu Efes–Milano bu akşam",
+   "Süper Lig'in 16. haftasında Kasımpaşa, Fenerbahçe'yi 20.00'de ağırlıyor; Anadolu Efes EuroLeague'de Armani Olimpia Milano ile 20.30'da karşılaşıyor. Beşiktaş'ın yeni forma sırt sponsorluğu 13.45'te Tüpraş Stadı'nda tanıtılacak.",
+   "https://www.ensondakika.com.tr/gundem-ozeti-18-aralik-2026/764806/",
+   "En Son Dakika"
   ]
  ],
  "culture": {
-  "lede": "17–20 Aralık günlerinde öne çıkan oyunlar, AKM programı, süren sergiler ve önümüzdeki haftalardaki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "18–20 Aralık günlerinde öne çıkan oyunlar, AKM programı, süren sergiler ve önümüzdeki haftalardaki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
    [
-    "Per",
-    "17 Ara",
-    "Shirley Valentine",
-    "Tiyatro · Ses 1885 – Ortaoyuncular Tiyatrosu",
-    "Tiyatro"
-   ],
-   [
-    "Per",
-    "17 Ara",
-    "Faust",
-    "Gounod operası · AKM Türk Telekom Opera Salonu · 20.00",
-    "Opera"
-   ],
-   [
-    "Per",
-    "17 Ara",
+    "Cum",
+    "18 Ara",
     "Rumuz Goncagül",
-    "Tiyatro · AKM Tiyatro Salonu · 17–18 Aralık 20.00, 19 Aralık 15.00 ve 20.00",
+    "Tiyatro · AKM Tiyatro Salonu · 18 Aralık 20.00, 19 Aralık 15.00 ve 20.00",
     "Tiyatro"
    ],
    [
-    "Per",
-    "17 Ara",
-    "Uykusuz Bir Rüya, Salim",
-    "Tiyatro · Alan Kadıköy · 20.30",
-    "Tiyatro"
-   ],
-   [
-    "Per",
-    "17 Ara",
+    "Cum",
+    "18 Ara",
     "Sivrisinekler",
-    "İBB Şehir Tiyatroları · Müze Gazhane · 16–19 Aralık",
+    "İBB Şehir Tiyatroları · Müze Gazhane · 19 Aralık'a kadar",
     "Tiyatro"
    ],
    [
-    "Per",
-    "17 Ara",
+    "Cum",
+    "18 Ara",
     "Fark Yok Sevgi Var",
-    "Sergi · AKM Tiyatro Fuaye · 17–20 Aralık",
+    "Sergi · AKM Tiyatro Fuaye · 20 Aralık'a kadar",
     "Sergi"
    ],
    [
@@ -261,21 +240,6 @@
   ],
   "upcoming": [
    [
-    "2026-12-17",
-    "İşi Olmayan Giremez sergi turu",
-    "Aslı Odman ve Görkem Akgöz ile · Salt Galata · 18.30"
-   ],
-   [
-    "2026-12-17",
-    "Sezer Tansuğ filmleri",
-    "Gösterim · Salt Beyoğlu · 18.30"
-   ],
-   [
-    "2026-12-17",
-    "Cemal Kafadar söyleşisi",
-    "Salt Beyoğlu · 19.00"
-   ],
-   [
     "2026-12-18",
     "Avengers: Doomsday, Dune: Çöl Gezegeni Bölüm Üç, Her Defa",
     "Vizyona giriyor · Beyazperde vizyon takvimi"
@@ -368,59 +332,80 @@
   ]
  },
  "cinema": {
-  "lede": "Bu hafta (11 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 17 Aralık Perşembe programından. Yarın (18 Aralık Cuma) vizyona girenler: Avengers: Doomsday, Dune: Çöl Gezegeni Bölüm Üç ve Her Defa.",
+  "lede": "Bu hafta (18 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 18 Aralık Cuma programından.",
   "films": [
    [
     1,
+    "Dune: Çöl Gezegeni Bölüm Üç",
+    "Denis Villeneuve",
+    "Timothée Chalamet, Zendaya, Jason Momoa",
+    "Kadıköy Sineması · 12:00, 17:45, 20:45, 23:59"
+   ],
+   [
+    1,
+    "Avengers: Doomsday",
+    "Joe Russo, Anthony Russo",
+    "Robert Downey Jr., Chris Evans, Chris Hemsworth",
+    "Seanslar için Beyazperde"
+   ],
+   [
+    1,
+    "Her Defa",
+    "Sandra Wollner",
+    "Birgit Minichmayr, Tristan López, Lotte Shirin Keiling",
+    "Seanslar için Beyazperde"
+   ],
+   [
+    0,
+    "Düşlenen Macera",
+    "Das geträumte Abenteuer · Valeska Grisebach · 16 Aralık",
+    "Dram · Yana Radeva, Syuleyman Alilov Letifov, Stoicho Kostadinov",
+    "Seanslar için Beyazperde"
+   ],
+   [
+    0,
     "Hayalet Şarkısı",
-    "Geister · Fatih Akın",
+    "Geister · Fatih Akın · 11 Aralık",
     "Dram, fantastik, romantik · Eren M. Güvercin, Mariam Dawoud, Lama Alhalabi",
-    "Kadıköy Sineması · 13:50, 19:20"
+    "Seanslar için Beyazperde"
    ],
    [
-    1,
+    0,
     "Seni İstiyorum",
-    "I Want Your Sex · Gregg Araki",
+    "I Want Your Sex · Gregg Araki · 11 Aralık",
     "Gerilim, komedi · Olivia Wilde, Cooper Hoffman, Mason Gooding",
-    "Kadıköy Sineması · 13:20, 17:40"
+    "Seanslar için Beyazperde"
    ],
    [
-    1,
+    0,
     "Günahkâr Üçlü",
-    "The Unholy Trinity · Richard Gray",
+    "The Unholy Trinity · Richard Gray · 11 Aralık",
     "Western · Pierce Brosnan, Samuel L. Jackson, Brandon Lessard",
     "Seanslar için Beyazperde"
    ],
    [
-    1,
+    0,
     "Kadim Mavi",
-    "Emir Ziyalar",
+    "Emir Ziyalar · 11 Aralık",
     "Gerilim · Umut Aksoy, Tülin Özen, Barış Kolik",
     "Seanslar için Beyazperde"
    ],
    [
-    1,
+    0,
     "Finnik: Görünmezlik Macerası",
-    "Finnik 2 · Denis Chernov",
+    "Finnik 2 · Denis Chernov · 11 Aralık",
     "Aile, animasyon, komedi",
     "Seanslar için Beyazperde"
    ],
    [
-    1,
-    "Das geträumte Abenteuer",
-    "Valeska Grisebach",
-    "Yana Radeva, Syuleyman Alilov Letifov, Hristo Dimitrov",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    1,
+    0,
     "Dune: Çöl Gezegeni",
     "Dune · Denis Villeneuve",
     "Bilimkurgu · Timothée Chalamet, Rebecca Ferguson, Oscar Isaac",
     "Seanslar için Beyazperde"
    ],
    [
-    1,
+    0,
     "Dune: Çöl Gezegeni Bölüm İki",
     "Dune: Part Two · Denis Villeneuve",
     "Bilimkurgu · Timothée Chalamet, Zendaya, Rebecca Ferguson",
@@ -431,7 +416,7 @@
     "2 Aile Arasında",
     "Ozan Açıktan · 4 Aralık",
     "Aile, komedi · Engin Günaydın, Demet Evgar, Erdal Özyağcılar",
-    "Kadıköy Sineması · 11:00, 15:00, 18:00, 21:00"
+    "Kadıköy Sineması · 15:00"
    ],
    [
     0,
@@ -487,7 +472,7 @@
     "İdeal Koca",
     "Wicker · 27 Kasım",
     "Dram, fantastik, komedi · Olivia Colman, Alexander Skarsgård",
-    "Kadıköy Sineması · 15:45"
+    "Kadıköy Sineması · 23:45"
    ],
    [
     0,
@@ -550,7 +535,7 @@
     "Artakalan",
     "Yeşim Ustaoğlu · 20 Kasım",
     "Dram · Öykü Karayel, Metin Akdülger",
-    "Kadıköy Sineması · 11:00"
+    "Seanslar için Beyazperde"
    ],
    [
     0,
@@ -565,17 +550,12 @@
     "Kadıköy Sineması",
     "Kadıköy Pasajı No:25, General Asım Gündüz Cad. · 2 salon",
     [
-     "2 Aile Arasında 11:00",
-     "Artakalan 11:00",
-     "Seni İstiyorum 13:20",
-     "Hayalet Şarkısı 13:50",
+     "Dune: Çöl Gezegeni Bölüm Üç 12:00",
      "2 Aile Arasında 15:00",
-     "İdeal Koca 15:45",
-     "Seni İstiyorum 17:40",
-     "2 Aile Arasında 18:00",
-     "Hayalet Şarkısı 19:20",
-     "2 Aile Arasında 21:00",
-     "Aç Gözünü 21:15"
+     "Dune: Çöl Gezegeni Bölüm Üç 17:45",
+     "Dune: Çöl Gezegeni Bölüm Üç 20:45",
+     "İdeal Koca 23:45",
+     "Dune: Çöl Gezegeni Bölüm Üç 23:59"
     ],
     "https://www.beyazperde.com/sinemalar/sinema-T0194/"
    ],
