@@ -1,31 +1,47 @@
 {
  "schema": 1,
- "updated": "2026-12-18T07:32:00+03:00",
- "updated_text": "18 Aralık 2026, 07:32",
+ "updated": "2026-12-19T07:45:00+03:00",
+ "updated_text": "19 Aralık 2026, 07:45",
  "news": [
+  [
+   "Ulaşım",
+   "19 Ara",
+   "M12 Göztepe–Ümraniye metrosu bugün açılıyor",
+   "Ümraniye–Ataşehir–Göztepe metro hattının açılış töreni 12.00'de yapılacak. 13 km'lik hatla Ümraniye–Göztepe arasının 21 dakikaya inmesi hedefleniyor; İBB Meclisi kararıyla hat yılbaşına kadar ücretsiz.",
+   "https://www.ensondakika.com.tr/gundem-ozeti-19-aralik-2026/765473/",
+   "En Son Dakika"
+  ],
   [
    "Hava",
    "18 Ara",
-   "Güne pus ve sisle başlayan İstanbul'da hava parçalı bulutlu",
-   "24 Saat'in MGM değerlendirmelerine dayanan raporuna göre ilçelerde sıcaklık 3 ile 12° arasında. Kuzeydoğulu serin rüzgâr Sarıyer, Beykoz, Şile ve Adalar'da daha belirgin; sabah kuzey ve yüksek kesimlerde pus ve yer yer sis, bazı ilçelerde hafif sağanak bekleniyor.",
-   "https://www.24saatgazetesi.com/18-aralik-istanbul-hava-durumu-avrupa-ve-anadolu-yakasinda-bugun-yagmur-var-mi",
-   "24 Saat"
+   "AKOM: hafta sonu yağış yok, Salı ve Perşembe yağmur",
+   "İBB Afet Koordinasyon Merkezi'nin haftalık tahminine göre sıcaklıklar mevsim normallerinin üzerinde, hafta sonu parçalı bulutlu ve 8–15° arasında. 22 Aralık Salı aralıklı, 24 Aralık Perşembe yer yer yağmur bekleniyor; deniz suyu 10°.",
+   "https://www.cumhuriyet.com.tr/turkiye/akom-dan-istanbul-icin-yeni-hava-tahmini-yagmurun-beklendigi-gunler-belli-oldu-2565944",
+   "Cumhuriyet"
   ],
   [
-   "Eğitim",
+   "Spor",
+   "19 Ara",
+   "Galatasaray–Alanyaspor ve Başakşehir–Erzurumspor bugün",
+   "Süper Lig'in 16. haftasında Başakşehir, Erzurumspor FK'yı 16.00'da; Galatasaray, Corendon Alanyaspor'u 19.00'da ağırlıyor. Beşiktaş Divan Kurulu toplantısı 10.30'da Akatlar'da yapılacak.",
+   "https://www.ensondakika.com.tr/gundem-ozeti-19-aralik-2026/765473/",
+   "En Son Dakika"
+  ],
+  [
+   "Gündem",
    "18 Ara",
-   "İstanbul'da okullar Cuma günü açık",
-   "Yeni Alanya'nın sabah 06.36'da yayımladığı habere göre Valilikten tatil kararı açıklanmadı; 18 Aralık MEB takviminde olağan ders günü. Meteoroloji'nin uyarı listesinde İstanbul için kayıt bulunmuyor.",
-   "https://www.yenialanya.com/bugun-istanbulda-okullar-tatil-mi-18-aralik-2026-cuma",
-   "Yeni Alanya"
+   "Mevlüt İmamoğlu tutuklandı",
+   "Tutuklu İBB Başkanı Ekrem İmamoğlu'nun kuzeni, kamu kurumlarını dolandırma ve resmi belgede sahtecilik suçlamalarıyla tutuklandı. Tutuklamaya dayanak gösterilen ifadeleri veren iki kişiden biri serbest bırakıldı, diğerine ev hapsi verildi.",
+   "https://medyascope.tv/2026/12/18/bugun-bilmeniz-gerekenler-18-aralik-2026/",
+   "Medyascope"
   ],
   [
-   "Kent",
-   "17 Ara",
-   "Arnavutköy'de 167 sosyal konutun temeli atıldı",
-   "Bakan Mahinur Özdemir Göktaş, Valilik öncülüğünde Sazlıbosna'da yapılacak Kardeş Aile Sosyal Konut Projesi'nin temel atma törenine katıldı. Yetim ve öksüz çocukların aileleri için yapılacak 2+1 konutların yaklaşık 10 ayda bitmesi, anahtarların gelecek yıl teslim edilmesi planlanıyor.",
-   "https://www.dha.com.tr/yerel-haberler/istanbul/bakan-goktas-kardes-aile-sosyal-konut-projesi-3002560",
-   "DHA"
+   "Trafik",
+   "18 Ara",
+   "Mesai çıkışı trafik yoğunluğu yüzde 87'ye çıktı",
+   "Cuma akşamı iş çıkışıyla birlikte İstanbul genelinde trafik yoğunluğu yüzde 87'ye ulaştı; iki yakada da ulaşım aksadı.",
+   "https://www.haberler.com/guncel/istanbul-da-mesai-bitimiyle-trafik-yuzde-87-ye-20539739-haberi/",
+   "Haberler.com"
   ],
   [
    "Kent",
@@ -34,61 +50,38 @@
    "Kentsel dönüşüm kapsamında boşaltılan bina 16 Aralık öğleden sonra saniyeler içinde yıkıldı, çevrede yoğun toz bulutu oluştu. Alınan güvenlik önlemleri sayesinde düşen moloz kimseye zarar vermedi.",
    "https://www.dha.com.tr/yerel-haberler/istanbul/esenyurtta-15-katli-bina-kontrollu-yikim-siras-3002504",
    "DHA"
-  ],
-  [
-   "Ulaşım",
-   "16 Ara",
-   "M12 Göztepe–Ümraniye metrosu yılbaşına kadar ücretsiz",
-   "İBB Meclisi, 19 Aralık'ta hizmete girmesi planlanan Ümraniye–Ataşehir–Göztepe metro hattının açılıştan yılbaşına kadar ücretsiz olmasını oy birliğiyle kabul etti. Amaç, yolcuların yeni hattı kullanma alışkanlığı kazanması.",
-   "https://www.tv100.com/ibb-meclisinden-karar-cikti-yilbasina-kadar-ucretsiz-olacak-haber-883560",
-   "TV100"
-  ],
-  [
-   "Spor",
-   "18 Ara",
-   "Kasımpaşa–Fenerbahçe ve Anadolu Efes–Milano bu akşam",
-   "Süper Lig'in 16. haftasında Kasımpaşa, Fenerbahçe'yi 20.00'de ağırlıyor; Anadolu Efes EuroLeague'de Armani Olimpia Milano ile 20.30'da karşılaşıyor. Beşiktaş'ın yeni forma sırt sponsorluğu 13.45'te Tüpraş Stadı'nda tanıtılacak.",
-   "https://www.ensondakika.com.tr/gundem-ozeti-18-aralik-2026/764806/",
-   "En Son Dakika"
   ]
  ],
  "culture": {
-  "lede": "18–20 Aralık günlerinde öne çıkan oyunlar, AKM programı, süren sergiler ve önümüzdeki haftalardaki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "19–20 Aralık hafta sonunda öne çıkan oyunlar, AKM programı, Arter'in Uzun Cumartesi'si, süren sergiler ve önümüzdeki haftalardaki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
    [
-    "Cum",
-    "18 Ara",
+    "Cmt",
+    "19 Ara",
     "Rumuz Goncagül",
-    "Tiyatro · AKM Tiyatro Salonu · 18 Aralık 20.00, 19 Aralık 15.00 ve 20.00",
+    "Tiyatro · AKM Tiyatro Salonu · 15.00 ve 20.00",
     "Tiyatro"
    ],
    [
-    "Cum",
-    "18 Ara",
+    "Cmt",
+    "19 Ara",
     "Sivrisinekler",
-    "İBB Şehir Tiyatroları · Müze Gazhane · 19 Aralık'a kadar",
+    "İBB Şehir Tiyatroları · Müze Gazhane · son gün",
     "Tiyatro"
    ],
    [
-    "Cum",
-    "18 Ara",
-    "Fark Yok Sevgi Var",
-    "Sergi · AKM Tiyatro Fuaye · 20 Aralık'a kadar",
-    "Sergi"
-   ],
-   [
-    "Cum",
-    "18 Ara",
-    "Bergüzar Korel · Hatırladıkça",
-    "Zorlu PSM Vestel Amfi",
-    "Konser"
-   ],
-   [
-    "Cum",
-    "18 Ara",
+    "Cmt",
+    "19 Ara",
     "Sevgili Arsız Ölüm Dirmit",
-    "Tiyatro · Moda Sahnesi Büyük Salon · 18 Aralık 20.30, 19 Aralık 16.00 ve 20.30",
+    "Tiyatro · Moda Sahnesi Büyük Salon · 16.00 ve 20.30",
     "Tiyatro"
+   ],
+   [
+    "Cmt",
+    "19 Ara",
+    "Arter'de yılın son Uzun Cumartesi'si",
+    "Arter, Dolapdere · 11.00–24.00 · rehberli turlar, 16.00 Jawshing Arthur Liou söyleşisi, 20.30 BaBa ZuLa canlı müzikli film gösterimi ve konser, 22.15 DJ seti",
+    "Arter"
    ],
    [
     "Cmt",
@@ -124,6 +117,13 @@
     "Cimri",
     "Tiyatro · Fişekhane Ana Sahne · 18.00",
     "Tiyatro"
+   ],
+   [
+    "20 Ara'ya",
+    "kadar",
+    "Fark Yok Sevgi Var",
+    "Sergi · AKM Tiyatro Fuaye",
+    "Sergi"
    ],
    [
     "22 Ara'ya",
@@ -240,24 +240,24 @@
   ],
   "upcoming": [
    [
-    "2026-12-18",
-    "Avengers: Doomsday, Dune: Çöl Gezegeni Bölüm Üç, Her Defa",
-    "Vizyona giriyor · Beyazperde vizyon takvimi"
-   ],
-   [
     "2026-12-19",
     "M12 Göztepe–Ümraniye metrosu açılışı",
-    "İBB'nin duyurduğu tarih · İBB Meclisi kararıyla yılbaşına kadar ücretsiz"
+    "Açılış töreni 12.00 · İBB Meclisi kararıyla yılbaşına kadar ücretsiz"
    ],
    [
     "2026-12-19",
     "Aile Ağacımda Kimler Var?",
-    "4–6 yaş çocuk atölyesi · Arter · 12.00"
+    "4–6 yaş çocuk atölyesi · Arter Uzun Cumartesi · 12.00"
    ],
    [
     "2026-12-19",
-    "Mimari maketler üzerine Kamil Dalkır",
-    "Salt Galata · 15.00"
+    "Mimari Modeller Ne İşe Yarar? · Kamil Dalkır",
+    "Söyleşi · Salt Galata · 15.00"
+   ],
+   [
+    "2026-12-19",
+    "BaBa ZuLa · Prens Ahmed'in Maceraları",
+    "Canlı müzikli gösterim ve konser · Arter · 20.30"
    ],
    [
     "2026-12-19",
@@ -332,7 +332,7 @@
   ]
  },
  "cinema": {
-  "lede": "Bu hafta (18 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 18 Aralık Cuma programından.",
+  "lede": "Bu hafta (18 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Beyazperde'de Kadıköy Sineması'nın 19 Aralık Cumartesi programı henüz yayımlanmadığından seanslar 18 Aralık Cuma programından.",
   "films": [
    [
     1,
