@@ -1,101 +1,66 @@
 {
  "schema": 1,
- "updated": "2026-12-19T07:45:00+03:00",
- "updated_text": "19 Aralık 2026, 07:45",
+ "updated": "2026-12-20T07:33:00+03:00",
+ "updated_text": "20 Aralık 2026, 07:33",
  "news": [
   [
    "Ulaşım",
-   "19 Ara",
-   "M12 Göztepe–Ümraniye metrosu bugün açılıyor",
-   "Ümraniye–Ataşehir–Göztepe metro hattının açılış töreni 12.00'de yapılacak. 13 km'lik hatla Ümraniye–Göztepe arasının 21 dakikaya inmesi hedefleniyor; İBB Meclisi kararıyla hat yılbaşına kadar ücretsiz.",
-   "https://www.ensondakika.com.tr/gundem-ozeti-19-aralik-2026/765473/",
-   "En Son Dakika"
+   "20 Ara",
+   "15 Temmuz Şehitler Köprüsü'nde otomobil yandı",
+   "Anadolu Yakası yönünde ilerleyen bir otomobil sabah 04.30 sularında alev aldı. İtfaiyenin söndürdüğü yangın nedeniyle iki şerit kapatıldı ve köprüde uzun kuyruk oluştu; araç kaldırılınca trafik normale döndü. Yangının nedeni belirlenemedi.",
+   "https://www.sondakika.com/guncel/haber-15-temmuz-sehitler-koprusu-nde-otomobil-alev-20543087/",
+   "Son Dakika"
   ],
   [
-   "Hava",
-   "18 Ara",
-   "AKOM: hafta sonu yağış yok, Salı ve Perşembe yağmur",
-   "İBB Afet Koordinasyon Merkezi'nin haftalık tahminine göre sıcaklıklar mevsim normallerinin üzerinde, hafta sonu parçalı bulutlu ve 8–15° arasında. 22 Aralık Salı aralıklı, 24 Aralık Perşembe yer yer yağmur bekleniyor; deniz suyu 10°.",
-   "https://www.cumhuriyet.com.tr/turkiye/akom-dan-istanbul-icin-yeni-hava-tahmini-yagmurun-beklendigi-gunler-belli-oldu-2565944",
-   "Cumhuriyet"
+   "Ulaşım",
+   "19 Ara",
+   "M12 Göztepe–Ümraniye metrosu hizmete girdi",
+   "Yaklaşık 13 km'lik hat Cumartesi günü Ümraniye'deki törenle açıldı; ilk etapta 9 istasyon hizmet veriyor, Ümraniye–Göztepe arası 21 dakikaya iniyor. İBB'ye göre hat 2 Ocak 2027'ye kadar ücretsiz; Atakent ve SBÜ Hastanesi istasyonlarının 2027'nin ilk yarısında açılması hedefleniyor.",
+   "https://www.haberler.com/haber/m12-metro-acildi-mi-ucretsiz-kullanim-ne-zamana-20542562-haberi/",
+   "Haberler.com"
   ],
   [
    "Spor",
    "19 Ara",
-   "Galatasaray–Alanyaspor ve Başakşehir–Erzurumspor bugün",
-   "Süper Lig'in 16. haftasında Başakşehir, Erzurumspor FK'yı 16.00'da; Galatasaray, Corendon Alanyaspor'u 19.00'da ağırlıyor. Beşiktaş Divan Kurulu toplantısı 10.30'da Akatlar'da yapılacak.",
-   "https://www.ensondakika.com.tr/gundem-ozeti-19-aralik-2026/765473/",
-   "En Son Dakika"
+   "Galatasaray, Alanyaspor'la 1-1 berabere kaldı",
+   "Süper Lig'in 16. haftasında RAMS Park'ta Galatasaray, 10. dakikada Lucas Torreira'nın golüyle öne geçti; Corendon Alanyaspor 89. dakikada Cedric'in korner sonrası golüyle beraberliği yakaladı.",
+   "https://www.aa.com.tr/tr/spor/galatasaray-konuk-ettigi-corendon-alanyaspor-karsisinda-son-dakikada-2-puan-kaybetti/4164728",
+   "AA"
   ],
   [
-   "Gündem",
-   "18 Ara",
-   "Mevlüt İmamoğlu tutuklandı",
-   "Tutuklu İBB Başkanı Ekrem İmamoğlu'nun kuzeni, kamu kurumlarını dolandırma ve resmi belgede sahtecilik suçlamalarıyla tutuklandı. Tutuklamaya dayanak gösterilen ifadeleri veren iki kişiden biri serbest bırakıldı, diğerine ev hapsi verildi.",
-   "https://medyascope.tv/2026/12/18/bugun-bilmeniz-gerekenler-18-aralik-2026/",
-   "Medyascope"
-  ],
-  [
-   "Trafik",
-   "18 Ara",
-   "Mesai çıkışı trafik yoğunluğu yüzde 87'ye çıktı",
-   "Cuma akşamı iş çıkışıyla birlikte İstanbul genelinde trafik yoğunluğu yüzde 87'ye ulaştı; iki yakada da ulaşım aksadı.",
-   "https://www.haberler.com/guncel/istanbul-da-mesai-bitimiyle-trafik-yuzde-87-ye-20539739-haberi/",
-   "Haberler.com"
+   "Kültür",
+   "20 Ara",
+   "43. İstanbul Kitap Fuarı bugün sona eriyor",
+   "12 Aralık'ta TÜYAP Fuar ve Kongre Merkezi'nde (Büyükçekmece) açılan fuar son gün 10.00–19.00 arasında açık. Tam bilet 50 TL; öğrenci, öğretmen, emekli, engelli ziyaretçiler ve çocuklar belgeyle ücretsiz giriyor.",
+   "https://www.milligazete.com.tr/tuyap-kitap-fuari-2026-hangi-tarihte-istanbul-kitap-fuari-bilet-fiyati-ucretsiz-giris-sartlari-ve-adresi",
+   "Milli Gazete"
   ],
   [
    "Kent",
+   "19 Ara",
+   "Bağcılar'da bir binanın çatısında yangın",
+   "Yenimahalle'de bir binanın çatı katında çıkan yangın kısa sürede tüm çatıya yayıldı, itfaiye ekipleri yangını söndürdü. Can kaybı ya da yaralanma olmadı, binada hasar oluştu; polis yangının nedenini araştırıyor.",
+   "https://www.cnnturk.com/turkiye/bagcilarda-5-katli-binanin-catisinda-yangin-cikti-3509310",
+   "CNN Türk"
+  ],
+  [
+   "Ulaşım",
    "17 Ara",
-   "Esenyurt'ta 15 katlı bina kontrollü yıkımda çöktü",
-   "Kentsel dönüşüm kapsamında boşaltılan bina 16 Aralık öğleden sonra saniyeler içinde yıkıldı, çevrede yoğun toz bulutu oluştu. Alınan güvenlik önlemleri sayesinde düşen moloz kimseye zarar vermedi.",
-   "https://www.dha.com.tr/yerel-haberler/istanbul/esenyurtta-15-katli-bina-kontrollu-yikim-siras-3002504",
-   "DHA"
+   "Aylık öğrenci abonmanı 1 Ocak'tan itibaren 200 lira",
+   "İBB Meclisi, aylık öğrenci abonmanını 653 liradan 200 liraya indiren tarife düzenlemesini oy birliğiyle kabul etti. 1 Ocak 2027'de yürürlüğe girecek abonmanda 200 geçiş hakkı tanınacak, kullanılmayan haklar ertesi aya devretmeyecek.",
+   "https://tr.euronews.com/2026/12/17/istanbulda-aylik-ogrenci-abonman-ucretinde-indirime-gidildi",
+   "Euronews"
   ]
  ],
  "culture": {
-  "lede": "19–20 Aralık hafta sonunda öne çıkan oyunlar, AKM programı, Arter'in Uzun Cumartesi'si, süren sergiler ve önümüzdeki haftalardaki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "20–27 Aralık haftasında İstanbul Kitap Fuarı'nın son günü, AKM, Zorlu PSM ve Arter sahneleri, yılbaşı baleleri, süren sergiler ve önümüzdeki haftalardaki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
    [
-    "Cmt",
-    "19 Ara",
-    "Rumuz Goncagül",
-    "Tiyatro · AKM Tiyatro Salonu · 15.00 ve 20.00",
-    "Tiyatro"
-   ],
-   [
-    "Cmt",
-    "19 Ara",
-    "Sivrisinekler",
-    "İBB Şehir Tiyatroları · Müze Gazhane · son gün",
-    "Tiyatro"
-   ],
-   [
-    "Cmt",
-    "19 Ara",
-    "Sevgili Arsız Ölüm Dirmit",
-    "Tiyatro · Moda Sahnesi Büyük Salon · 16.00 ve 20.30",
-    "Tiyatro"
-   ],
-   [
-    "Cmt",
-    "19 Ara",
-    "Arter'de yılın son Uzun Cumartesi'si",
-    "Arter, Dolapdere · 11.00–24.00 · rehberli turlar, 16.00 Jawshing Arthur Liou söyleşisi, 20.30 BaBa ZuLa canlı müzikli film gösterimi ve konser, 22.15 DJ seti",
-    "Arter"
-   ],
-   [
-    "Cmt",
-    "19 Ara",
-    "Mazowsze",
-    "Polonya ulusal dans ve şarkı topluluğu · AKM Türk Telekom Opera Salonu · 20.00",
-    "Konser"
-   ],
-   [
-    "Cmt",
-    "19 Ara",
-    "Adı Güzel Kendi Güzel",
-    "Ebru ve hilye-i şerif sergisi açılıyor · Hırka-i Şerif Vakfı Kültür Merkezi, Fatih",
-    "Sergi"
+    "Paz",
+    "20 Ara",
+    "43. İstanbul Kitap Fuarı · son gün",
+    "TÜYAP Fuar ve Kongre Merkezi, Büyükçekmece · 10.00–19.00 · 50 TL, öğrenci, öğretmen, emekli ve engelliler ücretsiz",
+    "Fuar"
    ],
    [
     "Paz",
@@ -114,9 +79,93 @@
    [
     "Paz",
     "20 Ara",
+    "Fındıkkıran · The Imperial Russian Ballet Company",
+    "Lütfi Kırdar Anadolu Auditorium · 16.00",
+    "Bale"
+   ],
+   [
+    "Paz",
+    "20 Ara",
     "Cimri",
     "Tiyatro · Fişekhane Ana Sahne · 18.00",
     "Tiyatro"
+   ],
+   [
+    "Paz",
+    "20 Ara",
+    "Amadeus",
+    "Tiyatro · Zorlu PSM Turkcell Sahnesi · 20.30",
+    "Tiyatro"
+   ],
+   [
+    "Paz",
+    "20 Ara",
+    "Ödenmeyecek! Ödemiyoruz!",
+    "Tiyatro · Muammer Karaca Tiyatrosu · 20.30",
+    "Tiyatro"
+   ],
+   [
+    "Pzt",
+    "21 Ara",
+    "Paris! The Show",
+    "Gösteri · Zorlu PSM Turkcell Sahnesi · 19.30",
+    "Gösteri"
+   ],
+   [
+    "Pzt",
+    "21 Ara",
+    "Yaşamak Denince",
+    "Nezihe Meriç dinletisi · İş Kuleleri Salonu · 20.30",
+    "Dinleti"
+   ],
+   [
+    "Sal",
+    "22 Ara",
+    "Bir Aile Provası",
+    "Tiyatro · Zorlu PSM Turkcell Platinum Sahnesi · 20.30",
+    "Tiyatro"
+   ],
+   [
+    "22–23",
+    "Ara",
+    "Sanatçısı Belirsiz: İvi Buradaydı",
+    "Ressam İvi Stangali'yi anlatan oyun · Tilbe Saran, Fulya Peker, Çağdaş Ekin Şişman · Arter · 20.30",
+    "Arter"
+   ],
+   [
+    "Çar",
+    "23 Ara",
+    "Aksak Deliryum",
+    "Tiyatro · Alan Kadıköy · 20.30",
+    "Tiyatro"
+   ],
+   [
+    "24–26",
+    "Ara",
+    "The Nutcracker",
+    "Gürcistan Devlet Balesi · Zorlu PSM Turkcell Sahnesi",
+    "Bale"
+   ],
+   [
+    "Cmt",
+    "26 Ara",
+    "12 Numaralı Adam",
+    "Tiyatro · Kadıköy Eğitim Sahnesi · 20.30",
+    "Tiyatro"
+   ],
+   [
+    "26–27",
+    "Ara",
+    "Dalí atölyeleri",
+    "İBB Kültür AŞ Dijital Deneyim Merkezi · çocuk 13.30, yetişkin 15.00",
+    "Atölye"
+   ],
+   [
+    "Paz",
+    "27 Ara",
+    "Küçük Prens",
+    "Çocuk operası · Kadıköy Belediyesi Süreyya Opera Sahnesi · 13.00",
+    "Opera"
    ],
    [
     "20 Ara'ya",
@@ -147,8 +196,8 @@
     "Salt"
    ],
    [
-    "19–29",
-    "Ara",
+    "29 Ara'ya",
+    "kadar",
     "Zamanın İçinden",
     "Sergi · AKM Galeri · 10.00–19.00 · ücretsiz",
     "Sergi"
@@ -240,34 +289,9 @@
   ],
   "upcoming": [
    [
-    "2026-12-19",
-    "M12 Göztepe–Ümraniye metrosu açılışı",
-    "Açılış töreni 12.00 · İBB Meclisi kararıyla yılbaşına kadar ücretsiz"
-   ],
-   [
-    "2026-12-19",
-    "Aile Ağacımda Kimler Var?",
-    "4–6 yaş çocuk atölyesi · Arter Uzun Cumartesi · 12.00"
-   ],
-   [
-    "2026-12-19",
-    "Mimari Modeller Ne İşe Yarar? · Kamil Dalkır",
-    "Söyleşi · Salt Galata · 15.00"
-   ],
-   [
-    "2026-12-19",
-    "BaBa ZuLa · Prens Ahmed'in Maceraları",
-    "Canlı müzikli gösterim ve konser · Arter · 20.30"
-   ],
-   [
-    "2026-12-19",
-    "Levent Yüksel",
-    "Konser · Jolly Joker Atakent Tema"
-   ],
-   [
     "2026-12-20",
     "Duman",
-    "Volkswagen Arena"
+    "Volkswagen Arena · 21.00"
    ],
    [
     "2026-12-20",
@@ -315,6 +339,11 @@
     "KadıköySahne · 21.30"
    ],
    [
+    "2026-12-26",
+    "Fındıkkıran · İstanbul Genç Bale Topluluğu",
+    "Kadıköy Belediyesi Süreyya Operası · 26 ve 30 Aralık"
+   ],
+   [
     "2026-12-27",
     "Birdenbire",
     "İBB Şehir Tiyatroları Orhan Veli etkinliği · Müze Gazhane Meydan Sahne"
@@ -332,14 +361,14 @@
   ]
  },
  "cinema": {
-  "lede": "Bu hafta (18 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Beyazperde'de Kadıköy Sineması'nın 19 Aralık Cumartesi programı henüz yayımlanmadığından seanslar 18 Aralık Cuma programından.",
+  "lede": "Bu hafta (18 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 20 Aralık Pazar programından.",
   "films": [
    [
     1,
     "Dune: Çöl Gezegeni Bölüm Üç",
     "Denis Villeneuve",
     "Timothée Chalamet, Zendaya, Jason Momoa",
-    "Kadıköy Sineması · 12:00, 17:45, 20:45, 23:59"
+    "Kadıköy Sineması · 17:45, 20:45"
    ],
    [
     1,
@@ -367,7 +396,7 @@
     "Hayalet Şarkısı",
     "Geister · Fatih Akın · 11 Aralık",
     "Dram, fantastik, romantik · Eren M. Güvercin, Mariam Dawoud, Lama Alhalabi",
-    "Seanslar için Beyazperde"
+    "Kadıköy Sineması · 14:30"
    ],
    [
     0,
@@ -416,7 +445,7 @@
     "2 Aile Arasında",
     "Ozan Açıktan · 4 Aralık",
     "Aile, komedi · Engin Günaydın, Demet Evgar, Erdal Özyağcılar",
-    "Kadıköy Sineması · 15:00"
+    "Kadıköy Sineması · 15:00, 18:50"
    ],
    [
     0,
@@ -472,7 +501,7 @@
     "İdeal Koca",
     "Wicker · 27 Kasım",
     "Dram, fantastik, komedi · Olivia Colman, Alexander Skarsgård",
-    "Kadıköy Sineması · 23:45"
+    "Seanslar için Beyazperde"
    ],
    [
     0,
@@ -550,12 +579,13 @@
     "Kadıköy Sineması",
     "Kadıköy Pasajı No:25, General Asım Gündüz Cad. · 2 salon",
     [
-     "Dune: Çöl Gezegeni Bölüm Üç 12:00",
+     "Hayalet Şarkısı 14:30",
      "2 Aile Arasında 15:00",
+     "The Debut 16:30",
      "Dune: Çöl Gezegeni Bölüm Üç 17:45",
+     "2 Aile Arasında 18:50",
      "Dune: Çöl Gezegeni Bölüm Üç 20:45",
-     "İdeal Koca 23:45",
-     "Dune: Çöl Gezegeni Bölüm Üç 23:59"
+     "The Debut 21:30"
     ],
     "https://www.beyazperde.com/sinemalar/sinema-T0194/"
    ],
