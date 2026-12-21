@@ -1,8 +1,32 @@
 {
  "schema": 1,
- "updated": "2026-12-20T07:33:00+03:00",
- "updated_text": "20 Aralık 2026, 07:33",
+ "updated": "2026-12-21T07:32:00+03:00",
+ "updated_text": "21 Aralık 2026, 07:32",
  "news": [
+  [
+   "Spor",
+   "20 Ara",
+   "Beşiktaş, Rizespor'u 3-0 yendi",
+   "Süper Lig'in 16. haftasında Tüpraş Stadı'nda Beşiktaş, Vaclav Cerny (44'), Junior Olaitan (50') ve Dusan Vlahovic'in (74') golleriyle Çaykur Rizespor'u 3-0 mağlup etti. Siyah-beyazlılar 35 puanla, bir maç eksikle ikinci sıraya yükseldi.",
+   "https://www.cumhuriyet.com.tr/spor/besiktas-uc-puani-3-golle-aldi-besiktas-3-0-caykur-rizespor-2566607",
+   "Cumhuriyet"
+  ],
+  [
+   "Kent",
+   "20 Ara",
+   "İBB İtfaiyesi 11 ayda 132 bini aşkın olaya ulaştı",
+   "Ocak–Kasım 2026 döneminde itfaiye 132.291 olaya ortalama 6 dakika 58 saniyede ulaştı; bunların 24.497'si yangın, 34.375'i acil sağlık çağrısıydı. Ekipler 11.822 kişiyi ve 16.732 hayvanı kurtardı; teşkilatın 136 istasyonu ve 5.509 personeli bulunuyor.",
+   "https://www.sondakika.com/guncel/haber-ibb-itfaiyesi-11-ayda-132-bin-291-olaya-ortalama-6-20544640/",
+   "Son Dakika"
+  ],
+  [
+   "Hava",
+   "20 Ara",
+   "AKOM: Gündüz ılık, Salı yağmur",
+   "İBB AKOM'un tahminine göre gündüz sıcaklıklar 15 dereceye çıkarken geceleri 10 derecenin altına iniyor. Yağış yalnızca 22 Aralık Salı için bekleniyor: çok bulutlu ve hafif yağmurlu, 12/8 derece. Cumartesi en yüksek 10 dereceye düşüyor.",
+   "https://www.ntv.com.tr/turkiye/galeri-istanbulda-gunduz-bahar-gece-kis-sicaklik-15-derecelere-cikacak-ancak-sali-gunune-dikkat-1756376",
+   "NTV"
+  ],
   [
    "Ulaşım",
    "20 Ara",
@@ -26,90 +50,24 @@
    "Süper Lig'in 16. haftasında RAMS Park'ta Galatasaray, 10. dakikada Lucas Torreira'nın golüyle öne geçti; Corendon Alanyaspor 89. dakikada Cedric'in korner sonrası golüyle beraberliği yakaladı.",
    "https://www.aa.com.tr/tr/spor/galatasaray-konuk-ettigi-corendon-alanyaspor-karsisinda-son-dakikada-2-puan-kaybetti/4164728",
    "AA"
-  ],
-  [
-   "Kültür",
-   "20 Ara",
-   "43. İstanbul Kitap Fuarı bugün sona eriyor",
-   "12 Aralık'ta TÜYAP Fuar ve Kongre Merkezi'nde (Büyükçekmece) açılan fuar son gün 10.00–19.00 arasında açık. Tam bilet 50 TL; öğrenci, öğretmen, emekli, engelli ziyaretçiler ve çocuklar belgeyle ücretsiz giriyor.",
-   "https://www.milligazete.com.tr/tuyap-kitap-fuari-2026-hangi-tarihte-istanbul-kitap-fuari-bilet-fiyati-ucretsiz-giris-sartlari-ve-adresi",
-   "Milli Gazete"
-  ],
-  [
-   "Kent",
-   "19 Ara",
-   "Bağcılar'da bir binanın çatısında yangın",
-   "Yenimahalle'de bir binanın çatı katında çıkan yangın kısa sürede tüm çatıya yayıldı, itfaiye ekipleri yangını söndürdü. Can kaybı ya da yaralanma olmadı, binada hasar oluştu; polis yangının nedenini araştırıyor.",
-   "https://www.cnnturk.com/turkiye/bagcilarda-5-katli-binanin-catisinda-yangin-cikti-3509310",
-   "CNN Türk"
-  ],
-  [
-   "Ulaşım",
-   "17 Ara",
-   "Aylık öğrenci abonmanı 1 Ocak'tan itibaren 200 lira",
-   "İBB Meclisi, aylık öğrenci abonmanını 653 liradan 200 liraya indiren tarife düzenlemesini oy birliğiyle kabul etti. 1 Ocak 2027'de yürürlüğe girecek abonmanda 200 geçiş hakkı tanınacak, kullanılmayan haklar ertesi aya devretmeyecek.",
-   "https://tr.euronews.com/2026/12/17/istanbulda-aylik-ogrenci-abonman-ucretinde-indirime-gidildi",
-   "Euronews"
   ]
  ],
  "culture": {
-  "lede": "20–27 Aralık haftasında İstanbul Kitap Fuarı'nın son günü, AKM, Zorlu PSM ve Arter sahneleri, yılbaşı baleleri, süren sergiler ve önümüzdeki haftalardaki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "21–27 Aralık haftasında AKM, Zorlu PSM, Arter ve Müze Gazhane sahneleri, yılbaşı baleleri, süren sergiler ve önümüzdeki haftalardaki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
-   [
-    "Paz",
-    "20 Ara",
-    "43. İstanbul Kitap Fuarı · son gün",
-    "TÜYAP Fuar ve Kongre Merkezi, Büyükçekmece · 10.00–19.00 · 50 TL, öğrenci, öğretmen, emekli ve engelliler ücretsiz",
-    "Fuar"
-   ],
-   [
-    "Paz",
-    "20 Ara",
-    "Fındıkkıran Müzikali",
-    "AKM Tiyatro Salonu · 15.00",
-    "Müzikal"
-   ],
-   [
-    "Paz",
-    "20 Ara",
-    "Hüzzam Ayini",
-    "Dede Efendi · AKM Tiyatro Salonu",
-    "Konser"
-   ],
-   [
-    "Paz",
-    "20 Ara",
-    "Fındıkkıran · The Imperial Russian Ballet Company",
-    "Lütfi Kırdar Anadolu Auditorium · 16.00",
-    "Bale"
-   ],
-   [
-    "Paz",
-    "20 Ara",
-    "Cimri",
-    "Tiyatro · Fişekhane Ana Sahne · 18.00",
-    "Tiyatro"
-   ],
-   [
-    "Paz",
-    "20 Ara",
-    "Amadeus",
-    "Tiyatro · Zorlu PSM Turkcell Sahnesi · 20.30",
-    "Tiyatro"
-   ],
-   [
-    "Paz",
-    "20 Ara",
-    "Ödenmeyecek! Ödemiyoruz!",
-    "Tiyatro · Muammer Karaca Tiyatrosu · 20.30",
-    "Tiyatro"
-   ],
    [
     "Pzt",
     "21 Ara",
     "Paris! The Show",
     "Gösteri · Zorlu PSM Turkcell Sahnesi · 19.30",
     "Gösteri"
+   ],
+   [
+    "Pzt",
+    "21 Ara",
+    "Muhsin Ertuğrul Okumaları",
+    "İBB Şehir Tiyatroları okuma etkinliği · Harbiye Muhsin Ertuğrul Sahnesi fuayesi · 20.00",
+    "Okuma"
    ],
    [
     "Pzt",
@@ -166,13 +124,6 @@
     "Küçük Prens",
     "Çocuk operası · Kadıköy Belediyesi Süreyya Opera Sahnesi · 13.00",
     "Opera"
-   ],
-   [
-    "20 Ara'ya",
-    "kadar",
-    "Fark Yok Sevgi Var",
-    "Sergi · AKM Tiyatro Fuaye",
-    "Sergi"
    ],
    [
     "22 Ara'ya",
@@ -289,26 +240,6 @@
   ],
   "upcoming": [
    [
-    "2026-12-20",
-    "Duman",
-    "Volkswagen Arena · 21.00"
-   ],
-   [
-    "2026-12-20",
-    "Zamanın Tınıları",
-    "Rezonans, ses ve müzik performansı · Salt Galata · 16.00"
-   ],
-   [
-    "2026-12-20",
-    "Sevdalı Bulut",
-    "İBB Şehir Tiyatroları çocuk oyunu · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 13.00 ve 16.00"
-   ],
-   [
-    "2026-12-20",
-    "Evgeny Grinko",
-    "Konser · Maximum UNIQ Hall"
-   ],
-   [
     "2026-12-23",
     "İstila!",
     "İBB Şehir Tiyatroları yeni oyun · Müze Gazhane Meydan Sahne · 2 Ocak'a kadar"
@@ -361,7 +292,7 @@
   ]
  },
  "cinema": {
-  "lede": "Bu hafta (18 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 20 Aralık Pazar programından.",
+  "lede": "Bu hafta (18 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 20 Aralık Pazar programından; 21 Aralık programına ulaşılamadı.",
   "films": [
    [
     1,
@@ -551,27 +482,6 @@
     "Hadoota · Mazen Ashraf · 27 Kasım",
     "Dram, komedi",
     "Seçili salonlarda"
-   ],
-   [
-    0,
-    "Açlık Oyunları: Hasatta Gündoğumu",
-    "20 Kasım",
-    "Bilimkurgu, macera",
-    "Gösterimde"
-   ],
-   [
-    0,
-    "Artakalan",
-    "Yeşim Ustaoğlu · 20 Kasım",
-    "Dram · Öykü Karayel, Metin Akdülger",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
-    "Ben, Rocky",
-    "Peter Farrelly · 20 Kasım",
-    "Biyografik · Matt Dillon",
-    "Seanslar için Beyazperde"
    ]
   ],
   "halls": [
