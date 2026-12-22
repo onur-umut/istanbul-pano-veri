@@ -1,87 +1,80 @@
 {
  "schema": 1,
- "updated": "2026-12-21T07:32:00+03:00",
- "updated_text": "21 Aralık 2026, 07:32",
+ "updated": "2026-12-22T07:33:00+03:00",
+ "updated_text": "22 Aralık 2026, 07:33",
  "news": [
   [
-   "Spor",
-   "20 Ara",
-   "Beşiktaş, Rizespor'u 3-0 yendi",
-   "Süper Lig'in 16. haftasında Tüpraş Stadı'nda Beşiktaş, Vaclav Cerny (44'), Junior Olaitan (50') ve Dusan Vlahovic'in (74') golleriyle Çaykur Rizespor'u 3-0 mağlup etti. Siyah-beyazlılar 35 puanla, bir maç eksikle ikinci sıraya yükseldi.",
-   "https://www.cumhuriyet.com.tr/spor/besiktas-uc-puani-3-golle-aldi-besiktas-3-0-caykur-rizespor-2566607",
-   "Cumhuriyet"
+   "Gündem",
+   "22 Ara",
+   "İBB davasında savcı esas hakkındaki mütalaasını sundu",
+   "Savcılık 21 Aralık tarihli 1234 sayfalık mütalaasını İstanbul 33. Ağır Ceza Mahkemesi'ne yazılı olarak verdi; tutuklu Ekrem İmamoğlu için 154 eylemin 136'sından ceza talep edildi. 37'si tutuklu 436 sanıklı davada savunmalar 4 Ocak 2027'de başlayacak; mahkeme henüz karar vermedi.",
+   "https://www.tele3haber.com/ibb-dosyasinda-kritik-esik-savunmalar-4-ocakta-basliyor-huseyin-gun-icin-beraat-istendi",
+   "Tele3 Haber"
   ],
   [
    "Kent",
-   "20 Ara",
-   "İBB İtfaiyesi 11 ayda 132 bini aşkın olaya ulaştı",
-   "Ocak–Kasım 2026 döneminde itfaiye 132.291 olaya ortalama 6 dakika 58 saniyede ulaştı; bunların 24.497'si yangın, 34.375'i acil sağlık çağrısıydı. Ekipler 11.822 kişiyi ve 16.732 hayvanı kurtardı; teşkilatın 136 istasyonu ve 5.509 personeli bulunuyor.",
-   "https://www.sondakika.com/guncel/haber-ibb-itfaiyesi-11-ayda-132-bin-291-olaya-ortalama-6-20544640/",
-   "Son Dakika"
+   "22 Ara",
+   "33 ilçede planlı elektrik kesintisi",
+   "AYEDAŞ ve BEDAŞ, bakım, onarım ve yatırım çalışmaları nedeniyle Anadolu Yakası'nda 13, Avrupa Yakası'nda 20 ilçede kesinti planladı. Çalışmalar 20.00'ye kadar sürüyor; en uzun kesinti 9 saatle Beykoz'da. Kadıköy'de Suadiye, Caddebostan ve Sahrayıcedit'te 09.00–13.30 arası elektrik yok.",
+   "https://www.gencgazete.net/istanbulun-33-ilcesinde-elektrik-kesintisi-22-aralik-ayedas-ve-bedas-kesinti-listesi",
+   "Genç Gazete"
+  ],
+  [
+   "Ulaşım",
+   "21 Ara",
+   "İETT'ye yeni kırmızı otobüsler ve metrobüsler",
+   "Edirnekapı Garajı'ndaki törenle 20 kırmızı otobüs ve yeni metrobüsler hizmete alındı; teslimatlar 2026–2028 için hedeflenen 2.000 yeni otobüsün ilk parçası. Çift körüklü metrobüsler 25 metre ve 280 yolcu kapasiteli; 15 Ocak'a kadar 145 aracın hatlarda olması planlanıyor.",
+   "https://www.cumhuriyet.com.tr/turkiye/iett-de-yeni-donem-kirmizi-otobusler-ve-metrobusler-yola-cikti-2566898",
+   "Cumhuriyet"
   ],
   [
    "Hava",
-   "20 Ara",
-   "AKOM: Gündüz ılık, Salı yağmur",
-   "İBB AKOM'un tahminine göre gündüz sıcaklıklar 15 dereceye çıkarken geceleri 10 derecenin altına iniyor. Yağış yalnızca 22 Aralık Salı için bekleniyor: çok bulutlu ve hafif yağmurlu, 12/8 derece. Cumartesi en yüksek 10 dereceye düşüyor.",
-   "https://www.ntv.com.tr/turkiye/galeri-istanbulda-gunduz-bahar-gece-kis-sicaklik-15-derecelere-cikacak-ancak-sali-gunune-dikkat-1756376",
-   "NTV"
+   "21 Ara",
+   "AKOM: Salı ve Cuma aralıklı yağmur",
+   "İBB AKOM'a göre 22 ve 25 Aralık'ta aralıklı yağmur bekleniyor, hafta sonu yağış öngörülmüyor. Perşembeye kadar güneyli yönlerden saatte 20–50 km hızla, aralıklı kuvvetli rüzgâr esecek; sıcaklıklar haftanın başında mevsim normallerinin üzerinde.",
+   "https://www.cumhuriyet.com.tr/turkiye/akom-dan-yeni-hava-durumu-raporu-istanbul-da-iki-gun-yagis-bekleniyor-2566724",
+   "Cumhuriyet"
   ],
   [
-   "Ulaşım",
-   "20 Ara",
-   "15 Temmuz Şehitler Köprüsü'nde otomobil yandı",
-   "Anadolu Yakası yönünde ilerleyen bir otomobil sabah 04.30 sularında alev aldı. İtfaiyenin söndürdüğü yangın nedeniyle iki şerit kapatıldı ve köprüde uzun kuyruk oluştu; araç kaldırılınca trafik normale döndü. Yangının nedeni belirlenemedi.",
-   "https://www.sondakika.com/guncel/haber-15-temmuz-sehitler-koprusu-nde-otomobil-alev-20543087/",
-   "Son Dakika"
-  ],
-  [
-   "Ulaşım",
-   "19 Ara",
-   "M12 Göztepe–Ümraniye metrosu hizmete girdi",
-   "Yaklaşık 13 km'lik hat Cumartesi günü Ümraniye'deki törenle açıldı; ilk etapta 9 istasyon hizmet veriyor, Ümraniye–Göztepe arası 21 dakikaya iniyor. İBB'ye göre hat 2 Ocak 2027'ye kadar ücretsiz; Atakent ve SBÜ Hastanesi istasyonlarının 2027'nin ilk yarısında açılması hedefleniyor.",
-   "https://www.haberler.com/haber/m12-metro-acildi-mi-ucretsiz-kullanim-ne-zamana-20542562-haberi/",
-   "Haberler.com"
+   "Trafik",
+   "21 Ara",
+   "Kuzey Marmara Otoyolu'nda zincirleme kaza",
+   "Eyüpsultan'da Fenertepe gişeleri mevkiinde çok sayıda aracın karıştığı zincirleme kaza oldu. Yaralılar olduğu bildirildi; olay yerine sağlık, itfaiye ve jandarma ekipleri sevk edildi.",
+   "https://www.ahaber.com.tr/yasam/2026/12/21/istanbulda-zincirleme-kaza-cok-sayida-arac-birbirine-girdi",
+   "A Haber"
   ],
   [
    "Spor",
-   "19 Ara",
-   "Galatasaray, Alanyaspor'la 1-1 berabere kaldı",
-   "Süper Lig'in 16. haftasında RAMS Park'ta Galatasaray, 10. dakikada Lucas Torreira'nın golüyle öne geçti; Corendon Alanyaspor 89. dakikada Cedric'in korner sonrası golüyle beraberliği yakaladı.",
-   "https://www.aa.com.tr/tr/spor/galatasaray-konuk-ettigi-corendon-alanyaspor-karsisinda-son-dakikada-2-puan-kaybetti/4164728",
-   "AA"
+   "21 Ara",
+   "Süper Lig'de ilk yarı tamamlandı",
+   "16. haftanın ardından Galatasaray 39 puanla lider, Beşiktaş 35 puanla ikinci, Trabzonspor 34 puanla üçüncü; Fenerbahçe 28 puanla altıncı. Lig 15 Ocak'ta 17. haftayla dönüyor: Fenerbahçe 16 Ocak'ta Amedspor'u ağırlayacak.",
+   "https://www.tgrthaber.com/spor/super-ligde-ilk-devre-sona-erdi-iste-16-haftanin-sonuclari-ve-17-haftanin-programi-3378468",
+   "TGRT Haber"
   ]
  ],
  "culture": {
-  "lede": "21–27 Aralık haftasında AKM, Zorlu PSM, Arter ve Müze Gazhane sahneleri, yılbaşı baleleri, süren sergiler ve önümüzdeki haftalardaki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "22–27 Aralık haftasında AKM, Zorlu PSM, CRR, Arter, Salt Galata ve Müze Gazhane sahneleri, yılbaşı baleleri ve konserleri, süren sergiler ve önümüzdeki günlerdeki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
    [
-    "Pzt",
-    "21 Ara",
-    "Paris! The Show",
-    "Gösteri · Zorlu PSM Turkcell Sahnesi · 19.30",
-    "Gösteri"
-   ],
-   [
-    "Pzt",
-    "21 Ara",
-    "Muhsin Ertuğrul Okumaları",
-    "İBB Şehir Tiyatroları okuma etkinliği · Harbiye Muhsin Ertuğrul Sahnesi fuayesi · 20.00",
-    "Okuma"
-   ],
-   [
-    "Pzt",
-    "21 Ara",
-    "Yaşamak Denince",
-    "Nezihe Meriç dinletisi · İş Kuleleri Salonu · 20.30",
-    "Dinleti"
+    "Sal",
+    "22 Ara",
+    "Bir Aile Provası: Yaşayın Gitsin",
+    "Tiyatro · AKM Tiyatro Salonu",
+    "Tiyatro"
    ],
    [
     "Sal",
     "22 Ara",
-    "Bir Aile Provası",
-    "Tiyatro · Zorlu PSM Turkcell Platinum Sahnesi · 20.30",
+    "Şıngır Şıngır Beyoğlu",
+    "Tiyatro · Zorlu PSM Turkcell Platinum Sahnesi",
     "Tiyatro"
+   ],
+   [
+    "Sal",
+    "22 Ara",
+    "Pelin Halkacı Akın & İris Şentürker",
+    "Resital · Cemal Reşit Rey Konser Salonu",
+    "Konser"
    ],
    [
     "22–23",
@@ -98,11 +91,46 @@
     "Tiyatro"
    ],
    [
+    "Çar",
+    "23 Ara",
+    "Mehmet Güreli 50. Sanat Yılı Konseri",
+    "Cemal Reşit Rey Konser Salonu",
+    "Konser"
+   ],
+   [
+    "23–26",
+    "Ara",
+    "Faust",
+    "Opera · AKM Türk Telekom Opera Salonu · 23, 24 ve 26 Aralık",
+    "Opera"
+   ],
+   [
+    "23–26",
+    "Ara",
+    "Kahvaltıya Kalsana",
+    "İBB Şehir Tiyatroları · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 23 Ara 15.00 ve 20.00, 24–26 Ara 20.00 (24 Ara ve 26 Ara 15.00 tükendi)",
+    "Müze Gazhane"
+   ],
+   [
     "24–26",
     "Ara",
     "The Nutcracker",
     "Gürcistan Devlet Balesi · Zorlu PSM Turkcell Sahnesi",
     "Bale"
+   ],
+   [
+    "Cum",
+    "25 Ara",
+    "İDSO Yeni Yıl Özel Konseri",
+    "Konuk: Los Pitutos · AKM",
+    "Konser"
+   ],
+   [
+    "Cmt",
+    "26 Ara",
+    "Kerem Görsev Quintet",
+    "New Chapter albüm lansmanı · Zorlu PSM",
+    "Konser"
    ],
    [
     "Cmt",
@@ -121,9 +149,23 @@
    [
     "Paz",
     "27 Ara",
+    "Sevdalı Bulut",
+    "İBB Şehir Tiyatroları çocuk oyunu · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 13.00 ve 16.00 seansları tükendi",
+    "Müze Gazhane"
+   ],
+   [
+    "Paz",
+    "27 Ara",
     "Küçük Prens",
     "Çocuk operası · Kadıköy Belediyesi Süreyya Opera Sahnesi · 13.00",
     "Opera"
+   ],
+   [
+    "Paz",
+    "27 Ara",
+    "CSO Yeni Yıl Özel Konseri",
+    "AKM",
+    "Konser"
    ],
    [
     "22 Ara'ya",
@@ -212,6 +254,13 @@
    [
     "28 Şub'a",
     "kadar",
+    "Zamanın Tınıları: Rezonans",
+    "Salt Ses ve Müzik Araştırmaları dinletileri · Salt Galata",
+    "Salt Galata"
+   ],
+   [
+    "28 Şub'a",
+    "kadar",
     "Kazlıçeşme'nin Altı Asırlık Hafızası",
     "Sergi · Kazlıçeşme Sanat",
     "Sergi"
@@ -260,6 +309,11 @@
     "Ülker Sports Arena"
    ],
    [
+    "2026-12-25",
+    "Ferhat Göçer · Aldırma Gönül",
+    "Zorlu PSM"
+   ],
+   [
     "2026-12-26",
     "Fazıl Say · Yıl sonu konseri",
     "Volkswagen Arena · 21.00"
@@ -292,14 +346,14 @@
   ]
  },
  "cinema": {
-  "lede": "Bu hafta (18 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 20 Aralık Pazar programından; 21 Aralık programına ulaşılamadı.",
+  "lede": "Bu hafta (18 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 21 Aralık Pazartesi programından; 22 Aralık programına ulaşılamadı. 25 Aralık Cuma vizyona girecekler: Rafadan Tayfa: Gordion ve Birdenbire.",
   "films": [
    [
     1,
     "Dune: Çöl Gezegeni Bölüm Üç",
     "Denis Villeneuve",
     "Timothée Chalamet, Zendaya, Jason Momoa",
-    "Kadıköy Sineması · 17:45, 20:45"
+    "Kadıköy Sineması · 12:00, 17:45, 20:45"
    ],
    [
     1,
@@ -376,7 +430,7 @@
     "2 Aile Arasında",
     "Ozan Açıktan · 4 Aralık",
     "Aile, komedi · Engin Günaydın, Demet Evgar, Erdal Özyağcılar",
-    "Kadıköy Sineması · 15:00, 18:50"
+    "Kadıköy Sineması · 12:00, 15:00, 18:50"
    ],
    [
     0,
@@ -489,6 +543,8 @@
     "Kadıköy Sineması",
     "Kadıköy Pasajı No:25, General Asım Gündüz Cad. · 2 salon",
     [
+     "Dune: Çöl Gezegeni Bölüm Üç 12:00",
+     "2 Aile Arasında 12:00",
      "Hayalet Şarkısı 14:30",
      "2 Aile Arasında 15:00",
      "The Debut 16:30",
