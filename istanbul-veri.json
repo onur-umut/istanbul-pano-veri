@@ -1,114 +1,79 @@
 {
  "schema": 1,
- "updated": "2026-12-23T07:45:00+03:00",
- "updated_text": "23 Aralık 2026, 07:45",
+ "updated": "2026-12-24T07:40:00+03:00",
+ "updated_text": "24 Aralık 2026, 07:40",
  "news": [
   [
    "Gündem",
-   "22 Ara",
-   "İBB davasında savcı esas hakkındaki mütalaasını sundu",
-   "Savcılık 21 Aralık tarihli 1234 sayfalık mütalaasını İstanbul 33. Ağır Ceza Mahkemesi'ne yazılı olarak verdi; tutuklu Ekrem İmamoğlu için 154 eylemin 136'sından ceza talep edildi. 37'si tutuklu 436 sanıklı davada savunmalar 4 Ocak 2027'de başlayacak; mahkeme henüz karar vermedi.",
-   "https://www.tele3haber.com/ibb-dosyasinda-kritik-esik-savunmalar-4-ocakta-basliyor-huseyin-gun-icin-beraat-istendi",
-   "Tele3 Haber"
+   "23 Ara",
+   "Casusluk davasında Merdan Yanardağ'a ev hapsiyle tahliye",
+   "İstanbul 25. Ağır Ceza Mahkemesi'nin Silivri'deki dördüncü duruşmasında gazeteci Merdan Yanardağ ev hapsi tedbiriyle tahliye edildi; Ekrem İmamoğlu, Necati Özkan ve Hüseyin Gün'ün tutukluluğunun devamına karar verildi. Bir sonraki duruşma 16 Mart 2027'de.",
+   "https://medyascope.tv/2026/12/23/siyasal-casusluk-davasi-merdan-yanardaga-ev-hapsiyle-tahliye/",
+   "Medyascope"
+  ],
+  [
+   "Gündem",
+   "23 Ara",
+   "Eyüpsultan Belediye Başkanı Özmen tahliye edildi",
+   "2 Ekim'deki operasyonda gözaltına alınıp ihaleye fesat karıştırma, rüşvet ve suç örgütüne üyelik suçlamalarıyla tutuklanan ve görevden uzaklaştırılan Mithat Bülent Özmen, 23 Aralık'taki tutukluluk incelemesinin ardından yaklaşık 82 gün sonra serbest bırakıldı.",
+   "https://medyascope.tv/2026/12/23/eyupsultan-belediye-baskani-mithat-bulent-ozmen-tahliye-edildi/",
+   "Medyascope"
   ],
   [
    "Güvenlik",
-   "22 Ara",
-   "DHKP/C operasyonunda 16 gözaltı, 2 LAV silahı ele geçirildi",
-   "İstanbul Cumhuriyet Başsavcılığı'na göre 20 Aralık'ta Kağıthane'de durdurulan bir araçta 2 LAV silahı ve 10 el bombası bulundu, araçtaki iki kişi tutuklandı. 21 Aralık'ta Şişli'deki İdil Kültür Merkezi'ne yapılan baskında aranan 10 şüpheliden 8'i yakalandı. Soruşturma, örgütün silah tedarik zincirini ve olası eylem planlarını ortaya çıkarmaya yönelik sürüyor.",
-   "https://www.memurlar.net/haber/1188055/i-stanbul-da-dhkp-c-operasyonu-2-lav-silahi-ele-gecirildi.html",
+   "23 Ara",
+   "Ataköy cinayetinde tutuklu sayısı 7'ye çıktı",
+   "Bakırköy Ataköy'de 16 Aralık'ta bir iş yerinin önünde iki kişinin silahla öldürüldüğü olayda gözaltına alınan iki şüpheli daha sulh ceza hâkimliğince tutuklandı. Cinayet Büro'nun yürüttüğü soruşturmada diğer şüphelileri yakalama çalışmaları sürüyor.",
+   "https://www.memurlar.net/haber/1188226/atakoy-cinayetinde-tutuklu-sayisi-7-ye-cikti-2-zanli-cezaevinde.html",
    "Memurlar.net"
   ],
   [
    "Kent",
    "23 Ara",
-   "Anadolu Yakası'nda 13 ilçede planlı elektrik kesintisi",
-   "AYEDAŞ programına göre bugün Ataşehir, Beykoz, Çekmeköy, Kadıköy, Kartal, Maltepe, Pendik, Sancaktepe, Sultanbeyli, Şile, Tuzla, Ümraniye ve Üsküdar'da kesinti var. Çalışmalar çoğunlukla 09.00–18.00 arasında, bazı ilçelerde birkaç aralık halinde; Kadıköy'de Halk Sokak'ta 10.00–18.00, Şile'de 09.30–18.30 arası elektrik yok.",
-   "https://www.politikam.com/istanbulda-21-22-ve-23-aralik-elektrik-kesintisi-ayedas-ilce-ilce-kesinti-saatlerini-acikladi",
-   "Politikam"
+   "Barajlarda doluluk %74,46",
+   "İSKİ'nin 23 Aralık verilerine göre İstanbul barajlarının ortalama doluluğu %74,46 oldu; oran 21 Aralık'a göre 0,41 puan geriledi. En dolu baraj yaklaşık %93 ile Darlık, en düşük yaklaşık %28 ile Pabuçdere.",
+   "https://www.fotomac.com.tr/haber-ozel/2026/12/23/istanbul-baraj-doluluk-orani-23-aralik-iski-son-veriler",
+   "Fotomaç"
   ],
   [
    "Kent",
-   "22 Ara",
-   "İSKİ: 12 ilçede arıza kaynaklı su kesintisi",
-   "İSKİ'nin 22 Aralık programına göre Bayrampaşa, Eyüpsultan, Fatih ve Zeytinburnu'nda 1000 mm'lik isale hattı arızası, Beylikdüzü'nde isale hattı yenileme çalışması nedeniyle sular 19.00'a kadar kesik. Kadıköy Bostancı, Üsküdar, Beyoğlu, Çekmeköy, Kartal, Kağıthane ve Şile'de şebeke arızaları ve yenileme nedeniyle daha kısa kesintiler var.",
-   "https://www.turkiyegazetesi.com.tr/haberler/istanbul-iski-su-kesintisi-22-aralik-bayrampasa-beylikduzu-fatih-eyupsultan-zeytinbur-1837560",
-   "Türkiye Gazetesi"
-  ],
-  [
-   "Ulaşım",
-   "21 Ara",
-   "İETT'ye yeni kırmızı otobüsler ve metrobüsler",
-   "Edirnekapı Garajı'ndaki törenle 20 kırmızı otobüs ve yeni metrobüsler hizmete alındı; teslimatlar 2026–2028 için hedeflenen 2.000 yeni otobüsün ilk parçası. Çift körüklü metrobüsler 25 metre ve 280 yolcu kapasiteli; 15 Ocak'a kadar 145 aracın hatlarda olması planlanıyor.",
-   "https://www.cumhuriyet.com.tr/turkiye/iett-de-yeni-donem-kirmizi-otobusler-ve-metrobusler-yola-cikti-2566898",
-   "Cumhuriyet"
+   "23 Ara",
+   "30 ilçede planlı elektrik kesintisi",
+   "BEDAŞ ve AYEDAŞ programına göre 23 Aralık'ta Avrupa Yakası'nda 18, Anadolu Yakası'nda 12 ilçede planlı kesinti yapıldı. Çalışmalar çoğunlukla 09.00–17.00 ya da 10.00–18.00 arasındaydı; Beşiktaş'ın bazı mahallelerinde 01.00'de başladı, Kartal ve Şile'de 9 saate kadar sürdü.",
+   "https://www.gzt.com/gundem/istanbulun-30-ilcesinde-elektrik-kesintisi-bedas-ve-ayedas-programi-23-aralik-2026-istanbul-elektrik-kesintisi-bugun-ne-zaman-bitecek-elektrikler-ne-zaman-gelecek-4292416",
+   "GZT"
   ],
   [
    "Hava",
-   "22 Ara",
-   "AKOM: Cuma yağmur geri dönüyor, hafta sonu soğuyor",
-   "İBB AKOM'un raporuna göre Çarşamba yer yer 1–3 kg/m² yağış, Perşembe yağışsız hava, Cuma 2–5 kg/m² yağmur bekleniyor; Cumartesi aralıklı, Pazar ve Pazartesi hafif yağış öngörülüyor. Hafta ortasına kadar güneyli rüzgâr zaman zaman saatte 20–50 km hıza ulaşacak; sıcaklıklar Pazartesi 4–7°'ye kadar düşecek.",
-   "https://www.cumhuriyet.com.tr/turkiye/akom-tarih-verdi-istanbul-icin-kuvvetli-saganak-ve-ruzgar-alarmi-2567072",
-   "Cumhuriyet"
+   "24 Ara",
+   "Bugün bulutlu ve serin, yağmur Cuma başlıyor",
+   "İstanbul'da bugün hava çok bulutlu, sıcaklık 9–14° arasında, yağış ihtimali yaklaşık %10. Silivri, Büyükçekmece ve Kadıköy kıyılarında rüzgâr daha sert esecek; Cuma yağmur başlayacak, hafta sonu sıcaklıklar belirgin biçimde düşecek.",
+   "https://www.24saatgazetesi.com/istanbul-24-aralik-2026-hava-durumu-meteorolojiden-yagmur-uyarisi",
+   "24 Saat Gazetesi"
   ]
  ],
  "culture": {
-  "lede": "23–27 Aralık haftasında AKM, Zorlu PSM, CRR, Arter, Salt Galata ve Müze Gazhane sahneleri, yılbaşı baleleri ve konserleri, süren sergiler ve önümüzdeki günlerdeki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "24–27 Aralık haftasında AKM, Zorlu PSM, CRR, Arter, Salt Galata ve Müze Gazhane sahneleri, yılbaşı baleleri ve konserleri, hafta sonu Sanat Rotası turları, süren sergiler ve önümüzdeki günlerdeki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
    [
-    "Çar",
-    "23 Ara",
-    "Şıngır Şıngır Beyoğlu",
-    "Tiyatro · Zorlu PSM Turkcell Platinum Sahnesi",
-    "Tiyatro"
-   ],
-   [
-    "Çar",
-    "23 Ara",
-    "Pelin Halkacı Akın & İris Şentürker",
-    "Resital · Cemal Reşit Rey Konser Salonu",
-    "Konser"
-   ],
-   [
-    "Çar",
-    "23 Ara",
-    "Sanatçısı Belirsiz: İvi Buradaydı",
-    "Ressam İvi Stangali'yi anlatan oyun · Tilbe Saran, Fulya Peker, Çağdaş Ekin Şişman · Arter · 20.30",
-    "Arter"
-   ],
-   [
-    "Çar",
-    "23 Ara",
-    "Aksak Deliryum",
-    "Tiyatro · Alan Kadıköy · 20.30",
-    "Tiyatro"
-   ],
-   [
-    "Çar",
-    "23 Ara",
-    "Mehmet Güreli 50. Sanat Yılı Konseri",
-    "Cemal Reşit Rey Konser Salonu",
-    "Konser"
-   ],
-   [
-    "23–26",
+    "24–26",
     "Ara",
     "Faust",
-    "Opera · AKM Türk Telekom Opera Salonu · 23, 24 ve 26 Aralık",
+    "Opera · AKM Türk Telekom Opera Salonu · 24 ve 26 Aralık",
     "Opera"
    ],
    [
-    "23–26",
+    "24–26",
     "Ara",
     "İstila!",
     "İBB Şehir Tiyatroları yeni oyunu · Müze Gazhane Meydan Sahne",
     "Müze Gazhane"
    ],
    [
-    "23–26",
+    "24–26",
     "Ara",
     "Kahvaltıya Kalsana",
-    "İBB Şehir Tiyatroları · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 23 Ara 15.00 ve 20.00, 24–26 Ara 20.00 (24 Ara ve 26 Ara 15.00 tükendi)",
+    "İBB Şehir Tiyatroları · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 24–26 Ara 20.00 (24 Ara ve 26 Ara 15.00 tükendi)",
     "Müze Gazhane"
    ],
    [
@@ -161,6 +126,27 @@
     "Tiyatro"
    ],
    [
+    "Cmt",
+    "26 Ara",
+    "Sanat Rotası: Elgiz Müzesi",
+    "Rehberli sergi turu · Elgiz Müzesi, Maslak · 12.00",
+    "Tur"
+   ],
+   [
+    "Cmt",
+    "26 Ara",
+    "Sanat Rotası: Arter",
+    "Rehberli sergi turu · Arter, Dolapdere · 17.00",
+    "Arter"
+   ],
+   [
+    "Paz",
+    "27 Ara",
+    "Sanat Rotası: Borusan Contemporary",
+    "Çağdaş sanat turu · Borusan Contemporary · 15.00",
+    "Tur"
+   ],
+   [
     "26–27",
     "Ara",
     "Dalí atölyeleri",
@@ -194,13 +180,6 @@
     "CSO Yeni Yıl Özel Konseri",
     "AKM",
     "Konser"
-   ],
-   [
-    "23 Ara'ya",
-    "kadar",
-    "Düşbükey",
-    "Sergi · AKM Müzik Platformu · 12.00–20.00 · ücretsiz",
-    "Sergi"
    ],
    [
     "26 Ara'ya",
@@ -338,16 +317,6 @@
   ],
   "upcoming": [
    [
-    "2026-12-23",
-    "İstila!",
-    "İBB Şehir Tiyatroları yeni oyun · Müze Gazhane Meydan Sahne · 2 Ocak'a kadar"
-   ],
-   [
-    "2026-12-23",
-    "Kahvaltıya Kalsana",
-    "İBB Şehir Tiyatroları · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 23–30 Aralık"
-   ],
-   [
     "2026-12-24",
     "Şebnem Ferah",
     "Volkswagen Arena · İstanbul kapanış konseri"
@@ -395,14 +364,14 @@
   ]
  },
  "cinema": {
-  "lede": "Bu hafta (18 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 22 Aralık Salı programından; 23 Aralık programına ulaşılamadı. 25 Aralık Cuma vizyona girecek: Rafadan Tayfa: Gordion.",
+  "lede": "Bu hafta (18 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 23 Aralık Çarşamba programından; 24 Aralık programına ulaşılamadı. Yarın (25 Aralık Cuma) vizyona girecek: Rafadan Tayfa: Gordion (İsmail Fidan).",
   "films": [
    [
     1,
     "Dune: Çöl Gezegeni Bölüm Üç",
     "Denis Villeneuve",
     "Timothée Chalamet, Zendaya, Jason Momoa",
-    "Kadıköy Sineması · 12:00, 17:45, 20:45"
+    "Kadıköy Sineması · 12:00, 17:45, 21:30"
    ],
    [
     1,
@@ -599,8 +568,8 @@
      "The Debut 16:30",
      "Dune: Çöl Gezegeni Bölüm Üç 17:45",
      "2 Aile Arasında 18:50",
-     "Dune: Çöl Gezegeni Bölüm Üç 20:45",
-     "The Debut 21:30"
+     "Minotaur 20:45",
+     "Dune: Çöl Gezegeni Bölüm Üç 21:30"
     ],
     "https://www.beyazperde.com/sinemalar/sinema-T0194/"
    ],
