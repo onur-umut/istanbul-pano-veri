@@ -1,93 +1,86 @@
 {
  "schema": 1,
- "updated": "2026-12-24T07:40:00+03:00",
- "updated_text": "24 Aralık 2026, 07:40",
+ "updated": "2026-12-25T07:45:00+03:00",
+ "updated_text": "25 Aralık 2026, 07:45",
  "news": [
   [
-   "Gündem",
-   "23 Ara",
-   "Casusluk davasında Merdan Yanardağ'a ev hapsiyle tahliye",
-   "İstanbul 25. Ağır Ceza Mahkemesi'nin Silivri'deki dördüncü duruşmasında gazeteci Merdan Yanardağ ev hapsi tedbiriyle tahliye edildi; Ekrem İmamoğlu, Necati Özkan ve Hüseyin Gün'ün tutukluluğunun devamına karar verildi. Bir sonraki duruşma 16 Mart 2027'de.",
-   "https://medyascope.tv/2026/12/23/siyasal-casusluk-davasi-merdan-yanardaga-ev-hapsiyle-tahliye/",
-   "Medyascope"
+   "Kent",
+   "25 Ara",
+   "Sultanbeyli'de 4 katlı binada yangın",
+   "Abdurrahman Gazi Mahallesi'nde, Fatih Bulvarı üzerinde altında market, üst katlarında kafeler bulunan binanın ikinci katında gece çıkan yangın üçüncü kata sıçradı. Çevre ilçelerden takviye alan itfaiye yaklaşık iki saatte yangını söndürdü; bulvar bir süre trafiğe kapatıldı, market ve kafeler hasar gördü.",
+   "https://www.sozcu.com.tr/sultanbeyli-de-4-katli-binada-cikan-yangin-sonduruldu-p393487",
+   "Sözcü"
   ],
   [
-   "Gündem",
-   "23 Ara",
-   "Eyüpsultan Belediye Başkanı Özmen tahliye edildi",
-   "2 Ekim'deki operasyonda gözaltına alınıp ihaleye fesat karıştırma, rüşvet ve suç örgütüne üyelik suçlamalarıyla tutuklanan ve görevden uzaklaştırılan Mithat Bülent Özmen, 23 Aralık'taki tutukluluk incelemesinin ardından yaklaşık 82 gün sonra serbest bırakıldı.",
-   "https://medyascope.tv/2026/12/23/eyupsultan-belediye-baskani-mithat-bulent-ozmen-tahliye-edildi/",
-   "Medyascope"
+   "Kent",
+   "24 Ara",
+   "Cumhuriyet arıtma tesisinin 2. kademesi açıldı",
+   "Çekmeköy'deki İSKİ Cumhuriyet Bülent Ecevit İçme Suyu Arıtma Tesisi'nin 4,6 milyar liralık ikinci kademesiyle günlük kapasite 720 binden 1 milyon 80 bin metreküpe çıktı. Ek su Şişli, Beşiktaş, Beyoğlu, Fatih ve Sarıyer'in de aralarında olduğu 13 Avrupa Yakası ilçesine verilecek.",
+   "https://hibya.com/iski-cumhuriyet-bulent-ecevit-icme-suyu-aritma-tesisinin-2nci-kademesi-acildi-1134258",
+   "Hibya"
+  ],
+  [
+   "Kent",
+   "24 Ara",
+   "Beyoğlu kiliselerinde Noel ayini",
+   "İstiklal Caddesi'ndeki St. Antuan ve Santa Maria Draperis kiliselerinde Noel ayinleri yapıldı. Katolik cemaat ve çok sayıda yerli ve yabancı turistin katıldığı ayinlerde İncil'den bölümler okundu, ilahiler söylendi; St. Antuan'daki ayin yaklaşık iki saat sürdü.",
+   "https://www.sondakika.com/guncel/haber-istanbul-beyoglu-ndaki-st-antuan-ve-santa-maria-20559483/",
+   "Son Dakika / AA"
+  ],
+  [
+   "Güvenlik",
+   "24 Ara",
+   "Boğaz'da sürüklenen tekne kurtarıldı",
+   "Yavuz Sultan Selim Köprüsü önlerinde akşam saatlerinde makine arızası nedeniyle sürüklenen, içinde dört kişinin bulunduğu 6,5 metrelik tekne, Kıyı Emniyeti'nin KEGM-5 botuyla yedeklenerek Rumeli Kavağı iskelesine çekildi.",
+   "https://www.sozcu.com.tr/yavuz-sultan-selim-koprusu-onlerinde-suruklenen-tekne-kurtarildi-p393433",
+   "Sözcü"
+  ],
+  [
+   "Siyaset",
+   "24 Ara",
+   "CHP İstanbul İl Başkanı Yüksel'den üyelerin aranmasına tepki",
+   "CHP İstanbul İl Başkanı Mehmet Ali Yüksel, Zeytinburnu ilçe ziyaretinde partiden ayrılan \"eski dostlarına\" CHP üyelerini yanıltıcı aramalarla rahatsız etmeyi bırakmaları çağrısı yaptı; aramaların tespit edildiğini ve hukuki yola gidileceğini söyledi.",
+   "https://ankahaber.net/haber/chp-istanbul-il-baskani-yuksel-eski-dostlarima-sesleniyorum-chp-uyelerini-taciz-etmeyi-sonlandirin-148a82b8",
+   "ANKA"
   ],
   [
    "Güvenlik",
    "23 Ara",
-   "Ataköy cinayetinde tutuklu sayısı 7'ye çıktı",
-   "Bakırköy Ataköy'de 16 Aralık'ta bir iş yerinin önünde iki kişinin silahla öldürüldüğü olayda gözaltına alınan iki şüpheli daha sulh ceza hâkimliğince tutuklandı. Cinayet Büro'nun yürüttüğü soruşturmada diğer şüphelileri yakalama çalışmaları sürüyor.",
-   "https://www.memurlar.net/haber/1188226/atakoy-cinayetinde-tutuklu-sayisi-7-ye-cikti-2-zanli-cezaevinde.html",
-   "Memurlar.net"
-  ],
-  [
-   "Kent",
-   "23 Ara",
-   "Barajlarda doluluk %74,46",
-   "İSKİ'nin 23 Aralık verilerine göre İstanbul barajlarının ortalama doluluğu %74,46 oldu; oran 21 Aralık'a göre 0,41 puan geriledi. En dolu baraj yaklaşık %93 ile Darlık, en düşük yaklaşık %28 ile Pabuçdere.",
-   "https://www.fotomac.com.tr/haber-ozel/2026/12/23/istanbul-baraj-doluluk-orani-23-aralik-iski-son-veriler",
-   "Fotomaç"
-  ],
-  [
-   "Kent",
-   "23 Ara",
-   "30 ilçede planlı elektrik kesintisi",
-   "BEDAŞ ve AYEDAŞ programına göre 23 Aralık'ta Avrupa Yakası'nda 18, Anadolu Yakası'nda 12 ilçede planlı kesinti yapıldı. Çalışmalar çoğunlukla 09.00–17.00 ya da 10.00–18.00 arasındaydı; Beşiktaş'ın bazı mahallelerinde 01.00'de başladı, Kartal ve Şile'de 9 saate kadar sürdü.",
-   "https://www.gzt.com/gundem/istanbulun-30-ilcesinde-elektrik-kesintisi-bedas-ve-ayedas-programi-23-aralik-2026-istanbul-elektrik-kesintisi-bugun-ne-zaman-bitecek-elektrikler-ne-zaman-gelecek-4292416",
-   "GZT"
-  ],
-  [
-   "Hava",
-   "24 Ara",
-   "Bugün bulutlu ve serin, yağmur Cuma başlıyor",
-   "İstanbul'da bugün hava çok bulutlu, sıcaklık 9–14° arasında, yağış ihtimali yaklaşık %10. Silivri, Büyükçekmece ve Kadıköy kıyılarında rüzgâr daha sert esecek; Cuma yağmur başlayacak, hafta sonu sıcaklıklar belirgin biçimde düşecek.",
-   "https://www.24saatgazetesi.com/istanbul-24-aralik-2026-hava-durumu-meteorolojiden-yagmur-uyarisi",
-   "24 Saat Gazetesi"
+   "Esenyurt'ta karavanda iki erkek cesedi bulundu",
+   "Esenyurt Pınar Mahallesi'nde boş arazide park hâlindeki bir karavanda iki erkeğin cansız bedeni bulundu. Polis kişilerden birinin kimliğini belirledi; ölüm nedenine ilişkin inceleme sürüyor.",
+   "https://www.birgun.net/haber/esenyurt-ta-bir-karavanin-icinde-2-erkek-cesedi-bulundu-753674",
+   "BirGün"
   ]
  ],
  "culture": {
-  "lede": "24–27 Aralık haftasında AKM, Zorlu PSM, CRR, Arter, Salt Galata ve Müze Gazhane sahneleri, yılbaşı baleleri ve konserleri, hafta sonu Sanat Rotası turları, süren sergiler ve önümüzdeki günlerdeki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "25–31 Aralık haftasında AKM, Zorlu PSM, Arter, Salt Galata ve Müze Gazhane sahneleri, yılbaşı baleleri ve konserleri, hafta sonu Sanat Rotası turları, Müze Gazhane'nin ücretsiz Yeni Yıl Şenliği, süren sergiler ve önümüzdeki günlerdeki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
    [
-    "24–26",
-    "Ara",
+    "Cmt",
+    "26 Ara",
     "Faust",
-    "Opera · AKM Türk Telekom Opera Salonu · 24 ve 26 Aralık",
+    "Opera · AKM Türk Telekom Opera Salonu · 26 Aralık 15.00",
     "Opera"
    ],
    [
-    "24–26",
+    "25–26",
     "Ara",
     "İstila!",
     "İBB Şehir Tiyatroları yeni oyunu · Müze Gazhane Meydan Sahne",
     "Müze Gazhane"
    ],
    [
-    "24–26",
+    "25–26",
     "Ara",
     "Kahvaltıya Kalsana",
-    "İBB Şehir Tiyatroları · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 24–26 Ara 20.00 (24 Ara ve 26 Ara 15.00 tükendi)",
+    "İBB Şehir Tiyatroları · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 25–26 Ara 20.00 (26 Ara 15.00 tükendi)",
     "Müze Gazhane"
    ],
    [
-    "Per",
-    "24 Ara",
-    "CRR Türk Müziği Topluluğu Yeni Yıl Konseri",
-    "Şef: Hakan Talu · Cemal Reşit Rey Konser Salonu",
-    "Konser"
-   ],
-   [
-    "24–26",
+    "25–26",
     "Ara",
     "The Nutcracker",
-    "Gürcistan Devlet Balesi · Zorlu PSM Turkcell Sahnesi",
+    "Gürcistan Devlet Balesi · Zorlu PSM Turkcell Sahnesi · 26 Ara 14.30 ve 19.30",
     "Bale"
    ],
    [
@@ -182,18 +175,18 @@
     "Konser"
    ],
    [
+    "28–30",
+    "Ara",
+    "Müze Gazhane Yeni Yıl Şenliği",
+    "Ücretsiz · 14.30–22.00 · ana sahnede İrem Derici (28), Gökhan Özen (29), Berkay (30) · atölyeler, yılbaşı pazarı, ateş dansı",
+    "Müze Gazhane"
+   ],
+   [
     "26 Ara'ya",
     "kadar",
     "The Sea Peoples",
     "Guido Casaretto sergisi · SANATORIUM, Karaköy",
     "Sergi"
-   ],
-   [
-    "27 Ara'ya",
-    "kadar",
-    "Salt'ta 15 Yıl: Sergi Afişleri",
-    "Sergi · Salt Beyoğlu · ücretsiz",
-    "Salt"
    ],
    [
     "29 Ara'ya",
@@ -215,6 +208,13 @@
     "Hayatın Arka Odası",
     "Zehra ve İrfan Korkmazlar · Galeri Selvin, Arnavutköy · Pazar kapalı",
     "Sergi"
+   ],
+   [
+    "3 Oca'ya",
+    "kadar",
+    "Galataport İstanbul Yılbaşı Pazarı",
+    "Müzik, gösteri, atölye ve yemek alanları · Galataport, Beyoğlu",
+    "Pazar"
    ],
    [
     "10 Oca'ya",
@@ -317,11 +317,6 @@
   ],
   "upcoming": [
    [
-    "2026-12-24",
-    "Şebnem Ferah",
-    "Volkswagen Arena · İstanbul kapanış konseri"
-   ],
-   [
     "2026-12-25",
     "Mabel Matiz",
     "Ülker Sports Arena"
@@ -357,6 +352,11 @@
     "Bostancı Gösteri Merkezi · 20.00"
    ],
    [
+    "2026-12-28",
+    "Müze Gazhane Yeni Yıl Şenliği · İrem Derici",
+    "Müze Gazhane · ücretsiz · 14.30–22.00 (29 Ara Gökhan Özen, 30 Ara Berkay)"
+   ],
+   [
     "2026-12-30",
     "Kenan Doğulu · Symphonity",
     "Zorlu PSM Turkcell Sahnesi"
@@ -364,26 +364,33 @@
   ]
  },
  "cinema": {
-  "lede": "Bu hafta (18 Aralık Cuma) vizyona giren filmler turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 23 Aralık Çarşamba programından; 24 Aralık programına ulaşılamadı. Yarın (25 Aralık Cuma) vizyona girecek: Rafadan Tayfa: Gordion (İsmail Fidan).",
+  "lede": "Bu hafta (25 Aralık Cuma) vizyona giren film turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 24 Aralık Perşembe programından; 25 Aralık programına ulaşılamadı.",
   "films": [
    [
     1,
-    "Dune: Çöl Gezegeni Bölüm Üç",
-    "Denis Villeneuve",
-    "Timothée Chalamet, Zendaya, Jason Momoa",
-    "Kadıköy Sineması · 12:00, 17:45, 21:30"
+    "Rafadan Tayfa: Gordion",
+    "İsmail Fidan · 25 Aralık",
+    "Aile, animasyon, macera · Hakan Coşar, Yağmur Sergen, Levent Kol",
+    "Seanslar için Beyazperde"
    ],
    [
-    1,
+    0,
+    "Dune: Çöl Gezegeni Bölüm Üç",
+    "Denis Villeneuve · 18 Aralık",
+    "Timothée Chalamet, Zendaya, Jason Momoa",
+    "Kadıköy Sineması · 12:00, 17:45, 20:45"
+   ],
+   [
+    0,
     "Avengers: Doomsday",
-    "Joe Russo, Anthony Russo",
+    "Joe Russo, Anthony Russo · 18 Aralık",
     "Robert Downey Jr., Chris Evans, Chris Hemsworth",
     "Seanslar için Beyazperde"
    ],
    [
-    1,
+    0,
     "Her Defa",
-    "Sandra Wollner",
+    "Sandra Wollner · 18 Aralık",
     "Birgit Minichmayr, Tristan López, Lotte Shirin Keiling",
     "Seanslar için Beyazperde"
    ],
@@ -448,7 +455,7 @@
     "2 Aile Arasında",
     "Ozan Açıktan · 4 Aralık",
     "Aile, komedi · Engin Günaydın, Demet Evgar, Erdal Özyağcılar",
-    "Kadıköy Sineması · 12:00, 15:00, 18:50"
+    "Kadıköy Sineması · 12:00, 15:00, 17:50, 18:50"
    ],
    [
     0,
@@ -494,66 +501,10 @@
    ],
    [
     0,
-    "Kağıttan Kaplan",
-    "Paper Tiger · James Gray · 27 Kasım",
-    "Dedektif, dram, gerilim · Adam Driver, Scarlett Johansson",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
-    "İdeal Koca",
-    "Wicker · 27 Kasım",
-    "Dram, fantastik, komedi · Olivia Colman, Alexander Skarsgård",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
-    "Mutter: Bir Annenin Hatıra Defteri",
-    "Alphan Eşeli · 27 Kasım",
-    "Dram, gerilim · Hazar Ergüçlü, Güven Kıraç",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
     "Hopeu",
     "Na Hong-jin · 2 Aralık",
     "Aksiyon, bilimkurgu, gerilim · Hwang Jung-min, Zo In-sung",
     "Gösterimde"
-   ],
-   [
-    0,
-    "Zor Baba 4",
-    "Focker In-Law · John Hamburg · 27 Kasım",
-    "Komedi · Robert De Niro, Ben Stiller",
-    "Zincir salonlarda"
-   ],
-   [
-    0,
-    "Hexe: Sihir Krallığı",
-    "Disney's Hexed · 27 Kasım",
-    "Aile, animasyon · Hailee Steinfeld, Jodie Foster",
-    "Zincir salonlarda"
-   ],
-   [
-    0,
-    "Buddy",
-    "Casper Kelly · 27 Kasım",
-    "Korku · Cristin Milioti, Topher Grace",
-    "Zincir salonlarda"
-   ],
-   [
-    0,
-    "Tasallut: İloğlu Vakaları",
-    "Fatih Gülaydın · 27 Kasım",
-    "Korku",
-    "Zincir salonlarda"
-   ],
-   [
-    0,
-    "Hikaye",
-    "Hadoota · Mazen Ashraf · 27 Kasım",
-    "Dram, komedi",
-    "Seçili salonlarda"
    ]
   ],
   "halls": [
@@ -567,9 +518,10 @@
      "2 Aile Arasında 15:00",
      "The Debut 16:30",
      "Dune: Çöl Gezegeni Bölüm Üç 17:45",
+     "2 Aile Arasında 17:50",
      "2 Aile Arasında 18:50",
-     "Minotaur 20:45",
-     "Dune: Çöl Gezegeni Bölüm Üç 21:30"
+     "Dune: Çöl Gezegeni Bölüm Üç 20:45",
+     "The Outsiders 21:30"
     ],
     "https://www.beyazperde.com/sinemalar/sinema-T0194/"
    ],
