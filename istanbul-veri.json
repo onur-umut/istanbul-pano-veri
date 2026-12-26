@@ -1,8 +1,40 @@
 {
  "schema": 1,
- "updated": "2026-12-25T07:45:00+03:00",
- "updated_text": "25 Aralık 2026, 07:45",
+ "updated": "2026-12-26T07:38:00+03:00",
+ "updated_text": "26 Aralık 2026, 07:38",
  "news": [
+  [
+   "Ulaşım",
+   "25 Ara",
+   "Kirazlı metro girişinde kablo yangını",
+   "Bağcılar'daki Kirazlı Metro İstasyonu girişinde yeraltı elektrik kablolarında saat 22.00 sularında yangın çıktı, patlama sesleri kısa süreli paniğe yol açtı. İtfaiye alevleri kısa sürede söndürdü; geçici olarak kapatılan istasyon girişi güvenlik kontrollerinin ardından yeniden açıldı. Yaralanma bildirilmedi.",
+   "https://www.turkgun.com/gundem/bagcilarda-metro-istasyonu-girisinde-elektrik-kablolari-yandi/429648",
+   "Türkgün"
+  ],
+  [
+   "Ulaşım",
+   "25 Ara",
+   "Boğaz'da gemi trafiği BARRA'nın geçişiyle yeniden açıldı",
+   "Karadeniz açıklarında saldırıya uğrayan yük gemisi BARRA, Kıyı Emniyeti'ne bağlı dört römorkör eşliğinde İstanbul Boğazı'ndan geçirildi. Geçiş süresince askıya alınan gemi trafiği kuzey-güney yönünde yeniden açıldı; geminin Bandırma'ya gideceği bildirildi.",
+   "https://www.haberler.com/guncel/saldiriya-ugrayan-barra-gemisinin-gecisiyle-20562460-haberi/",
+   "Haberler.com / AA"
+  ],
+  [
+   "Ulaşım",
+   "25 Ara",
+   "O-3'ün Mahmutbey yönü pazar gecesi 5 saat kapalı",
+   "İBB'nin duyurusuna göre TEM bağlantı yolundaki kavşak çalışmasında bir yön levhasının sökülmesi için O-3 otoyolunun Bayrampaşa Devlet Hastanesi önündeki Mahmutbey yönü 27 Aralık Pazar 00.00–05.00 arasında trafiğe kapatılacak.",
+   "https://www.hurriyet.com.tr/gundem/istanbulda-bu-guzergahi-kullananlar-dikkat-5-saat-trafige-kapatilacak-43427108",
+   "Hürriyet"
+  ],
+  [
+   "Kültür",
+   "25 Ara",
+   "Ömer Onay'ın \"Devran\" sergisi Fatih'te açıldı",
+   "Ressamın üçüncü kişisel sergisi, balbal taşı ve çintemani gibi bozkır kültürü motiflerini kaya resimlerinden esinlenen geyik figürleriyle bir araya getiriyor. Fatih Belediyesi'nin Nusret Çolpan Sanat Galerisi'ndeki sergi 30 Ocak'a kadar, pazar hariç 10.00–18.00 arası açık.",
+   "https://www.gazetebirlik.com/kultur-sanat/kadim-bozkirdan-tuvale-uzanan-yolculuk-ressam-omer-onaydan-devran-sergisi/1130766",
+   "Gazete Birlik"
+  ],
   [
    "Kent",
    "25 Ara",
@@ -18,42 +50,10 @@
    "Çekmeköy'deki İSKİ Cumhuriyet Bülent Ecevit İçme Suyu Arıtma Tesisi'nin 4,6 milyar liralık ikinci kademesiyle günlük kapasite 720 binden 1 milyon 80 bin metreküpe çıktı. Ek su Şişli, Beşiktaş, Beyoğlu, Fatih ve Sarıyer'in de aralarında olduğu 13 Avrupa Yakası ilçesine verilecek.",
    "https://hibya.com/iski-cumhuriyet-bulent-ecevit-icme-suyu-aritma-tesisinin-2nci-kademesi-acildi-1134258",
    "Hibya"
-  ],
-  [
-   "Kent",
-   "24 Ara",
-   "Beyoğlu kiliselerinde Noel ayini",
-   "İstiklal Caddesi'ndeki St. Antuan ve Santa Maria Draperis kiliselerinde Noel ayinleri yapıldı. Katolik cemaat ve çok sayıda yerli ve yabancı turistin katıldığı ayinlerde İncil'den bölümler okundu, ilahiler söylendi; St. Antuan'daki ayin yaklaşık iki saat sürdü.",
-   "https://www.sondakika.com/guncel/haber-istanbul-beyoglu-ndaki-st-antuan-ve-santa-maria-20559483/",
-   "Son Dakika / AA"
-  ],
-  [
-   "Güvenlik",
-   "24 Ara",
-   "Boğaz'da sürüklenen tekne kurtarıldı",
-   "Yavuz Sultan Selim Köprüsü önlerinde akşam saatlerinde makine arızası nedeniyle sürüklenen, içinde dört kişinin bulunduğu 6,5 metrelik tekne, Kıyı Emniyeti'nin KEGM-5 botuyla yedeklenerek Rumeli Kavağı iskelesine çekildi.",
-   "https://www.sozcu.com.tr/yavuz-sultan-selim-koprusu-onlerinde-suruklenen-tekne-kurtarildi-p393433",
-   "Sözcü"
-  ],
-  [
-   "Siyaset",
-   "24 Ara",
-   "CHP İstanbul İl Başkanı Yüksel'den üyelerin aranmasına tepki",
-   "CHP İstanbul İl Başkanı Mehmet Ali Yüksel, Zeytinburnu ilçe ziyaretinde partiden ayrılan \"eski dostlarına\" CHP üyelerini yanıltıcı aramalarla rahatsız etmeyi bırakmaları çağrısı yaptı; aramaların tespit edildiğini ve hukuki yola gidileceğini söyledi.",
-   "https://ankahaber.net/haber/chp-istanbul-il-baskani-yuksel-eski-dostlarima-sesleniyorum-chp-uyelerini-taciz-etmeyi-sonlandirin-148a82b8",
-   "ANKA"
-  ],
-  [
-   "Güvenlik",
-   "23 Ara",
-   "Esenyurt'ta karavanda iki erkek cesedi bulundu",
-   "Esenyurt Pınar Mahallesi'nde boş arazide park hâlindeki bir karavanda iki erkeğin cansız bedeni bulundu. Polis kişilerden birinin kimliğini belirledi; ölüm nedenine ilişkin inceleme sürüyor.",
-   "https://www.birgun.net/haber/esenyurt-ta-bir-karavanin-icinde-2-erkek-cesedi-bulundu-753674",
-   "BirGün"
   ]
  ],
  "culture": {
-  "lede": "25–31 Aralık haftasında AKM, Zorlu PSM, Arter, Salt Galata ve Müze Gazhane sahneleri, yılbaşı baleleri ve konserleri, hafta sonu Sanat Rotası turları, Müze Gazhane'nin ücretsiz Yeni Yıl Şenliği, süren sergiler ve önümüzdeki günlerdeki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "Yılın son haftasında (26 Aralık–2 Ocak) AKM, Zorlu PSM, Arter, Salt Galata ve Müze Gazhane sahneleri, Zorlu PSM'nin Dear New Year festivali, AKM'nin yeni yıl konserleri, Müze Gazhane'nin ücretsiz Yeni Yıl Şenliği, hafta sonu Sanat Rotası turları, süren sergiler ve önümüzdeki günlerdeki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
    [
     "Cmt",
@@ -63,43 +63,29 @@
     "Opera"
    ],
    [
-    "25–26",
-    "Ara",
+    "Cmt",
+    "26 Ara",
     "İstila!",
     "İBB Şehir Tiyatroları yeni oyunu · Müze Gazhane Meydan Sahne",
     "Müze Gazhane"
    ],
    [
-    "25–26",
-    "Ara",
+    "Cmt",
+    "26 Ara",
     "Kahvaltıya Kalsana",
-    "İBB Şehir Tiyatroları · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 25–26 Ara 20.00 (26 Ara 15.00 tükendi)",
+    "İBB Şehir Tiyatroları · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 20.00 (15.00 tükendi)",
     "Müze Gazhane"
    ],
    [
-    "25–26",
-    "Ara",
+    "Cmt",
+    "26 Ara",
     "The Nutcracker",
-    "Gürcistan Devlet Balesi · Zorlu PSM Turkcell Sahnesi · 26 Ara 14.30 ve 19.30",
+    "Gürcistan Devlet Balesi · Zorlu PSM Turkcell Sahnesi · 14.30 ve 19.30 (biletler tükendi)",
     "Bale"
    ],
    [
-    "Cum",
-    "25 Ara",
-    "İDSO Yeni Yıl Özel Konseri",
-    "Konuk: Los Pitutos · AKM",
-    "Konser"
-   ],
-   [
-    "Cum",
-    "25 Ara",
-    "Nağmekar",
-    "İstanbul Devlet Türk Müziği Topluluğu · AKM",
-    "Konser"
-   ],
-   [
-    "25–26",
-    "Ara",
+    "Cmt",
+    "26 Ara",
     "Bence Katil Öldürdü",
     "İstanbul Devlet Tiyatrosu · AKM Tiyatro Salonu",
     "Tiyatro"
@@ -107,8 +93,22 @@
    [
     "Cmt",
     "26 Ara",
+    "Dear New Year Vol. 2",
+    "Yılbaşı festivali · Zorlu PSM · 12.00'den itibaren; Eda Baba 20.30 (Vestel Amfi)",
+    "Festival"
+   ],
+   [
+    "Cmt",
+    "26 Ara",
+    "Gömercin Kuşları",
+    "Tiyatro · Zorlu PSM · 19.00",
+    "Tiyatro"
+   ],
+   [
+    "Cmt",
+    "26 Ara",
     "Kerem Görsev Quintet",
-    "New Chapter albüm lansmanı · Zorlu PSM",
+    "New Chapter albüm lansmanı · Zorlu PSM touché · 21.00",
     "Konser"
    ],
    [
@@ -133,18 +133,18 @@
     "Arter"
    ],
    [
-    "Paz",
-    "27 Ara",
-    "Sanat Rotası: Borusan Contemporary",
-    "Çağdaş sanat turu · Borusan Contemporary · 15.00",
-    "Tur"
-   ],
-   [
     "26–27",
     "Ara",
     "Dalí atölyeleri",
     "İBB Kültür AŞ Dijital Deneyim Merkezi · çocuk 13.30, yetişkin 15.00",
     "Atölye"
+   ],
+   [
+    "Paz",
+    "27 Ara",
+    "Sanat Rotası: Borusan Contemporary",
+    "Çağdaş sanat turu · Borusan Contemporary · 15.00",
+    "Tur"
    ],
    [
     "Paz",
@@ -175,11 +175,39 @@
     "Konser"
    ],
    [
+    "Pzt",
+    "28 Ara",
+    "Rüzgâr Ağacı",
+    "Dans gösterisi · AKM Tiyatro Salonu · 20.00",
+    "Dans"
+   ],
+   [
     "28–30",
     "Ara",
     "Müze Gazhane Yeni Yıl Şenliği",
     "Ücretsiz · 14.30–22.00 · ana sahnede İrem Derici (28), Gökhan Özen (29), Berkay (30) · atölyeler, yılbaşı pazarı, ateş dansı",
     "Müze Gazhane"
+   ],
+   [
+    "Çar",
+    "30 Ara",
+    "TRT İstanbul Radyosu Hafif Müzik ve Caz Orkestrası",
+    "Konser · AKM Tiyatro Salonu · 20.00",
+    "Konser"
+   ],
+   [
+    "30 Ara",
+    "2 Oca",
+    "AKM Yeni Yıl Konseri",
+    "AKM Türk Telekom Opera Salonu · 30 Aralık ve 2 Ocak 20.00",
+    "Konser"
+   ],
+   [
+    "Cmt",
+    "2 Oca",
+    "Can Özhan ve Cumhuriyetin Gelecek Solistleri",
+    "AKM Türk Telekom Opera Salonu Alt Fuaye · 11.00",
+    "Konser"
    ],
    [
     "26 Ara'ya",
@@ -228,6 +256,13 @@
     "kadar",
     "Akıl Kârı Değil",
     "Sergi · Elgiz Müzesi, Maslak",
+    "Sergi"
+   ],
+   [
+    "30 Oca'ya",
+    "kadar",
+    "Devran",
+    "Ömer Onay'ın üçüncü kişisel sergisi · Nusret Çolpan Sanat Galerisi, Fatih · 10.00–18.00, pazar kapalı",
     "Sergi"
    ],
    [
@@ -317,19 +352,14 @@
   ],
   "upcoming": [
    [
-    "2026-12-25",
-    "Mabel Matiz",
-    "Ülker Sports Arena"
-   ],
-   [
-    "2026-12-25",
-    "Ferhat Göçer · Aldırma Gönül",
-    "Zorlu PSM"
-   ],
-   [
     "2026-12-26",
     "Fazıl Say · Yıl sonu konseri",
     "Volkswagen Arena · 21.00"
+   ],
+   [
+    "2026-12-26",
+    "Adamlar · Yeni Yıl Kasabası",
+    "KüçükÇiftlik Park · kapılar 14.00, konserler 18.30 ve 21.00"
    ],
    [
     "2026-12-26",
@@ -360,11 +390,16 @@
     "2026-12-30",
     "Kenan Doğulu · Symphonity",
     "Zorlu PSM Turkcell Sahnesi"
+   ],
+   [
+    "2026-12-30",
+    "AKM Yeni Yıl Konseri",
+    "AKM Türk Telekom Opera Salonu · 20.00 (2 Ocak'ta tekrar)"
    ]
   ]
  },
  "cinema": {
-  "lede": "Bu hafta (25 Aralık Cuma) vizyona giren film turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 24 Aralık Perşembe programından; 25 Aralık programına ulaşılamadı.",
+  "lede": "Bu hafta (25 Aralık Cuma) vizyona giren film turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 25 Aralık Cuma programından; 26 Aralık programına ulaşılamadı.",
   "films": [
    [
     1,
@@ -378,7 +413,7 @@
     "Dune: Çöl Gezegeni Bölüm Üç",
     "Denis Villeneuve · 18 Aralık",
     "Timothée Chalamet, Zendaya, Jason Momoa",
-    "Kadıköy Sineması · 12:00, 17:45, 20:45"
+    "Kadıköy Sineması · 12:00, 20:45, 23:59"
    ],
    [
     0,
@@ -406,7 +441,7 @@
     "Hayalet Şarkısı",
     "Geister · Fatih Akın · 11 Aralık",
     "Dram, fantastik, romantik · Eren M. Güvercin, Mariam Dawoud, Lama Alhalabi",
-    "Kadıköy Sineması · 14:30"
+    "Seanslar için Beyazperde"
    ],
    [
     0,
@@ -455,7 +490,7 @@
     "2 Aile Arasında",
     "Ozan Açıktan · 4 Aralık",
     "Aile, komedi · Engin Günaydın, Demet Evgar, Erdal Özyağcılar",
-    "Kadıköy Sineması · 12:00, 15:00, 17:50, 18:50"
+    "Kadıköy Sineması · 15:00, 17:50, 23:45"
    ],
    [
     0,
@@ -513,15 +548,11 @@
     "Kadıköy Pasajı No:25, General Asım Gündüz Cad. · 2 salon",
     [
      "Dune: Çöl Gezegeni Bölüm Üç 12:00",
-     "2 Aile Arasında 12:00",
-     "Hayalet Şarkısı 14:30",
      "2 Aile Arasında 15:00",
-     "The Debut 16:30",
-     "Dune: Çöl Gezegeni Bölüm Üç 17:45",
      "2 Aile Arasında 17:50",
-     "2 Aile Arasında 18:50",
      "Dune: Çöl Gezegeni Bölüm Üç 20:45",
-     "The Outsiders 21:30"
+     "2 Aile Arasında 23:45",
+     "Dune: Çöl Gezegeni Bölüm Üç 23:59"
     ],
     "https://www.beyazperde.com/sinemalar/sinema-T0194/"
    ],
