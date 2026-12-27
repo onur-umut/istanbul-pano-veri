@@ -1,15 +1,23 @@
 {
  "schema": 1,
- "updated": "2026-12-26T07:38:00+03:00",
- "updated_text": "26 Aralık 2026, 07:38",
+ "updated": "2026-12-27T07:40:00+03:00",
+ "updated_text": "27 Aralık 2026, 07:40",
  "news": [
   [
+   "Hava",
+   "26 Ara",
+   "AKOM: Yılbaşında İstanbul'a kar beklenmiyor",
+   "İBB Afet Koordinasyon Merkezi'nin haftalık tahminine göre Balkanlar üzerinden gelen soğuk ve yağışlı hava etkisini sürdürüyor, sıcaklık 4 dereceye kadar düşebilir. Yağışların 29 Aralık Salı'dan itibaren kesilmesi, 31 Aralık'ta havanın parçalı bulutlu ve kuru, 5–10° arasında olması bekleniyor.",
+   "https://anlatilaninotesi.com.tr/20261226/akom-son-noktayi-koydu-yilbasinda-istanbulda-kar-yagacak-mi-1111277567.html",
+   "Sputnik Türkiye"
+  ],
+  [
    "Ulaşım",
-   "25 Ara",
-   "Kirazlı metro girişinde kablo yangını",
-   "Bağcılar'daki Kirazlı Metro İstasyonu girişinde yeraltı elektrik kablolarında saat 22.00 sularında yangın çıktı, patlama sesleri kısa süreli paniğe yol açtı. İtfaiye alevleri kısa sürede söndürdü; geçici olarak kapatılan istasyon girişi güvenlik kontrollerinin ardından yeniden açıldı. Yaralanma bildirilmedi.",
-   "https://www.turkgun.com/gundem/bagcilarda-metro-istasyonu-girisinde-elektrik-kablolari-yandi/429648",
-   "Türkgün"
+   "26 Ara",
+   "Toplu taşımada 11 ayda 2,3 milyar yolculuk",
+   "İBB verilerine göre 30 Kasım'a kadar otobüs, metrobüs, raylı sistem ve deniz ulaşımında yaklaşık 2 milyar 273 milyon yolculuk yapıldı. En çok İETT otobüsleri (935 milyon) kullanıldı; günlük rekor, ulaşımın ücretsiz olduğu 6 Ekim'de 9,6 milyon yolculukla kırıldı.",
+   "https://yonhaber.com/yerel-yonetimler/istanbulda-toplu-tasimada-2026da-yaklasik-23-milyar-yolculuk-gerceklesti/",
+   "Yön Haber / ANKA"
   ],
   [
    "Ulaşım",
@@ -20,118 +28,33 @@
    "Haberler.com / AA"
   ],
   [
-   "Ulaşım",
-   "25 Ara",
-   "O-3'ün Mahmutbey yönü pazar gecesi 5 saat kapalı",
-   "İBB'nin duyurusuna göre TEM bağlantı yolundaki kavşak çalışmasında bir yön levhasının sökülmesi için O-3 otoyolunun Bayrampaşa Devlet Hastanesi önündeki Mahmutbey yönü 27 Aralık Pazar 00.00–05.00 arasında trafiğe kapatılacak.",
-   "https://www.hurriyet.com.tr/gundem/istanbulda-bu-guzergahi-kullananlar-dikkat-5-saat-trafige-kapatilacak-43427108",
-   "Hürriyet"
-  ],
-  [
-   "Kültür",
-   "25 Ara",
-   "Ömer Onay'ın \"Devran\" sergisi Fatih'te açıldı",
-   "Ressamın üçüncü kişisel sergisi, balbal taşı ve çintemani gibi bozkır kültürü motiflerini kaya resimlerinden esinlenen geyik figürleriyle bir araya getiriyor. Fatih Belediyesi'nin Nusret Çolpan Sanat Galerisi'ndeki sergi 30 Ocak'a kadar, pazar hariç 10.00–18.00 arası açık.",
-   "https://www.gazetebirlik.com/kultur-sanat/kadim-bozkirdan-tuvale-uzanan-yolculuk-ressam-omer-onaydan-devran-sergisi/1130766",
-   "Gazete Birlik"
+   "Kent",
+   "26 Ara",
+   "Esenler'de Doğan Cüceloğlu Sosyal Yaşam Merkezi açıldı",
+   "İBB'nin Atışalanı Mahallesi'nde yaptığı 11 bin metrekarelik merkez; 24. Kent Lokantası'nı, yaklaşık 14 bin 500 kitaplık kütüphaneyi, kadın ve çocuk merkezlerini, engelli bireylere yönelik kursları, Enstitü İstanbul İSMEK'i ve istihdam ofisini bir araya getiriyor. Merkezin Bahçelievler, Bağcılar ve Güngören'e de hizmet vermesi amaçlanıyor.",
+   "https://www.dirilispostasi.com/dogan-cuceloglu-sosyal-yasam-merkezi-ibb-tarafindan-acildi",
+   "Diriliş Postası / AA"
   ],
   [
    "Kent",
-   "25 Ara",
-   "Sultanbeyli'de 4 katlı binada yangın",
-   "Abdurrahman Gazi Mahallesi'nde, Fatih Bulvarı üzerinde altında market, üst katlarında kafeler bulunan binanın ikinci katında gece çıkan yangın üçüncü kata sıçradı. Çevre ilçelerden takviye alan itfaiye yaklaşık iki saatte yangını söndürdü; bulvar bir süre trafiğe kapatıldı, market ve kafeler hasar gördü.",
-   "https://www.sozcu.com.tr/sultanbeyli-de-4-katli-binada-cikan-yangin-sonduruldu-p393487",
-   "Sözcü"
+   "26 Ara",
+   "Beylikdüzü'nde 14 katlı binada yangın: 6 kişi kurtarıldı",
+   "Barış Mahallesi'nde 14 katlı bir konutun giriş katında saat 11.00 sularında yangın çıktı. Mahsur kalan 6 kişi itfaiye ve mahalle sakinlerinin yardımıyla tahliye edildi, dumandan etkilenen 2 kişi kontrol için hastaneye kaldırıldı. Yangının nedeni araştırılıyor.",
+   "https://www.iscihaber.net/gundem/beylikduzunde-14-katli-binada-yangin-2-kisi-hastanelik-oldu/293958",
+   "İşçi Haber"
   ],
   [
    "Kent",
-   "24 Ara",
-   "Cumhuriyet arıtma tesisinin 2. kademesi açıldı",
-   "Çekmeköy'deki İSKİ Cumhuriyet Bülent Ecevit İçme Suyu Arıtma Tesisi'nin 4,6 milyar liralık ikinci kademesiyle günlük kapasite 720 binden 1 milyon 80 bin metreküpe çıktı. Ek su Şişli, Beşiktaş, Beyoğlu, Fatih ve Sarıyer'in de aralarında olduğu 13 Avrupa Yakası ilçesine verilecek.",
-   "https://hibya.com/iski-cumhuriyet-bulent-ecevit-icme-suyu-aritma-tesisinin-2nci-kademesi-acildi-1134258",
-   "Hibya"
+   "26 Ara",
+   "Avcılar'da iş hanının çatısı yandı",
+   "Merkez Mahallesi'nde dört katlı bir iş hanının çatısında gece 02.30 sularında çıkan yangın, rüzgârın etkisiyle yan binadaki restoranın çatısına sıçradı. İtfaiye iki yangını da söndürdü; yaralanan olmadı, iki binanın çatısı kullanılamaz hale geldi.",
+   "https://www.istiklal.com.tr/avcilar-son-dakika-haberleri/istanbulda-is-haninda-korkutan-yangin-1114098h",
+   "İstiklal"
   ]
  ],
  "culture": {
-  "lede": "Yılın son haftasında (26 Aralık–2 Ocak) AKM, Zorlu PSM, Arter, Salt Galata ve Müze Gazhane sahneleri, Zorlu PSM'nin Dear New Year festivali, AKM'nin yeni yıl konserleri, Müze Gazhane'nin ücretsiz Yeni Yıl Şenliği, hafta sonu Sanat Rotası turları, süren sergiler ve önümüzdeki günlerdeki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "Yılın son haftasında (27 Aralık–3 Ocak) AKM, Zorlu PSM, Arter, Salt Galata ve Müze Gazhane sahneleri, Zorlu PSM'nin Dear New Year festivali ve ücretsiz açık hava gösterimi, AKM'nin yeni yıl konserleri, Müze Gazhane'nin ücretsiz Yeni Yıl Şenliği, Nişantaşı'ndaki ücretsiz yılbaşı kutlaması, Sanat Rotası turları, süren sergiler ve önümüzdeki günlerdeki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
-   [
-    "Cmt",
-    "26 Ara",
-    "Faust",
-    "Opera · AKM Türk Telekom Opera Salonu · 26 Aralık 15.00",
-    "Opera"
-   ],
-   [
-    "Cmt",
-    "26 Ara",
-    "İstila!",
-    "İBB Şehir Tiyatroları yeni oyunu · Müze Gazhane Meydan Sahne",
-    "Müze Gazhane"
-   ],
-   [
-    "Cmt",
-    "26 Ara",
-    "Kahvaltıya Kalsana",
-    "İBB Şehir Tiyatroları · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 20.00 (15.00 tükendi)",
-    "Müze Gazhane"
-   ],
-   [
-    "Cmt",
-    "26 Ara",
-    "The Nutcracker",
-    "Gürcistan Devlet Balesi · Zorlu PSM Turkcell Sahnesi · 14.30 ve 19.30 (biletler tükendi)",
-    "Bale"
-   ],
-   [
-    "Cmt",
-    "26 Ara",
-    "Bence Katil Öldürdü",
-    "İstanbul Devlet Tiyatrosu · AKM Tiyatro Salonu",
-    "Tiyatro"
-   ],
-   [
-    "Cmt",
-    "26 Ara",
-    "Dear New Year Vol. 2",
-    "Yılbaşı festivali · Zorlu PSM · 12.00'den itibaren; Eda Baba 20.30 (Vestel Amfi)",
-    "Festival"
-   ],
-   [
-    "Cmt",
-    "26 Ara",
-    "Gömercin Kuşları",
-    "Tiyatro · Zorlu PSM · 19.00",
-    "Tiyatro"
-   ],
-   [
-    "Cmt",
-    "26 Ara",
-    "Kerem Görsev Quintet",
-    "New Chapter albüm lansmanı · Zorlu PSM touché · 21.00",
-    "Konser"
-   ],
-   [
-    "Cmt",
-    "26 Ara",
-    "12 Numaralı Adam",
-    "Tiyatro · Kadıköy Eğitim Sahnesi · 20.30",
-    "Tiyatro"
-   ],
-   [
-    "Cmt",
-    "26 Ara",
-    "Sanat Rotası: Elgiz Müzesi",
-    "Rehberli sergi turu · Elgiz Müzesi, Maslak · 12.00",
-    "Tur"
-   ],
-   [
-    "Cmt",
-    "26 Ara",
-    "Sanat Rotası: Arter",
-    "Rehberli sergi turu · Arter, Dolapdere · 17.00",
-    "Arter"
-   ],
    [
     "26–27",
     "Ara",
@@ -175,6 +98,27 @@
     "Konser"
    ],
    [
+    "Paz",
+    "27 Ara",
+    "9/8'lik Kıyamet",
+    "Tiyatro · Moda Sahnesi · 20.30",
+    "Tiyatro"
+   ],
+   [
+    "Pzt",
+    "28 Ara",
+    "Evde Tek Başına",
+    "Dear New Year kapsamında ücretsiz gösterim · Zorlu PSM Vestel Amfi · 20.30",
+    "Sinema"
+   ],
+   [
+    "Pzt",
+    "28 Ara",
+    "Parlayan Yıldızlar",
+    "Derin Çopur ve Aras Sulanç · İş Kuleleri Salonu · 20.30 · ücretsiz",
+    "Konser"
+   ],
+   [
     "Pzt",
     "28 Ara",
     "Rüzgâr Ağacı",
@@ -203,18 +147,18 @@
     "Konser"
    ],
    [
+    "Per",
+    "31 Ara",
+    "Nişantaşı yılbaşı kutlaması",
+    "Şişli Belediyesi · bando, DJ ve İkilem konseri · Abdi İpekçi Meydanı · ücretsiz",
+    "Yılbaşı"
+   ],
+   [
     "Cmt",
     "2 Oca",
     "Can Özhan ve Cumhuriyetin Gelecek Solistleri",
     "AKM Türk Telekom Opera Salonu Alt Fuaye · 11.00",
     "Konser"
-   ],
-   [
-    "26 Ara'ya",
-    "kadar",
-    "The Sea Peoples",
-    "Guido Casaretto sergisi · SANATORIUM, Karaköy",
-    "Sergi"
    ],
    [
     "29 Ara'ya",
@@ -236,6 +180,13 @@
     "Hayatın Arka Odası",
     "Zehra ve İrfan Korkmazlar · Galeri Selvin, Arnavutköy · Pazar kapalı",
     "Sergi"
+   ],
+   [
+    "31 Ara'ya",
+    "kadar",
+    "Maçka Sanat Parkı kış etkinlikleri",
+    "Her gün ücretsiz konser ve DJ performansları · 14.00–21.30",
+    "Festival"
    ],
    [
     "3 Oca'ya",
@@ -352,26 +303,6 @@
   ],
   "upcoming": [
    [
-    "2026-12-26",
-    "Fazıl Say · Yıl sonu konseri",
-    "Volkswagen Arena · 21.00"
-   ],
-   [
-    "2026-12-26",
-    "Adamlar · Yeni Yıl Kasabası",
-    "KüçükÇiftlik Park · kapılar 14.00, konserler 18.30 ve 21.00"
-   ],
-   [
-    "2026-12-26",
-    "Birsen Tezer",
-    "KadıköySahne · 21.30"
-   ],
-   [
-    "2026-12-26",
-    "Fındıkkıran · İstanbul Genç Bale Topluluğu",
-    "Kadıköy Belediyesi Süreyya Operası · 26 ve 30 Aralık"
-   ],
-   [
     "2026-12-27",
     "Birdenbire",
     "İBB Şehir Tiyatroları Orhan Veli etkinliği · Müze Gazhane Meydan Sahne"
@@ -388,18 +319,33 @@
    ],
    [
     "2026-12-30",
+    "Fındıkkıran · İstanbul Genç Bale Topluluğu",
+    "Kadıköy Belediyesi Süreyya Operası"
+   ],
+   [
+    "2026-12-30",
     "Kenan Doğulu · Symphonity",
-    "Zorlu PSM Turkcell Sahnesi"
+    "Zorlu PSM Turkcell Sahnesi · 21.00"
+   ],
+   [
+    "2026-12-30",
+    "Yalın · Bir Büyülü Yeni Yıl Gecesi",
+    "Volkswagen Arena · 21.00"
    ],
    [
     "2026-12-30",
     "AKM Yeni Yıl Konseri",
     "AKM Türk Telekom Opera Salonu · 20.00 (2 Ocak'ta tekrar)"
+   ],
+   [
+    "2027-01-13",
+    "Sedat Pakay: Suretler ve Kesitler",
+    "Sergi açılışı · Salt Beyoğlu · 4 Nisan'a kadar"
    ]
   ]
  },
  "cinema": {
-  "lede": "Bu hafta (25 Aralık Cuma) vizyona giren film turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 25 Aralık Cuma programından; 26 Aralık programına ulaşılamadı.",
+  "lede": "Bu hafta (25 Aralık Cuma) vizyona giren film turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 27 Aralık Pazar programından.",
   "films": [
    [
     1,
@@ -413,7 +359,7 @@
     "Dune: Çöl Gezegeni Bölüm Üç",
     "Denis Villeneuve · 18 Aralık",
     "Timothée Chalamet, Zendaya, Jason Momoa",
-    "Kadıköy Sineması · 12:00, 20:45, 23:59"
+    "Kadıköy Sineması · 12:00, 18:40, 20:45"
    ],
    [
     0,
@@ -441,7 +387,7 @@
     "Hayalet Şarkısı",
     "Geister · Fatih Akın · 11 Aralık",
     "Dram, fantastik, romantik · Eren M. Güvercin, Mariam Dawoud, Lama Alhalabi",
-    "Seanslar için Beyazperde"
+    "Kadıköy Sineması · 14:40"
    ],
    [
     0,
@@ -490,7 +436,7 @@
     "2 Aile Arasında",
     "Ozan Açıktan · 4 Aralık",
     "Aile, komedi · Engin Günaydın, Demet Evgar, Erdal Özyağcılar",
-    "Kadıköy Sineması · 15:00, 17:50, 23:45"
+    "Kadıköy Sineması · 12:00, 15:00, 17:50"
    ],
    [
     0,
@@ -548,11 +494,14 @@
     "Kadıköy Pasajı No:25, General Asım Gündüz Cad. · 2 salon",
     [
      "Dune: Çöl Gezegeni Bölüm Üç 12:00",
+     "2 Aile Arasında 12:00",
+     "Hayalet Şarkısı 14:40",
      "2 Aile Arasında 15:00",
+     "The Debut 16:30",
      "2 Aile Arasında 17:50",
+     "Dune: Çöl Gezegeni Bölüm Üç 18:40",
      "Dune: Çöl Gezegeni Bölüm Üç 20:45",
-     "2 Aile Arasında 23:45",
-     "Dune: Çöl Gezegeni Bölüm Üç 23:59"
+     "İdeal Koca 21:30"
     ],
     "https://www.beyazperde.com/sinemalar/sinema-T0194/"
    ],
