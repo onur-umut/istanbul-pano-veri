@@ -1,15 +1,47 @@
 {
  "schema": 1,
- "updated": "2026-12-27T07:40:00+03:00",
- "updated_text": "27 Aralık 2026, 07:40",
+ "updated": "2026-12-28T07:40:00+03:00",
+ "updated_text": "28 Aralık 2026, 07:40",
  "news": [
   [
    "Hava",
-   "26 Ara",
-   "AKOM: Yılbaşında İstanbul'a kar beklenmiyor",
-   "İBB Afet Koordinasyon Merkezi'nin haftalık tahminine göre Balkanlar üzerinden gelen soğuk ve yağışlı hava etkisini sürdürüyor, sıcaklık 4 dereceye kadar düşebilir. Yağışların 29 Aralık Salı'dan itibaren kesilmesi, 31 Aralık'ta havanın parçalı bulutlu ve kuru, 5–10° arasında olması bekleniyor.",
-   "https://anlatilaninotesi.com.tr/20261226/akom-son-noktayi-koydu-yilbasinda-istanbulda-kar-yagacak-mi-1111277567.html",
-   "Sputnik Türkiye"
+   "28 Ara",
+   "Pazartesi yağmur ve poyraz, okullar açık",
+   "MGM ve AKOM verilerine göre İstanbul'da gün çok bulutlu ve yağışlı geçiyor; yağmur özellikle öğlene kadar etkili, sıcaklık 5–8° arasında. Kuzeyli rüzgârın hamlelerle 32–40 km/sa'e ulaşması, kentte kar beklenmiyor. Valilikten uyarı yok; okullar 28–31 Aralık'ta normal eğitimde, 1 Ocak resmi tatil.",
+   "https://www.24saatgazetesi.com/istanbul-28-aralik-2026-hava-durumu-yagis-ve-poyraz-etkili-olacak",
+   "24 Saat Gazetesi"
+  ],
+  [
+   "Hava",
+   "27 Ara",
+   "AKOM: Yılbaşı kuru ve parçalı bulutlu",
+   "İBB Afet Koordinasyon Merkezi'ne göre Balkanlar üzerinden gelen soğuk ve yağışlı hava salıdan itibaren etkisini yitiriyor. 31 Aralık'ta parçalı az bulutlu ve 5–11°, 1 Ocak'ta 6–12°, 2 Ocak'ta 7–13° bekleniyor; yağmur ya da kar öngörülmüyor.",
+   "https://www.cumhuriyet.com.tr/turkiye/akom-acikladi-istanbul-da-yilbasinda-hava-nasil-olacak-2568381",
+   "Cumhuriyet"
+  ],
+  [
+   "Kent",
+   "27 Ara",
+   "Pendik'te doğal gaz patlaması: 2 yaralı",
+   "Kavakpınar Mahallesi'ndeki beş katlı bir binanın giriş katındaki dairede gece yarısı patlama oldu; biri ağır iki kişi yaralandı. Çevredeki dükkân ve evler hasar gördü, bina tedbir amacıyla boşaltıldı. Valilik, talep eden ailelerin misafirhane ve otellere yerleştirildiğini, soruşturma başlatıldığını açıkladı.",
+   "https://www.iha.com.tr/istanbul-haberleri/istanbul-valiligi-pendikteki-dogal-gaz-patlamasi-patlamada-biri-agir-2-kisi-yaralanmis-olup-talep-eden-aileler-1000021482",
+   "İHA"
+  ],
+  [
+   "Kent",
+   "27 Ara",
+   "Fatih'te üç katlı binada yangın",
+   "Derviş Ali Mahallesi Müftü Sokağı'nda bir binanın giriş katındaki iş yerinde saat 16.00 sularında çıkan yangın üst katlara sıçradı. Dumandan mahsur kalanları itfaiye tahliye etti; ölen ya da yaralanan olmadı. Giriş katı büyük hasar gördü, yangının nedeni araştırılıyor.",
+   "https://ilkses.com.tr/asayis/istanbul-da-korkutan-yangin-binada-mahsur-kalanlar-tahliye-edildi-472862",
+   "İlkses"
+  ],
+  [
+   "Su",
+   "27 Ara",
+   "Baraj doluluğu %73,72",
+   "İSKİ'nin 27 Aralık verilerine göre İstanbul barajlarının ortalama doluluğu bir önceki güne göre 0,12 puan azalarak %73,72 oldu. En yüksek seviye yaklaşık %89 ile Darlık'ta, en düşük yaklaşık %30 ile Pabuçdere'de.",
+   "https://www.fotomac.com.tr/haber-ozel/2026/12/27/istanbul-baraj-doluluk-orani-27-aralik-iski-son-veriler",
+   "Fotomaç"
   ],
   [
    "Ulaşım",
@@ -18,92 +50,11 @@
    "İBB verilerine göre 30 Kasım'a kadar otobüs, metrobüs, raylı sistem ve deniz ulaşımında yaklaşık 2 milyar 273 milyon yolculuk yapıldı. En çok İETT otobüsleri (935 milyon) kullanıldı; günlük rekor, ulaşımın ücretsiz olduğu 6 Ekim'de 9,6 milyon yolculukla kırıldı.",
    "https://yonhaber.com/yerel-yonetimler/istanbulda-toplu-tasimada-2026da-yaklasik-23-milyar-yolculuk-gerceklesti/",
    "Yön Haber / ANKA"
-  ],
-  [
-   "Ulaşım",
-   "25 Ara",
-   "Boğaz'da gemi trafiği BARRA'nın geçişiyle yeniden açıldı",
-   "Karadeniz açıklarında saldırıya uğrayan yük gemisi BARRA, Kıyı Emniyeti'ne bağlı dört römorkör eşliğinde İstanbul Boğazı'ndan geçirildi. Geçiş süresince askıya alınan gemi trafiği kuzey-güney yönünde yeniden açıldı; geminin Bandırma'ya gideceği bildirildi.",
-   "https://www.haberler.com/guncel/saldiriya-ugrayan-barra-gemisinin-gecisiyle-20562460-haberi/",
-   "Haberler.com / AA"
-  ],
-  [
-   "Kent",
-   "26 Ara",
-   "Esenler'de Doğan Cüceloğlu Sosyal Yaşam Merkezi açıldı",
-   "İBB'nin Atışalanı Mahallesi'nde yaptığı 11 bin metrekarelik merkez; 24. Kent Lokantası'nı, yaklaşık 14 bin 500 kitaplık kütüphaneyi, kadın ve çocuk merkezlerini, engelli bireylere yönelik kursları, Enstitü İstanbul İSMEK'i ve istihdam ofisini bir araya getiriyor. Merkezin Bahçelievler, Bağcılar ve Güngören'e de hizmet vermesi amaçlanıyor.",
-   "https://www.dirilispostasi.com/dogan-cuceloglu-sosyal-yasam-merkezi-ibb-tarafindan-acildi",
-   "Diriliş Postası / AA"
-  ],
-  [
-   "Kent",
-   "26 Ara",
-   "Beylikdüzü'nde 14 katlı binada yangın: 6 kişi kurtarıldı",
-   "Barış Mahallesi'nde 14 katlı bir konutun giriş katında saat 11.00 sularında yangın çıktı. Mahsur kalan 6 kişi itfaiye ve mahalle sakinlerinin yardımıyla tahliye edildi, dumandan etkilenen 2 kişi kontrol için hastaneye kaldırıldı. Yangının nedeni araştırılıyor.",
-   "https://www.iscihaber.net/gundem/beylikduzunde-14-katli-binada-yangin-2-kisi-hastanelik-oldu/293958",
-   "İşçi Haber"
-  ],
-  [
-   "Kent",
-   "26 Ara",
-   "Avcılar'da iş hanının çatısı yandı",
-   "Merkez Mahallesi'nde dört katlı bir iş hanının çatısında gece 02.30 sularında çıkan yangın, rüzgârın etkisiyle yan binadaki restoranın çatısına sıçradı. İtfaiye iki yangını da söndürdü; yaralanan olmadı, iki binanın çatısı kullanılamaz hale geldi.",
-   "https://www.istiklal.com.tr/avcilar-son-dakika-haberleri/istanbulda-is-haninda-korkutan-yangin-1114098h",
-   "İstiklal"
   ]
  ],
  "culture": {
-  "lede": "Yılın son haftasında (27 Aralık–3 Ocak) AKM, Zorlu PSM, Arter, Salt Galata ve Müze Gazhane sahneleri, Zorlu PSM'nin Dear New Year festivali ve ücretsiz açık hava gösterimi, AKM'nin yeni yıl konserleri, Müze Gazhane'nin ücretsiz Yeni Yıl Şenliği, Nişantaşı'ndaki ücretsiz yılbaşı kutlaması, Sanat Rotası turları, süren sergiler ve önümüzdeki günlerdeki büyük konser ve etkinlikler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "Yılın son haftasında (28 Aralık–3 Ocak) AKM'nin yeni yıl konserleri ve Mevlevî âyini, Müze Gazhane'nin ücretsiz Yeni Yıl Şenliği, Zorlu PSM'nin ücretsiz açık hava gösterimi, CRR Caz Orkestrası'nın yeni yıl konseri, Nişantaşı'ndaki ücretsiz yılbaşı kutlaması, Salt Galata ve Arter'de süren sergiler ve önümüzdeki günlerdeki büyük konserler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
-   [
-    "26–27",
-    "Ara",
-    "Dalí atölyeleri",
-    "İBB Kültür AŞ Dijital Deneyim Merkezi · çocuk 13.30, yetişkin 15.00",
-    "Atölye"
-   ],
-   [
-    "Paz",
-    "27 Ara",
-    "Sanat Rotası: Borusan Contemporary",
-    "Çağdaş sanat turu · Borusan Contemporary · 15.00",
-    "Tur"
-   ],
-   [
-    "Paz",
-    "27 Ara",
-    "Sevdalı Bulut",
-    "İBB Şehir Tiyatroları çocuk oyunu · Müze Gazhane Prof. Dr. Sevda Şener Sahnesi · 13.00 ve 16.00 seansları tükendi",
-    "Müze Gazhane"
-   ],
-   [
-    "Paz",
-    "27 Ara",
-    "Küçük Prens",
-    "Çocuk operası · Kadıköy Belediyesi Süreyya Opera Sahnesi · 13.00",
-    "Opera"
-   ],
-   [
-    "Paz",
-    "27 Ara",
-    "Pırlangıç Caz Çocuk Konseri",
-    "Zorlu PSM",
-    "Konser"
-   ],
-   [
-    "Paz",
-    "27 Ara",
-    "CSO Yeni Yıl Özel Konseri",
-    "AKM",
-    "Konser"
-   ],
-   [
-    "Paz",
-    "27 Ara",
-    "9/8'lik Kıyamet",
-    "Tiyatro · Moda Sahnesi · 20.30",
-    "Tiyatro"
-   ],
    [
     "Pzt",
     "28 Ara",
@@ -122,7 +73,7 @@
     "Pzt",
     "28 Ara",
     "Rüzgâr Ağacı",
-    "Dans gösterisi · AKM Tiyatro Salonu · 20.00",
+    "Fernando Melo'nun dans eseri, MDTistanbul dansçıları · AKM Tiyatro Salonu · 20.00",
     "Dans"
    ],
    [
@@ -133,24 +84,59 @@
     "Müze Gazhane"
    ],
    [
+    "Sal",
+    "29 Ara",
+    "Semazen Töreni",
+    "Kasımpaşa Mevlevihanesi · 17.00",
+    "Tören"
+   ],
+   [
+    "Sal",
+    "29 Ara",
+    "Muhayyer Sünbüle Mevlevî Âyin-i Şerîfi",
+    "İstanbul Tarihî Türk Müziği Topluluğu · AKM Türk Telekom Opera Salonu · 20.00",
+    "Konser"
+   ],
+   [
+    "Sal",
+    "29 Ara",
+    "Neva Türk Müziği Korosu Yeni Yıl Konseri",
+    "Beylikdüzü Atatürk Kültür ve Sanat Merkezi · 20.30 · ücretsiz",
+    "Konser"
+   ],
+   [
     "Çar",
     "30 Ara",
     "TRT İstanbul Radyosu Hafif Müzik ve Caz Orkestrası",
-    "Konser · AKM Tiyatro Salonu · 20.00",
+    "Şef Cem Tuncer · AKM Tiyatro Salonu · 20.00 · TRT Radyo 3'te canlı",
+    "Konser"
+   ],
+   [
+    "Çar",
+    "30 Ara",
+    "CRR Caz Orkestrası Yeni Yıl Konseri",
+    "Cemal Reşit Rey Konser Salonu · 20.00",
+    "Konser"
+   ],
+   [
+    "Çar",
+    "30 Ara",
+    "Evrencan Gündüz",
+    "Tersane İstanbul Winter Town · 19.00 · ücretsiz",
     "Konser"
    ],
    [
     "30 Ara",
     "2 Oca",
     "AKM Yeni Yıl Konseri",
-    "AKM Türk Telekom Opera Salonu · 30 Aralık ve 2 Ocak 20.00",
+    "İstanbul Devlet Opera ve Balesi, şef Murat Kodallı · AKM Türk Telekom Opera Salonu · 30 Aralık ve 2 Ocak 20.00",
     "Konser"
    ],
    [
     "Per",
     "31 Ara",
     "Nişantaşı yılbaşı kutlaması",
-    "Şişli Belediyesi · bando, DJ ve İkilem konseri · Abdi İpekçi Meydanı · ücretsiz",
+    "Şişli Belediyesi · bando, DJ ve İkilem konseri (20.00) · Abdi İpekçi Meydanı · ücretsiz",
     "Yılbaşı"
    ],
    [
@@ -158,6 +144,20 @@
     "2 Oca",
     "Can Özhan ve Cumhuriyetin Gelecek Solistleri",
     "AKM Türk Telekom Opera Salonu Alt Fuaye · 11.00",
+    "Konser"
+   ],
+   [
+    "Paz",
+    "3 Oca",
+    "Destanların Dansı",
+    "Yönetmen Serhat Turak · AKM · 20.00",
+    "Dans"
+   ],
+   [
+    "Paz",
+    "3 Oca",
+    "Seda Bağcan",
+    "Caddebostan Kültür Merkezi · 17.00",
     "Konser"
    ],
    [
@@ -303,16 +303,6 @@
   ],
   "upcoming": [
    [
-    "2026-12-27",
-    "Birdenbire",
-    "İBB Şehir Tiyatroları Orhan Veli etkinliği · Müze Gazhane Meydan Sahne"
-   ],
-   [
-    "2026-12-27",
-    "Dolu Kadehi Ters Tut",
-    "Bostancı Gösteri Merkezi · 20.00"
-   ],
-   [
     "2026-12-28",
     "Müze Gazhane Yeni Yıl Şenliği · İrem Derici",
     "Müze Gazhane · ücretsiz · 14.30–22.00 (29 Ara Gökhan Özen, 30 Ara Berkay)"
@@ -334,8 +324,23 @@
    ],
    [
     "2026-12-30",
+    "Nancy Ajram",
+    "Ora Arena · kapı açılışı 19.00"
+   ],
+   [
+    "2026-12-30",
     "AKM Yeni Yıl Konseri",
     "AKM Türk Telekom Opera Salonu · 20.00 (2 Ocak'ta tekrar)"
+   ],
+   [
+    "2027-01-02",
+    "Dedublüman",
+    "JJ Arena Ataşehir · 21.00"
+   ],
+   [
+    "2027-01-02",
+    "Cem Adrian",
+    "Jolly Joker Kartal İstMarina · 21.00"
    ],
    [
     "2027-01-13",
@@ -345,7 +350,7 @@
   ]
  },
  "cinema": {
-  "lede": "Bu hafta (25 Aralık Cuma) vizyona giren film turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 27 Aralık Pazar programından.",
+  "lede": "Son vizyon haftasında (25 Aralık Cuma) giren film turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle; yeni filmler 1 Ocak Cuma vizyona girecek. Kadıköy Sineması seansları Beyazperde'deki 27 Aralık Pazar programından (28 Aralık programı henüz yayımlanmamıştı).",
   "films": [
    [
     1,
