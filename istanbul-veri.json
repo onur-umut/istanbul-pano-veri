@@ -1,15 +1,39 @@
 {
  "schema": 1,
- "updated": "2026-12-28T07:40:00+03:00",
- "updated_text": "28 Aralık 2026, 07:40",
+ "updated": "2026-12-29T07:35:00+03:00",
+ "updated_text": "29 Aralık 2026, 07:35",
  "news": [
   [
    "Hava",
-   "28 Ara",
-   "Pazartesi yağmur ve poyraz, okullar açık",
-   "MGM ve AKOM verilerine göre İstanbul'da gün çok bulutlu ve yağışlı geçiyor; yağmur özellikle öğlene kadar etkili, sıcaklık 5–8° arasında. Kuzeyli rüzgârın hamlelerle 32–40 km/sa'e ulaşması, kentte kar beklenmiyor. Valilikten uyarı yok; okullar 28–31 Aralık'ta normal eğitimde, 1 Ocak resmi tatil.",
-   "https://www.24saatgazetesi.com/istanbul-28-aralik-2026-hava-durumu-yagis-ve-poyraz-etkili-olacak",
+   "29 Ara",
+   "Salı yağmurla başlıyor, akşam açılıyor",
+   "24 Saat Gazetesi'ne göre İstanbul'da gün çok bulutlu ve aralıklı yağmurlu; yağış sabah başlayıp öğlen kısa sağanaklarla sürüyor, akşam yerini parçalı bulutlara bırakıyor. Sıcaklık kent genelinde 5–10°, ilçelere göre 4–12°; batı ve kuzeyli rüzgâr kıyılarda 26–32 km/sa'e varan hamlelerle esiyor, nem %89 civarında.",
+   "https://www.24saatgazetesi.com/istanbul-29-aralik-2026-ilce-ilce-hava-durumu-1",
    "24 Saat Gazetesi"
+  ],
+  [
+   "Kent",
+   "28 Ara",
+   "Esenyurt'ta yıkılan 11 katlı bina D-100'e devrildi",
+   "Mevlana Mahallesi'nde kentsel dönüşüm kapsamında özel bir firmanın kontrollü yıkımını yaptığı 11 katlı bina saat 14.00 sularında D-100 kara yoluna doğru çöktü; moloz yola saçıldı, bazı araçlar hasar gördü. Valiliğe göre ölen ya da yaralanan yok; kapanan yan yol temizlikten sonra açıldı. Olayla ilgili soruşturma başlatıldı.",
+   "https://www.aa.com.tr/tr/gundem/esenyurtta-kentsel-donusume-giren-bina-d-100-kara-yoluna-dogru-yikildi/4173567",
+   "AA"
+  ],
+  [
+   "Su",
+   "28 Ara",
+   "Baraj doluluğu %74,03'e çıktı",
+   "İSKİ'nin 28 Aralık verilerine göre İstanbul barajlarının ortalama doluluğu %74,03 oldu; 27 Aralık'taki %73,72'nin üzerinde. En yüksek seviye %88,94 ile Darlık'ta, en düşük %30,21 ile Pabuçdere'de.",
+   "https://www.cumhuriyet.com.tr/turkiye/iski-acikladi-28-aralik-2026-istanbul-baraj-doluluk-oranlari-yuzde-kac-oldu-barajlarda-son-durum-2568567",
+   "Cumhuriyet"
+  ],
+  [
+   "Güvenlik",
+   "27 Ara",
+   "Yılbaşı öncesi 39 ilçede denetim",
+   "İstanbul Emniyet Müdürlüğü yılbaşı öncesinde tüm birimleriyle 39 ilçede sahada; meydanlar, caddeler ve eğlence mekânlarındaki denetimler yılbaşı gecesine kadar sürecek. İl Emniyet Müdürü Selami Yıldız, Beyoğlu ve İstiklal Caddesi'ndeki uygulamaları yerinde izledi.",
+   "https://www.son.tv/yilbasi-oncesi-teyakkuz-istanbul-polisi-39-ilcede-sahaya-indi-selami-yildiz-denetimlere-katildi/",
+   "Son TV"
   ],
   [
    "Hava",
@@ -26,61 +50,16 @@
    "Kavakpınar Mahallesi'ndeki beş katlı bir binanın giriş katındaki dairede gece yarısı patlama oldu; biri ağır iki kişi yaralandı. Çevredeki dükkân ve evler hasar gördü, bina tedbir amacıyla boşaltıldı. Valilik, talep eden ailelerin misafirhane ve otellere yerleştirildiğini, soruşturma başlatıldığını açıkladı.",
    "https://www.iha.com.tr/istanbul-haberleri/istanbul-valiligi-pendikteki-dogal-gaz-patlamasi-patlamada-biri-agir-2-kisi-yaralanmis-olup-talep-eden-aileler-1000021482",
    "İHA"
-  ],
-  [
-   "Kent",
-   "27 Ara",
-   "Fatih'te üç katlı binada yangın",
-   "Derviş Ali Mahallesi Müftü Sokağı'nda bir binanın giriş katındaki iş yerinde saat 16.00 sularında çıkan yangın üst katlara sıçradı. Dumandan mahsur kalanları itfaiye tahliye etti; ölen ya da yaralanan olmadı. Giriş katı büyük hasar gördü, yangının nedeni araştırılıyor.",
-   "https://ilkses.com.tr/asayis/istanbul-da-korkutan-yangin-binada-mahsur-kalanlar-tahliye-edildi-472862",
-   "İlkses"
-  ],
-  [
-   "Su",
-   "27 Ara",
-   "Baraj doluluğu %73,72",
-   "İSKİ'nin 27 Aralık verilerine göre İstanbul barajlarının ortalama doluluğu bir önceki güne göre 0,12 puan azalarak %73,72 oldu. En yüksek seviye yaklaşık %89 ile Darlık'ta, en düşük yaklaşık %30 ile Pabuçdere'de.",
-   "https://www.fotomac.com.tr/haber-ozel/2026/12/27/istanbul-baraj-doluluk-orani-27-aralik-iski-son-veriler",
-   "Fotomaç"
-  ],
-  [
-   "Ulaşım",
-   "26 Ara",
-   "Toplu taşımada 11 ayda 2,3 milyar yolculuk",
-   "İBB verilerine göre 30 Kasım'a kadar otobüs, metrobüs, raylı sistem ve deniz ulaşımında yaklaşık 2 milyar 273 milyon yolculuk yapıldı. En çok İETT otobüsleri (935 milyon) kullanıldı; günlük rekor, ulaşımın ücretsiz olduğu 6 Ekim'de 9,6 milyon yolculukla kırıldı.",
-   "https://yonhaber.com/yerel-yonetimler/istanbulda-toplu-tasimada-2026da-yaklasik-23-milyar-yolculuk-gerceklesti/",
-   "Yön Haber / ANKA"
   ]
  ],
  "culture": {
-  "lede": "Yılın son haftasında (28 Aralık–3 Ocak) AKM'nin yeni yıl konserleri ve Mevlevî âyini, Müze Gazhane'nin ücretsiz Yeni Yıl Şenliği, Zorlu PSM'nin ücretsiz açık hava gösterimi, CRR Caz Orkestrası'nın yeni yıl konseri, Nişantaşı'ndaki ücretsiz yılbaşı kutlaması, Salt Galata ve Arter'de süren sergiler ve önümüzdeki günlerdeki büyük konserler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "Yılın son haftasında (29 Aralık–3 Ocak) AKM'nin yeni yıl konserleri ve Mevlevî âyini, Müze Gazhane'nin ücretsiz Yeni Yıl Şenliği, CRR Caz Orkestrası'nın yeni yıl konseri, Nişantaşı'ndaki ücretsiz yılbaşı kutlaması, Salt Galata ve Arter'de süren sergiler ve önümüzdeki günlerdeki büyük konserler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
    [
-    "Pzt",
-    "28 Ara",
-    "Evde Tek Başına",
-    "Dear New Year kapsamında ücretsiz gösterim · Zorlu PSM Vestel Amfi · 20.30",
-    "Sinema"
-   ],
-   [
-    "Pzt",
-    "28 Ara",
-    "Parlayan Yıldızlar",
-    "Derin Çopur ve Aras Sulanç · İş Kuleleri Salonu · 20.30 · ücretsiz",
-    "Konser"
-   ],
-   [
-    "Pzt",
-    "28 Ara",
-    "Rüzgâr Ağacı",
-    "Fernando Melo'nun dans eseri, MDTistanbul dansçıları · AKM Tiyatro Salonu · 20.00",
-    "Dans"
-   ],
-   [
-    "28–30",
+    "29–30",
     "Ara",
     "Müze Gazhane Yeni Yıl Şenliği",
-    "Ücretsiz · 14.30–22.00 · ana sahnede İrem Derici (28), Gökhan Özen (29), Berkay (30) · atölyeler, yılbaşı pazarı, ateş dansı",
+    "Ücretsiz · 14.30–22.00 · ana sahnede Gökhan Özen (29), Berkay (30) · atölyeler, yılbaşı pazarı, ateş dansı",
     "Müze Gazhane"
    ],
    [
@@ -217,6 +196,13 @@
     "Sergi"
    ],
    [
+    "31 Oca'ya",
+    "kadar",
+    "Alex Červený",
+    "Sanatçının Türkiye'deki ilk kişisel sergisi, Karşılaşmalar Atlası projesi · Zeyrek Çinili Hamam'ın altındaki Bizans sarnıcı · ücretsiz",
+    "Sergi"
+   ],
+   [
     "7 Şub'a",
     "kadar",
     "Yerli Sanayi, Uluslararası İtibar",
@@ -303,9 +289,9 @@
   ],
   "upcoming": [
    [
-    "2026-12-28",
-    "Müze Gazhane Yeni Yıl Şenliği · İrem Derici",
-    "Müze Gazhane · ücretsiz · 14.30–22.00 (29 Ara Gökhan Özen, 30 Ara Berkay)"
+    "2026-12-29",
+    "Müze Gazhane Yeni Yıl Şenliği · Gökhan Özen",
+    "Müze Gazhane · ücretsiz · 14.30–22.00 (30 Ara Berkay)"
    ],
    [
     "2026-12-30",
@@ -350,7 +336,7 @@
   ]
  },
  "cinema": {
-  "lede": "Son vizyon haftasında (25 Aralık Cuma) giren film turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle; yeni filmler 1 Ocak Cuma vizyona girecek. Kadıköy Sineması seansları Beyazperde'deki 27 Aralık Pazar programından (28 Aralık programı henüz yayımlanmamıştı).",
+  "lede": "Son vizyon haftasında (25 Aralık Cuma) giren film turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle; yeni filmler 1 Ocak Cuma vizyona girecek. Kadıköy Sineması seansları Beyazperde'deki 29 Aralık Salı programından.",
   "films": [
    [
     1,
@@ -502,7 +488,7 @@
      "2 Aile Arasında 12:00",
      "Hayalet Şarkısı 14:40",
      "2 Aile Arasında 15:00",
-     "The Debut 16:30",
+     "The Debut 16:40",
      "2 Aile Arasında 17:50",
      "Dune: Çöl Gezegeni Bölüm Üç 18:40",
      "Dune: Çöl Gezegeni Bölüm Üç 20:45",
