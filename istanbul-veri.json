@@ -1,15 +1,39 @@
 {
  "schema": 1,
- "updated": "2026-12-29T07:35:00+03:00",
- "updated_text": "29 Aralık 2026, 07:35",
+ "updated": "2026-12-30T07:40:00+03:00",
+ "updated_text": "30 Aralık 2026, 07:40",
  "news": [
   [
    "Hava",
-   "29 Ara",
-   "Salı yağmurla başlıyor, akşam açılıyor",
-   "24 Saat Gazetesi'ne göre İstanbul'da gün çok bulutlu ve aralıklı yağmurlu; yağış sabah başlayıp öğlen kısa sağanaklarla sürüyor, akşam yerini parçalı bulutlara bırakıyor. Sıcaklık kent genelinde 5–10°, ilçelere göre 4–12°; batı ve kuzeyli rüzgâr kıyılarda 26–32 km/sa'e varan hamlelerle esiyor, nem %89 civarında.",
-   "https://www.24saatgazetesi.com/istanbul-29-aralik-2026-ilce-ilce-hava-durumu-1",
+   "30 Ara",
+   "Çarşamba kuru ve serin geçiyor",
+   "24 Saat Gazetesi'nin Meteoroloji verilerine dayanan tahminine göre İstanbul'da bugün hava çok bulutlu ve serin, yağış ihtimali düşük. En düşük sıcaklıklar 3–6°, en yüksekler 10–12° arasında; Beylikdüzü, Esenyurt, Sarıyer ve Şile gibi ilçelerde rüzgâr serinliği artırıyor.",
+   "https://www.24saatgazetesi.com/istanbul-30-aralik-2026-ilce-ilce-hava-durumu-yagmur-bekleniyor-mu",
    "24 Saat Gazetesi"
+  ],
+  [
+   "Ulaşım",
+   "30 Ara",
+   "1 Ocak'ta Marmaray ve havalimanı metrosu ücretsiz",
+   "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı'yla 1 Ocak 2027 Cuma günü İstanbul'da Marmaray, Sirkeci–Kazlıçeşme raylı sistemi ve Gayrettepe–İstanbul Havalimanı–Halkalı metrosu gün boyu ücretsiz olacak. Karar Başkentray ve İzmir'deki İZBAN'ı da kapsıyor.",
+   "https://www.sondakika.com/guncel/haber-1-ocak-ta-ucretsiz-tasima-karari-resmi-gazete-de-20573831/",
+   "Son Dakika / DHA"
+  ],
+  [
+   "Ulaşım",
+   "29 Ara",
+   "Esenyurt metrosunun ilk etabında tünel kazısı bitti",
+   "Mahmutbey–Bahçeşehir–Esenyurt metrosunun Mahmutbey ile Kanuni Sultan Süleyman Hastanesi arasındaki 7,4 km'lik ilk etabında iki TBM'nin açtığı 9.230 metrelik ana hat tünelleri tamamlandı; son makinenin çıkışı törenle kutlandı. İBB Başkanvekili Nuri Aslan, ilk etabın 2028 sonunda açılmasının, hastane–Esenyurt Meydan arasındaki ikinci etabın yapımına Ocak 2027'de başlanmasının hedeflendiğini söyledi.",
+   "https://www.cnbce.com/haberler/istanbulun-yeni-metrosu-icin-tarih-belli-oldu-ilk-etap-2028-sonunda-aciliyor-h45086",
+   "CNBC-e"
+  ],
+  [
+   "Trafik",
+   "29 Ara",
+   "Anadolu Yakası'nda akşam trafiği %87",
+   "İBB verilerine göre mesai bitiminde Anadolu Yakası'nda trafik yoğunluğu %87'ye çıktı. D-100'ün Bostancı–Göztepe kesiminde iki yönde uzun kuyruklar oluştu, araçlar zaman zaman durma noktasına geldi.",
+   "https://www.iscihaber.net/istanbul/istanbulda-aksam-trafigi-kilitlendi-yogunluk-yuzde-87ye-ulasti/294982",
+   "İşçi Haber / İHA"
   ],
   [
    "Kent",
@@ -26,62 +50,17 @@
    "İSKİ'nin 28 Aralık verilerine göre İstanbul barajlarının ortalama doluluğu %74,03 oldu; 27 Aralık'taki %73,72'nin üzerinde. En yüksek seviye %88,94 ile Darlık'ta, en düşük %30,21 ile Pabuçdere'de.",
    "https://www.cumhuriyet.com.tr/turkiye/iski-acikladi-28-aralik-2026-istanbul-baraj-doluluk-oranlari-yuzde-kac-oldu-barajlarda-son-durum-2568567",
    "Cumhuriyet"
-  ],
-  [
-   "Güvenlik",
-   "27 Ara",
-   "Yılbaşı öncesi 39 ilçede denetim",
-   "İstanbul Emniyet Müdürlüğü yılbaşı öncesinde tüm birimleriyle 39 ilçede sahada; meydanlar, caddeler ve eğlence mekânlarındaki denetimler yılbaşı gecesine kadar sürecek. İl Emniyet Müdürü Selami Yıldız, Beyoğlu ve İstiklal Caddesi'ndeki uygulamaları yerinde izledi.",
-   "https://www.son.tv/yilbasi-oncesi-teyakkuz-istanbul-polisi-39-ilcede-sahaya-indi-selami-yildiz-denetimlere-katildi/",
-   "Son TV"
-  ],
-  [
-   "Hava",
-   "27 Ara",
-   "AKOM: Yılbaşı kuru ve parçalı bulutlu",
-   "İBB Afet Koordinasyon Merkezi'ne göre Balkanlar üzerinden gelen soğuk ve yağışlı hava salıdan itibaren etkisini yitiriyor. 31 Aralık'ta parçalı az bulutlu ve 5–11°, 1 Ocak'ta 6–12°, 2 Ocak'ta 7–13° bekleniyor; yağmur ya da kar öngörülmüyor.",
-   "https://www.cumhuriyet.com.tr/turkiye/akom-acikladi-istanbul-da-yilbasinda-hava-nasil-olacak-2568381",
-   "Cumhuriyet"
-  ],
-  [
-   "Kent",
-   "27 Ara",
-   "Pendik'te doğal gaz patlaması: 2 yaralı",
-   "Kavakpınar Mahallesi'ndeki beş katlı bir binanın giriş katındaki dairede gece yarısı patlama oldu; biri ağır iki kişi yaralandı. Çevredeki dükkân ve evler hasar gördü, bina tedbir amacıyla boşaltıldı. Valilik, talep eden ailelerin misafirhane ve otellere yerleştirildiğini, soruşturma başlatıldığını açıkladı.",
-   "https://www.iha.com.tr/istanbul-haberleri/istanbul-valiligi-pendikteki-dogal-gaz-patlamasi-patlamada-biri-agir-2-kisi-yaralanmis-olup-talep-eden-aileler-1000021482",
-   "İHA"
   ]
  ],
  "culture": {
-  "lede": "Yılın son haftasında (29 Aralık–3 Ocak) AKM'nin yeni yıl konserleri ve Mevlevî âyini, Müze Gazhane'nin ücretsiz Yeni Yıl Şenliği, CRR Caz Orkestrası'nın yeni yıl konseri, Nişantaşı'ndaki ücretsiz yılbaşı kutlaması, Salt Galata ve Arter'de süren sergiler ve önümüzdeki günlerdeki büyük konserler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+  "lede": "Yılın son günlerinde (30 Aralık–3 Ocak) Müze Gazhane'nin ücretsiz Yeni Yıl Şenliği, AKM ve CRR'nin yeni yıl konserleri, Nişantaşı'ndaki ücretsiz yılbaşı kutlaması, yılbaşı pazarları ve kış etkinlikleri, Salt Galata ve Arter'de süren sergiler ve önümüzdeki günlerdeki büyük konserler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
   "week": [
    [
-    "29–30",
-    "Ara",
+    "Çar",
+    "30 Ara",
     "Müze Gazhane Yeni Yıl Şenliği",
-    "Ücretsiz · 14.30–22.00 · ana sahnede Gökhan Özen (29), Berkay (30) · atölyeler, yılbaşı pazarı, ateş dansı",
+    "Ücretsiz · 14.30–22.00 · ana sahnede Berkay · atölyeler, yılbaşı pazarı, ateş dansı",
     "Müze Gazhane"
-   ],
-   [
-    "Sal",
-    "29 Ara",
-    "Semazen Töreni",
-    "Kasımpaşa Mevlevihanesi · 17.00",
-    "Tören"
-   ],
-   [
-    "Sal",
-    "29 Ara",
-    "Muhayyer Sünbüle Mevlevî Âyin-i Şerîfi",
-    "İstanbul Tarihî Türk Müziği Topluluğu · AKM Türk Telekom Opera Salonu · 20.00",
-    "Konser"
-   ],
-   [
-    "Sal",
-    "29 Ara",
-    "Neva Türk Müziği Korosu Yeni Yıl Konseri",
-    "Beylikdüzü Atatürk Kültür ve Sanat Merkezi · 20.30 · ücretsiz",
-    "Konser"
    ],
    [
     "Çar",
@@ -140,20 +119,6 @@
     "Konser"
    ],
    [
-    "29 Ara'ya",
-    "kadar",
-    "Zamanın İçinden",
-    "Sergi · AKM Galeri · 10.00–19.00 · ücretsiz",
-    "Sergi"
-   ],
-   [
-    "29 Ara'ya",
-    "kadar",
-    "İkinci Bakış",
-    "Sergi · Sevan Bıçakçı, Galataport İstanbul Paket Postanesi",
-    "Sergi"
-   ],
-   [
     "31 Ara'ya",
     "kadar",
     "Hayatın Arka Odası",
@@ -168,11 +133,32 @@
     "Festival"
    ],
    [
+    "31 Ara'ya",
+    "kadar",
+    "Zorlu Center Yeni Yıl Parkı",
+    "Yılbaşı pazarı, çocuk alanları ve ücretsiz konserler · Zorlu Center, Beşiktaş",
+    "Pazar"
+   ],
+   [
+    "31 Ara'ya",
+    "kadar",
+    "Winter Together",
+    "Açık hava kış pazarı, konserler, yılbaşı gecesi DJ performansı · QNB Terminal Kadıköy · ücretsiz",
+    "Festival"
+   ],
+   [
     "3 Oca'ya",
     "kadar",
     "Galataport İstanbul Yılbaşı Pazarı",
     "Müzik, gösteri, atölye ve yemek alanları · Galataport, Beyoğlu",
     "Pazar"
+   ],
+   [
+    "10 Oca'ya",
+    "kadar",
+    "Tersane İstanbul Winter Town",
+    "Buz pateni, canlı müzik ve kış festivali alanları · Haliç · genel alan ücretsiz, bazı etkinlikler biletli",
+    "Festival"
    ],
    [
     "10 Oca'ya",
@@ -289,9 +275,9 @@
   ],
   "upcoming": [
    [
-    "2026-12-29",
-    "Müze Gazhane Yeni Yıl Şenliği · Gökhan Özen",
-    "Müze Gazhane · ücretsiz · 14.30–22.00 (30 Ara Berkay)"
+    "2026-12-30",
+    "Müze Gazhane Yeni Yıl Şenliği · Berkay",
+    "Müze Gazhane · ücretsiz · 14.30–22.00"
    ],
    [
     "2026-12-30",
@@ -336,7 +322,7 @@
   ]
  },
  "cinema": {
-  "lede": "Son vizyon haftasında (25 Aralık Cuma) giren film turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle; yeni filmler 1 Ocak Cuma vizyona girecek. Kadıköy Sineması seansları Beyazperde'deki 29 Aralık Salı programından.",
+  "lede": "Son vizyon haftasında (25 Aralık Cuma) giren film turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle; 1 Ocak Cuma dokuz yeni film (aralarında Kazım: Yarım Kalan, Werwulf ve Mürekkep) vizyona girecek. Kadıköy Sineması seansları Beyazperde'deki 30 Aralık Çarşamba programından.",
   "films": [
    [
     1,
@@ -350,7 +336,7 @@
     "Dune: Çöl Gezegeni Bölüm Üç",
     "Denis Villeneuve · 18 Aralık",
     "Timothée Chalamet, Zendaya, Jason Momoa",
-    "Kadıköy Sineması · 12:00, 18:40, 20:45"
+    "Kadıköy Sineması · 18:40"
    ],
    [
     0,
@@ -484,14 +470,14 @@
     "Kadıköy Sineması",
     "Kadıköy Pasajı No:25, General Asım Gündüz Cad. · 2 salon",
     [
-     "Dune: Çöl Gezegeni Bölüm Üç 12:00",
      "2 Aile Arasında 12:00",
+     "İdeal Koca 13:00",
      "Hayalet Şarkısı 14:40",
      "2 Aile Arasında 15:00",
-     "The Debut 16:40",
+     "The Debut 16:30",
      "2 Aile Arasında 17:50",
      "Dune: Çöl Gezegeni Bölüm Üç 18:40",
-     "Dune: Çöl Gezegeni Bölüm Üç 20:45",
+     "Birdenbire 20:45",
      "İdeal Koca 21:30"
     ],
     "https://www.beyazperde.com/sinemalar/sinema-T0194/"
