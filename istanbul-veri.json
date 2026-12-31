@@ -1,499 +1,463 @@
 {
- "schema": 1,
- "updated": "2026-12-30T07:40:00+03:00",
- "updated_text": "30 Aralık 2026, 07:40",
- "news": [
-  [
-   "Hava",
-   "30 Ara",
-   "Çarşamba kuru ve serin geçiyor",
-   "24 Saat Gazetesi'nin Meteoroloji verilerine dayanan tahminine göre İstanbul'da bugün hava çok bulutlu ve serin, yağış ihtimali düşük. En düşük sıcaklıklar 3–6°, en yüksekler 10–12° arasında; Beylikdüzü, Esenyurt, Sarıyer ve Şile gibi ilçelerde rüzgâr serinliği artırıyor.",
-   "https://www.24saatgazetesi.com/istanbul-30-aralik-2026-ilce-ilce-hava-durumu-yagmur-bekleniyor-mu",
-   "24 Saat Gazetesi"
-  ],
-  [
-   "Ulaşım",
-   "30 Ara",
-   "1 Ocak'ta Marmaray ve havalimanı metrosu ücretsiz",
-   "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı'yla 1 Ocak 2027 Cuma günü İstanbul'da Marmaray, Sirkeci–Kazlıçeşme raylı sistemi ve Gayrettepe–İstanbul Havalimanı–Halkalı metrosu gün boyu ücretsiz olacak. Karar Başkentray ve İzmir'deki İZBAN'ı da kapsıyor.",
-   "https://www.sondakika.com/guncel/haber-1-ocak-ta-ucretsiz-tasima-karari-resmi-gazete-de-20573831/",
-   "Son Dakika / DHA"
-  ],
-  [
-   "Ulaşım",
-   "29 Ara",
-   "Esenyurt metrosunun ilk etabında tünel kazısı bitti",
-   "Mahmutbey–Bahçeşehir–Esenyurt metrosunun Mahmutbey ile Kanuni Sultan Süleyman Hastanesi arasındaki 7,4 km'lik ilk etabında iki TBM'nin açtığı 9.230 metrelik ana hat tünelleri tamamlandı; son makinenin çıkışı törenle kutlandı. İBB Başkanvekili Nuri Aslan, ilk etabın 2028 sonunda açılmasının, hastane–Esenyurt Meydan arasındaki ikinci etabın yapımına Ocak 2027'de başlanmasının hedeflendiğini söyledi.",
-   "https://www.cnbce.com/haberler/istanbulun-yeni-metrosu-icin-tarih-belli-oldu-ilk-etap-2028-sonunda-aciliyor-h45086",
-   "CNBC-e"
-  ],
-  [
-   "Trafik",
-   "29 Ara",
-   "Anadolu Yakası'nda akşam trafiği %87",
-   "İBB verilerine göre mesai bitiminde Anadolu Yakası'nda trafik yoğunluğu %87'ye çıktı. D-100'ün Bostancı–Göztepe kesiminde iki yönde uzun kuyruklar oluştu, araçlar zaman zaman durma noktasına geldi.",
-   "https://www.iscihaber.net/istanbul/istanbulda-aksam-trafigi-kilitlendi-yogunluk-yuzde-87ye-ulasti/294982",
-   "İşçi Haber / İHA"
-  ],
-  [
-   "Kent",
-   "28 Ara",
-   "Esenyurt'ta yıkılan 11 katlı bina D-100'e devrildi",
-   "Mevlana Mahallesi'nde kentsel dönüşüm kapsamında özel bir firmanın kontrollü yıkımını yaptığı 11 katlı bina saat 14.00 sularında D-100 kara yoluna doğru çöktü; moloz yola saçıldı, bazı araçlar hasar gördü. Valiliğe göre ölen ya da yaralanan yok; kapanan yan yol temizlikten sonra açıldı. Olayla ilgili soruşturma başlatıldı.",
-   "https://www.aa.com.tr/tr/gundem/esenyurtta-kentsel-donusume-giren-bina-d-100-kara-yoluna-dogru-yikildi/4173567",
-   "AA"
-  ],
-  [
-   "Su",
-   "28 Ara",
-   "Baraj doluluğu %74,03'e çıktı",
-   "İSKİ'nin 28 Aralık verilerine göre İstanbul barajlarının ortalama doluluğu %74,03 oldu; 27 Aralık'taki %73,72'nin üzerinde. En yüksek seviye %88,94 ile Darlık'ta, en düşük %30,21 ile Pabuçdere'de.",
-   "https://www.cumhuriyet.com.tr/turkiye/iski-acikladi-28-aralik-2026-istanbul-baraj-doluluk-oranlari-yuzde-kac-oldu-barajlarda-son-durum-2568567",
-   "Cumhuriyet"
-  ]
- ],
- "culture": {
-  "lede": "Yılın son günlerinde (30 Aralık–3 Ocak) Müze Gazhane'nin ücretsiz Yeni Yıl Şenliği, AKM ve CRR'nin yeni yıl konserleri, Nişantaşı'ndaki ücretsiz yılbaşı kutlaması, yılbaşı pazarları ve kış etkinlikleri, Salt Galata ve Arter'de süren sergiler ve önümüzdeki günlerdeki büyük konserler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
-  "week": [
-   [
-    "Çar",
-    "30 Ara",
-    "Müze Gazhane Yeni Yıl Şenliği",
-    "Ücretsiz · 14.30–22.00 · ana sahnede Berkay · atölyeler, yılbaşı pazarı, ateş dansı",
-    "Müze Gazhane"
-   ],
-   [
-    "Çar",
-    "30 Ara",
-    "TRT İstanbul Radyosu Hafif Müzik ve Caz Orkestrası",
-    "Şef Cem Tuncer · AKM Tiyatro Salonu · 20.00 · TRT Radyo 3'te canlı",
-    "Konser"
-   ],
-   [
-    "Çar",
-    "30 Ara",
-    "CRR Caz Orkestrası Yeni Yıl Konseri",
-    "Cemal Reşit Rey Konser Salonu · 20.00",
-    "Konser"
-   ],
-   [
-    "Çar",
-    "30 Ara",
-    "Evrencan Gündüz",
-    "Tersane İstanbul Winter Town · 19.00 · ücretsiz",
-    "Konser"
-   ],
-   [
-    "30 Ara",
-    "2 Oca",
-    "AKM Yeni Yıl Konseri",
-    "İstanbul Devlet Opera ve Balesi, şef Murat Kodallı · AKM Türk Telekom Opera Salonu · 30 Aralık ve 2 Ocak 20.00",
-    "Konser"
-   ],
-   [
-    "Per",
-    "31 Ara",
-    "Nişantaşı yılbaşı kutlaması",
-    "Şişli Belediyesi · bando, DJ ve İkilem konseri (20.00) · Abdi İpekçi Meydanı · ücretsiz",
-    "Yılbaşı"
-   ],
-   [
-    "Cmt",
-    "2 Oca",
-    "Can Özhan ve Cumhuriyetin Gelecek Solistleri",
-    "AKM Türk Telekom Opera Salonu Alt Fuaye · 11.00",
-    "Konser"
-   ],
-   [
-    "Paz",
-    "3 Oca",
-    "Destanların Dansı",
-    "Yönetmen Serhat Turak · AKM · 20.00",
-    "Dans"
-   ],
-   [
-    "Paz",
-    "3 Oca",
-    "Seda Bağcan",
-    "Caddebostan Kültür Merkezi · 17.00",
-    "Konser"
-   ],
-   [
-    "31 Ara'ya",
-    "kadar",
-    "Hayatın Arka Odası",
-    "Zehra ve İrfan Korkmazlar · Galeri Selvin, Arnavutköy · Pazar kapalı",
-    "Sergi"
-   ],
-   [
-    "31 Ara'ya",
-    "kadar",
-    "Maçka Sanat Parkı kış etkinlikleri",
-    "Her gün ücretsiz konser ve DJ performansları · 14.00–21.30",
-    "Festival"
-   ],
-   [
-    "31 Ara'ya",
-    "kadar",
-    "Zorlu Center Yeni Yıl Parkı",
-    "Yılbaşı pazarı, çocuk alanları ve ücretsiz konserler · Zorlu Center, Beşiktaş",
-    "Pazar"
-   ],
-   [
-    "31 Ara'ya",
-    "kadar",
-    "Winter Together",
-    "Açık hava kış pazarı, konserler, yılbaşı gecesi DJ performansı · QNB Terminal Kadıköy · ücretsiz",
-    "Festival"
-   ],
-   [
-    "3 Oca'ya",
-    "kadar",
-    "Galataport İstanbul Yılbaşı Pazarı",
-    "Müzik, gösteri, atölye ve yemek alanları · Galataport, Beyoğlu",
-    "Pazar"
-   ],
-   [
-    "10 Oca'ya",
-    "kadar",
-    "Tersane İstanbul Winter Town",
-    "Buz pateni, canlı müzik ve kış festivali alanları · Haliç · genel alan ücretsiz, bazı etkinlikler biletli",
-    "Festival"
-   ],
-   [
-    "10 Oca'ya",
-    "kadar",
-    "Mutluluk Garanti!",
-    "24 sanatçının 34 eseri · Taksim Sanat · ücretsiz",
-    "Sergi"
-   ],
-   [
-    "16 Oca'ya",
-    "kadar",
-    "Akıl Kârı Değil",
-    "Sergi · Elgiz Müzesi, Maslak",
-    "Sergi"
-   ],
-   [
-    "30 Oca'ya",
-    "kadar",
-    "Devran",
-    "Ömer Onay'ın üçüncü kişisel sergisi · Nusret Çolpan Sanat Galerisi, Fatih · 10.00–18.00, pazar kapalı",
-    "Sergi"
-   ],
-   [
-    "31 Oca'ya",
-    "kadar",
-    "Alex Červený",
-    "Sanatçının Türkiye'deki ilk kişisel sergisi, Karşılaşmalar Atlası projesi · Zeyrek Çinili Hamam'ın altındaki Bizans sarnıcı · ücretsiz",
-    "Sergi"
-   ],
-   [
-    "7 Şub'a",
-    "kadar",
-    "Yerli Sanayi, Uluslararası İtibar",
-    "Sergi · Rahmi M. Koç Müzesi",
-    "Sergi"
-   ],
-   [
-    "12 Şub'a",
-    "kadar",
-    "Ara Güler: Küçük Macaristan",
-    "Fotoğraf sergisi · Macar Kültür Merkezi, Kağıthane",
-    "Sergi"
-   ],
-   [
-    "14 Şub'a",
-    "kadar",
-    "İşi Olmayan Giremez",
-    "Emek ve fabrika hafızası üzerine grup sergisi · Salt Galata, Bankalar Cad. 11",
-    "Salt Galata"
-   ],
-   [
-    "14 Şub'a",
-    "kadar",
-    "Arşivden çıktı: Türkiye'de Sanayi Mimarlığı",
-    "Sergi · Salt Galata · ücretsiz",
-    "Salt Galata"
-   ],
-   [
-    "28 Şub'a",
-    "kadar",
-    "Zamanın Tınıları: Rezonans",
-    "Salt Ses ve Müzik Araştırmaları dinletileri · Salt Galata",
-    "Salt Galata"
-   ],
-   [
-    "28 Şub'a",
-    "kadar",
-    "Kazlıçeşme'nin Altı Asırlık Hafızası",
-    "Sergi · Kazlıçeşme Sanat",
-    "Sergi"
-   ],
-   [
-    "14 Mar'a",
-    "kadar",
-    "Denizaşırı: Özer Kabaş ve Zamanları",
-    "Sergi · Salt Beyoğlu · ücretsiz",
-    "Salt"
-   ],
-   [
-    "28 Mar'a",
-    "kadar",
-    "Sonra yok. Sonrası şimdi.",
-    "Dünyanın sonu fikrini sorgulayan grup sergisi · Arter Galeri 3, Dolapdere",
-    "Arter"
-   ],
-   [
-    "Sürüyor",
-    "",
-    "Atlas 1/137,035999",
-    "Tayfun Erdoğmuş'un Türkiye'deki ilk kurumsal kişisel sergisi · Arter",
-    "Arter"
-   ],
-   [
-    "Sürüyor",
-    "",
-    "Gökyüzü Şekerdendi",
-    "24 sanatçılı grup sergisi · Arter",
-    "Arter"
-   ],
-   [
-    "Sürüyor",
-    "",
-    "Kora",
-    "Jawshing Arthur Liou sergisi · Arter",
-    "Arter"
-   ],
-   [
-    "Sürüyor",
-    "",
-    "Yapım Aşamasında",
-    "Koç Topluluğu'nun 100. yılı için grup sergisi, ikinci bölüm · Arter · Perşembe herkese ücretsiz",
-    "Arter"
-   ]
-  ],
-  "upcoming": [
-   [
-    "2026-12-30",
-    "Müze Gazhane Yeni Yıl Şenliği · Berkay",
-    "Müze Gazhane · ücretsiz · 14.30–22.00"
-   ],
-   [
-    "2026-12-30",
-    "Fındıkkıran · İstanbul Genç Bale Topluluğu",
-    "Kadıköy Belediyesi Süreyya Operası"
-   ],
-   [
-    "2026-12-30",
-    "Kenan Doğulu · Symphonity",
-    "Zorlu PSM Turkcell Sahnesi · 21.00"
-   ],
-   [
-    "2026-12-30",
-    "Yalın · Bir Büyülü Yeni Yıl Gecesi",
-    "Volkswagen Arena · 21.00"
-   ],
-   [
-    "2026-12-30",
-    "Nancy Ajram",
-    "Ora Arena · kapı açılışı 19.00"
-   ],
-   [
-    "2026-12-30",
-    "AKM Yeni Yıl Konseri",
-    "AKM Türk Telekom Opera Salonu · 20.00 (2 Ocak'ta tekrar)"
-   ],
-   [
-    "2027-01-02",
-    "Dedublüman",
-    "JJ Arena Ataşehir · 21.00"
-   ],
-   [
-    "2027-01-02",
-    "Cem Adrian",
-    "Jolly Joker Kartal İstMarina · 21.00"
-   ],
-   [
-    "2027-01-13",
-    "Sedat Pakay: Suretler ve Kesitler",
-    "Sergi açılışı · Salt Beyoğlu · 4 Nisan'a kadar"
-   ]
-  ]
- },
- "cinema": {
-  "lede": "Son vizyon haftasında (25 Aralık Cuma) giren film turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle; 1 Ocak Cuma dokuz yeni film (aralarında Kazım: Yarım Kalan, Werwulf ve Mürekkep) vizyona girecek. Kadıköy Sineması seansları Beyazperde'deki 30 Aralık Çarşamba programından.",
-  "films": [
-   [
-    1,
-    "Rafadan Tayfa: Gordion",
-    "İsmail Fidan · 25 Aralık",
-    "Aile, animasyon, macera · Hakan Coşar, Yağmur Sergen, Levent Kol",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
-    "Dune: Çöl Gezegeni Bölüm Üç",
-    "Denis Villeneuve · 18 Aralık",
-    "Timothée Chalamet, Zendaya, Jason Momoa",
-    "Kadıköy Sineması · 18:40"
-   ],
-   [
-    0,
-    "Avengers: Doomsday",
-    "Joe Russo, Anthony Russo · 18 Aralık",
-    "Robert Downey Jr., Chris Evans, Chris Hemsworth",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
-    "Her Defa",
-    "Sandra Wollner · 18 Aralık",
-    "Birgit Minichmayr, Tristan López, Lotte Shirin Keiling",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
-    "Düşlenen Macera",
-    "Das geträumte Abenteuer · Valeska Grisebach · 16 Aralık",
-    "Dram · Yana Radeva, Syuleyman Alilov Letifov, Stoicho Kostadinov",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
-    "Hayalet Şarkısı",
-    "Geister · Fatih Akın · 11 Aralık",
-    "Dram, fantastik, romantik · Eren M. Güvercin, Mariam Dawoud, Lama Alhalabi",
-    "Kadıköy Sineması · 14:40"
-   ],
-   [
-    0,
-    "Seni İstiyorum",
-    "I Want Your Sex · Gregg Araki · 11 Aralık",
-    "Gerilim, komedi · Olivia Wilde, Cooper Hoffman, Mason Gooding",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
-    "Günahkâr Üçlü",
-    "The Unholy Trinity · Richard Gray · 11 Aralık",
-    "Western · Pierce Brosnan, Samuel L. Jackson, Brandon Lessard",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
-    "Kadim Mavi",
-    "Emir Ziyalar · 11 Aralık",
-    "Gerilim · Umut Aksoy, Tülin Özen, Barış Kolik",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
-    "Finnik: Görünmezlik Macerası",
-    "Finnik 2 · Denis Chernov · 11 Aralık",
-    "Aile, animasyon, komedi",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
-    "Dune: Çöl Gezegeni",
-    "Dune · Denis Villeneuve",
-    "Bilimkurgu · Timothée Chalamet, Rebecca Ferguson, Oscar Isaac",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
-    "Dune: Çöl Gezegeni Bölüm İki",
-    "Dune: Part Two · Denis Villeneuve",
-    "Bilimkurgu · Timothée Chalamet, Zendaya, Rebecca Ferguson",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
-    "2 Aile Arasında",
-    "Ozan Açıktan · 4 Aralık",
-    "Aile, komedi · Engin Günaydın, Demet Evgar, Erdal Özyağcılar",
-    "Kadıköy Sineması · 12:00, 15:00, 17:50"
-   ],
-   [
-    0,
-    "Vahşi Gece 2",
-    "Violent Night 2 · Tommy Wirkola · 4 Aralık",
-    "Aksiyon, komedi · David Harbour, Kristen Bell, Jared Harris",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
-    "Karanlıkta Islık Çalanlar",
-    "Those Who Whistle After Dark · Pınar Yorgancıoğlu · 4 Aralık",
-    "Dram, komedi · Müfit Kayacan, İnci Sefa Cingöz",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
-    "Bir Arada Yalnız",
-    "Ali Vatansever · 4 Aralık",
-    "Dram · Fatih Al, Esra Kızıldoğan, Onur Gözeten",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
-    "Kanlı Oyun",
-    "Bloody Tennis · Nikias Chryssos · 4 Aralık",
-    "Fantastik, gerilim, korku · Sandra Guldberg Kampp, Elina Löwensohn",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
-    "Okyanus Çetesi: Batık Hazine",
-    "Raziye Sultan · 4 Aralık",
-    "Animasyon, macera",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
-    "Nils ve Uçan Kaz: Bulutların Ötesinde",
-    "Jason A. Reisig, Leo Lewis Liao · 4 Aralık",
-    "Animasyon, aile",
-    "Seanslar için Beyazperde"
-   ],
-   [
-    0,
-    "Hopeu",
-    "Na Hong-jin · 2 Aralık",
-    "Aksiyon, bilimkurgu, gerilim · Hwang Jung-min, Zo In-sung",
-    "Gösterimde"
-   ]
-  ],
-  "halls": [
-   [
-    "Kadıköy Sineması",
-    "Kadıköy Pasajı No:25, General Asım Gündüz Cad. · 2 salon",
+  "schema": 1,
+  "updated": "2026-12-31T07:35:00+03:00",
+  "updated_text": "31 Aralık 2026, 07:35",
+  "news": [
     [
-     "2 Aile Arasında 12:00",
-     "İdeal Koca 13:00",
-     "Hayalet Şarkısı 14:40",
-     "2 Aile Arasında 15:00",
-     "The Debut 16:30",
-     "2 Aile Arasında 17:50",
-     "Dune: Çöl Gezegeni Bölüm Üç 18:40",
-     "Birdenbire 20:45",
-     "İdeal Koca 21:30"
+      "Trafik",
+      "30 Ara",
+      "Yılbaşında dört ilçede yollar kapanıyor",
+      "İstanbul Emniyet Müdürlüğüne göre 31 Aralık'ta saat 14.00'ten itibaren Beyoğlu (İstiklal, Taksim, Sıraselviler), Şişli (Abdi İpekçi), Beşiktaş ve Kadıköy'de (Bahariye, General Asım Gündüz) bazı caddeler trafiğe kapatılıyor. 1 Ocak'taki Galata Köprüsü yürüyüşü nedeniyle köprü 31 Aralık 22.00'den itibaren kapanacak; T1 tramvayı Kabataş–Sultanahmet arasında 22.00'den sonra çalışmayacak.",
+      "https://www.sozcu.com.tr/istanbul-da-iki-gun-boyunca-trafik-degisiyor-31-aralik-ve-1-ocak-ta-bu-yollar-kapanacak-p394816",
+      "Sözcü"
     ],
-    "https://www.beyazperde.com/sinemalar/sinema-T0194/"
-   ],
-   [
-    "Moda Sahnesi / Sinema",
-    "Bahariye Cad., Kadıköy · bağımsız program",
-    [],
-    "https://www.beyazperde.com/sinemalar/bolgeye/154111/"
-   ],
-   [
-    "Paribu Cineverse Akasya",
-    "Acıbadem, Çeçen Sk. No:25, Üsküdar · 5 salon",
-    [],
-    "https://www.beyazperde.com/sinemalar/bolgeye/154111/"
-   ]
-  ]
- }
+    [
+      "Spor",
+      "30 Ara",
+      "Ediz Gürel yıldırım satrançta dünya ikincisi",
+      "WOW Kongre Merkezi'nde yapılan 2026 Dünya Yıldırım Satranç Şampiyonası'nda 18 yaşındaki milli büyükusta Ediz Gürel finale kadar yükseldi, finalde Magnus Carlsen'e kaybederek gümüş madalya aldı. Açık kategoride Carlsen, kadınlarda Çinli Zhu Jiner şampiyon oldu.",
+      "https://www.aa.com.tr/tr/spor/2026-dunya-yildirim-satranc-sampiyonasinda-milli-satrancci-ediz-gurel-ikinci-oldu/4176194",
+      "AA"
+    ],
+    [
+      "Hava",
+      "30 Ara",
+      "AKOM: Bir hafta yağış yok, sıcaklık 16°'ye çıkabilir",
+      "AKOM'un tahminine göre İstanbul'da önümüzdeki hafta yağış beklenmiyor; güneşli hava ve lodosun etkisiyle sıcaklıklar kademeli olarak mevsim normallerinin üzerine çıkıp 16°'yi bulabilir. 31 Aralık için açık ve az bulutlu, 7–14° arası bir gün öngörülüyor.",
+      "https://www.aydinlik.com.tr/haber/akom-istanbul-icin-tarih-verdi-sicakliklar-kademeli-olarak-yukselecek-606027",
+      "Aydınlık"
+    ],
+    [
+      "Ulaşım",
+      "30 Ara",
+      "1 Ocak'ta Marmaray ve havalimanı metrosu ücretsiz",
+      "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı'yla 1 Ocak 2027 Cuma günü İstanbul'da Marmaray, Sirkeci–Kazlıçeşme raylı sistemi ve Gayrettepe–İstanbul Havalimanı–Halkalı metrosu gün boyu ücretsiz olacak. Karar Başkentray ve İzmir'deki İZBAN'ı da kapsıyor.",
+      "https://www.sondakika.com/guncel/haber-1-ocak-ta-ucretsiz-tasima-karari-resmi-gazete-de-20573831/",
+      "Son Dakika / DHA"
+    ],
+    [
+      "Ulaşım",
+      "29 Ara",
+      "Esenyurt metrosunun ilk etabında tünel kazısı bitti",
+      "Mahmutbey–Bahçeşehir–Esenyurt metrosunun Mahmutbey ile Kanuni Sultan Süleyman Hastanesi arasındaki 7,4 km'lik ilk etabında iki TBM'nin açtığı 9.230 metrelik ana hat tünelleri tamamlandı; son makinenin çıkışı törenle kutlandı. İBB Başkanvekili Nuri Aslan, ilk etabın 2028 sonunda açılmasının, hastane–Esenyurt Meydan arasındaki ikinci etabın yapımına Ocak 2027'de başlanmasının hedeflendiğini söyledi.",
+      "https://www.cnbce.com/haberler/istanbulun-yeni-metrosu-icin-tarih-belli-oldu-ilk-etap-2028-sonunda-aciliyor-h45086",
+      "CNBC-e"
+    ],
+    [
+      "Trafik",
+      "29 Ara",
+      "Anadolu Yakası'nda akşam trafiği %87",
+      "İBB verilerine göre mesai bitiminde Anadolu Yakası'nda trafik yoğunluğu %87'ye çıktı. D-100'ün Bostancı–Göztepe kesiminde iki yönde uzun kuyruklar oluştu, araçlar zaman zaman durma noktasına geldi.",
+      "https://www.iscihaber.net/istanbul/istanbulda-aksam-trafigi-kilitlendi-yogunluk-yuzde-87ye-ulasti/294982",
+      "İşçi Haber / İHA"
+    ]
+  ],
+  "culture": {
+    "lede": "Yılın son günü ve yeni yılın ilk günlerinde (31 Aralık–4 Ocak) Nişantaşı'ndaki ücretsiz yılbaşı kutlaması, AKM'nin 2 Ocak yeni yıl konseri, yılbaşı pazarları ve kış etkinlikleri, Müze Gazhane'de yeni açılan Rüya Bir Teselli Uykusu sergisi, Arter'in 4 Ocak çevrimiçi turu, Salt Galata ve Arter'de süren sergiler ve önümüzdeki günlerdeki konserler. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+    "week": [
+      [
+        "Per",
+        "31 Ara",
+        "Nişantaşı yılbaşı kutlaması",
+        "Şişli Belediyesi · bando, DJ ve İkilem konseri (20.00) · Abdi İpekçi Meydanı · ücretsiz",
+        "Yılbaşı"
+      ],
+      [
+        "Cmt",
+        "2 Oca",
+        "AKM Yeni Yıl Konseri",
+        "İstanbul Devlet Opera ve Balesi, şef Murat Kodallı · AKM Türk Telekom Opera Salonu · 20.00",
+        "Konser"
+      ],
+      [
+        "Cmt",
+        "2 Oca",
+        "Can Özhan ve Cumhuriyetin Gelecek Solistleri",
+        "AKM Türk Telekom Opera Salonu Alt Fuaye · 11.00",
+        "Konser"
+      ],
+      [
+        "Paz",
+        "3 Oca",
+        "Destanların Dansı",
+        "Yönetmen Serhat Turak · AKM · 20.00",
+        "Dans"
+      ],
+      [
+        "Paz",
+        "3 Oca",
+        "Seda Bağcan",
+        "Caddebostan Kültür Merkezi · 17.00",
+        "Konser"
+      ],
+      [
+        "Pzt",
+        "4 Oca",
+        "Arter çevrimiçi rehberli tur: Şifa",
+        "Arter rehberlerinin seçtiği eserler üzerinden · 19.00–20.00 · ücretsiz, e-postayla kayıt",
+        "Arter"
+      ],
+      [
+        "31 Ara'ya",
+        "kadar",
+        "Hayatın Arka Odası",
+        "Zehra ve İrfan Korkmazlar · Galeri Selvin, Arnavutköy · Pazar kapalı",
+        "Sergi"
+      ],
+      [
+        "31 Ara'ya",
+        "kadar",
+        "Maçka Sanat Parkı kış etkinlikleri",
+        "Her gün ücretsiz konser ve DJ performansları · 14.00–21.30",
+        "Festival"
+      ],
+      [
+        "31 Ara'ya",
+        "kadar",
+        "Zorlu Center Yeni Yıl Parkı",
+        "Yılbaşı pazarı, çocuk alanları ve ücretsiz konserler · Zorlu Center, Beşiktaş",
+        "Pazar"
+      ],
+      [
+        "31 Ara'ya",
+        "kadar",
+        "Winter Together",
+        "Açık hava kış pazarı, konserler, yılbaşı gecesi DJ performansı · QNB Terminal Kadıköy · ücretsiz",
+        "Festival"
+      ],
+      [
+        "3 Oca'ya",
+        "kadar",
+        "Galataport İstanbul Yılbaşı Pazarı",
+        "Müzik, gösteri, atölye ve yemek alanları · Galataport, Beyoğlu",
+        "Pazar"
+      ],
+      [
+        "10 Oca'ya",
+        "kadar",
+        "Tersane İstanbul Winter Town",
+        "Buz pateni, canlı müzik ve kış festivali alanları · Haliç · genel alan ücretsiz, bazı etkinlikler biletli",
+        "Festival"
+      ],
+      [
+        "10 Oca'ya",
+        "kadar",
+        "Mutluluk Garanti!",
+        "24 sanatçının 34 eseri · Taksim Sanat · ücretsiz",
+        "Sergi"
+      ],
+      [
+        "16 Oca'ya",
+        "kadar",
+        "Akıl Kârı Değil",
+        "Sergi · Elgiz Müzesi, Maslak",
+        "Sergi"
+      ],
+      [
+        "30 Oca'ya",
+        "kadar",
+        "Devran",
+        "Ömer Onay'ın üçüncü kişisel sergisi · Nusret Çolpan Sanat Galerisi, Fatih · 10.00–18.00, pazar kapalı",
+        "Sergi"
+      ],
+      [
+        "31 Oca'ya",
+        "kadar",
+        "Alex Červený",
+        "Sanatçının Türkiye'deki ilk kişisel sergisi, Karşılaşmalar Atlası projesi · Zeyrek Çinili Hamam'ın altındaki Bizans sarnıcı · ücretsiz",
+        "Sergi"
+      ],
+      [
+        "7 Şub'a",
+        "kadar",
+        "Yerli Sanayi, Uluslararası İtibar",
+        "Sergi · Rahmi M. Koç Müzesi",
+        "Sergi"
+      ],
+      [
+        "12 Şub'a",
+        "kadar",
+        "Ara Güler: Küçük Macaristan",
+        "Fotoğraf sergisi · Macar Kültür Merkezi, Kağıthane",
+        "Sergi"
+      ],
+      [
+        "14 Şub'a",
+        "kadar",
+        "İşi Olmayan Giremez",
+        "Emek ve fabrika hafızası üzerine grup sergisi · Salt Galata, Bankalar Cad. 11",
+        "Salt Galata"
+      ],
+      [
+        "14 Şub'a",
+        "kadar",
+        "Arşivden çıktı: Türkiye'de Sanayi Mimarlığı",
+        "Sergi · Salt Galata · ücretsiz",
+        "Salt Galata"
+      ],
+      [
+        "28 Şub'a",
+        "kadar",
+        "Zamanın Tınıları: Rezonans",
+        "Salt Ses ve Müzik Araştırmaları dinletileri · Salt Galata",
+        "Salt Galata"
+      ],
+      [
+        "28 Şub'a",
+        "kadar",
+        "Kazlıçeşme'nin Altı Asırlık Hafızası",
+        "Sergi · Kazlıçeşme Sanat",
+        "Sergi"
+      ],
+      [
+        "14 Mar'a",
+        "kadar",
+        "Denizaşırı: Özer Kabaş ve Zamanları",
+        "Sergi · Salt Beyoğlu · ücretsiz",
+        "Salt"
+      ],
+      [
+        "28 Mar'a",
+        "kadar",
+        "Rüya Bir Teselli Uykusu",
+        "39 sanatçının 103 eseri · küratör Yasemin Bay · Müze Gazhane P Binası · ücretsiz · 10.00–18.00, pazartesi kapalı",
+        "Müze Gazhane"
+      ],
+      [
+        "28 Mar'a",
+        "kadar",
+        "Sonra yok. Sonrası şimdi.",
+        "Dünyanın sonu fikrini sorgulayan grup sergisi · Arter Galeri 3, Dolapdere",
+        "Arter"
+      ],
+      [
+        "Sürüyor",
+        "",
+        "Atlas 1/137,035999",
+        "Tayfun Erdoğmuş'un Türkiye'deki ilk kurumsal kişisel sergisi · Arter",
+        "Arter"
+      ],
+      [
+        "Sürüyor",
+        "",
+        "Gökyüzü Şekerdendi",
+        "24 sanatçılı grup sergisi · Arter",
+        "Arter"
+      ],
+      [
+        "Sürüyor",
+        "",
+        "Kora",
+        "Jawshing Arthur Liou sergisi · Arter",
+        "Arter"
+      ],
+      [
+        "Sürüyor",
+        "",
+        "Yapım Aşamasında",
+        "Koç Topluluğu'nun 100. yılı için grup sergisi, ikinci bölüm · Arter · Perşembe herkese ücretsiz",
+        "Arter"
+      ]
+    ],
+    "upcoming": [
+      [
+        "2027-01-02",
+        "AKM Yeni Yıl Konseri",
+        "AKM Türk Telekom Opera Salonu · 20.00"
+      ],
+      [
+        "2027-01-02",
+        "Dedublüman",
+        "JJ Arena Ataşehir · 21.00"
+      ],
+      [
+        "2027-01-02",
+        "Cem Adrian",
+        "Jolly Joker Kartal İstMarina · 21.00"
+      ],
+      [
+        "2027-01-04",
+        "Arter çevrimiçi rehberli tur: Şifa",
+        "Çevrimiçi · 19.00 · ücretsiz, e-postayla kayıt"
+      ],
+      [
+        "2027-01-13",
+        "Sedat Pakay: Suretler ve Kesitler",
+        "Sergi açılışı · Salt Beyoğlu · 4 Nisan'a kadar"
+      ],
+      [
+        "2027-03-04",
+        "Teoman Madra",
+        "Sergi açılışı · Salt Galata · 15 Ağustos'a kadar"
+      ]
+    ]
+  },
+  "cinema": {
+    "lede": "Son vizyon haftasında (25 Aralık Cuma) giren film turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle; yarın, 1 Ocak Cuma dokuz yeni film (aralarında Kazım: Yarım Kalan, Werwulf ve Mürekkep) vizyona girecek. Kadıköy Sineması seansları Beyazperde'deki 30 Aralık Çarşamba programından; 31 Aralık programına ulaşılamadı.",
+    "films": [
+      [
+        1,
+        "Rafadan Tayfa: Gordion",
+        "İsmail Fidan · 25 Aralık",
+        "Aile, animasyon, macera · Hakan Coşar, Yağmur Sergen, Levent Kol",
+        "Seanslar için Beyazperde"
+      ],
+      [
+        0,
+        "Dune: Çöl Gezegeni Bölüm Üç",
+        "Denis Villeneuve · 18 Aralık",
+        "Timothée Chalamet, Zendaya, Jason Momoa",
+        "Kadıköy Sineması · 18:40"
+      ],
+      [
+        0,
+        "Avengers: Doomsday",
+        "Joe Russo, Anthony Russo · 18 Aralık",
+        "Robert Downey Jr., Chris Evans, Chris Hemsworth",
+        "Seanslar için Beyazperde"
+      ],
+      [
+        0,
+        "Her Defa",
+        "Sandra Wollner · 18 Aralık",
+        "Birgit Minichmayr, Tristan López, Lotte Shirin Keiling",
+        "Seanslar için Beyazperde"
+      ],
+      [
+        0,
+        "Düşlenen Macera",
+        "Das geträumte Abenteuer · Valeska Grisebach · 16 Aralık",
+        "Dram · Yana Radeva, Syuleyman Alilov Letifov, Stoicho Kostadinov",
+        "Seanslar için Beyazperde"
+      ],
+      [
+        0,
+        "Hayalet Şarkısı",
+        "Geister · Fatih Akın · 11 Aralık",
+        "Dram, fantastik, romantik · Eren M. Güvercin, Mariam Dawoud, Lama Alhalabi",
+        "Kadıköy Sineması · 14:40"
+      ],
+      [
+        0,
+        "Seni İstiyorum",
+        "I Want Your Sex · Gregg Araki · 11 Aralık",
+        "Gerilim, komedi · Olivia Wilde, Cooper Hoffman, Mason Gooding",
+        "Seanslar için Beyazperde"
+      ],
+      [
+        0,
+        "Günahkâr Üçlü",
+        "The Unholy Trinity · Richard Gray · 11 Aralık",
+        "Western · Pierce Brosnan, Samuel L. Jackson, Brandon Lessard",
+        "Seanslar için Beyazperde"
+      ],
+      [
+        0,
+        "Kadim Mavi",
+        "Emir Ziyalar · 11 Aralık",
+        "Gerilim · Umut Aksoy, Tülin Özen, Barış Kolik",
+        "Seanslar için Beyazperde"
+      ],
+      [
+        0,
+        "Finnik: Görünmezlik Macerası",
+        "Finnik 2 · Denis Chernov · 11 Aralık",
+        "Aile, animasyon, komedi",
+        "Seanslar için Beyazperde"
+      ],
+      [
+        0,
+        "Dune: Çöl Gezegeni",
+        "Dune · Denis Villeneuve",
+        "Bilimkurgu · Timothée Chalamet, Rebecca Ferguson, Oscar Isaac",
+        "Seanslar için Beyazperde"
+      ],
+      [
+        0,
+        "Dune: Çöl Gezegeni Bölüm İki",
+        "Dune: Part Two · Denis Villeneuve",
+        "Bilimkurgu · Timothée Chalamet, Zendaya, Rebecca Ferguson",
+        "Seanslar için Beyazperde"
+      ],
+      [
+        0,
+        "2 Aile Arasında",
+        "Ozan Açıktan · 4 Aralık",
+        "Aile, komedi · Engin Günaydın, Demet Evgar, Erdal Özyağcılar",
+        "Kadıköy Sineması · 12:00, 15:00, 17:50"
+      ],
+      [
+        0,
+        "Vahşi Gece 2",
+        "Violent Night 2 · Tommy Wirkola · 4 Aralık",
+        "Aksiyon, komedi · David Harbour, Kristen Bell, Jared Harris",
+        "Seanslar için Beyazperde"
+      ],
+      [
+        0,
+        "Karanlıkta Islık Çalanlar",
+        "Those Who Whistle After Dark · Pınar Yorgancıoğlu · 4 Aralık",
+        "Dram, komedi · Müfit Kayacan, İnci Sefa Cingöz",
+        "Seanslar için Beyazperde"
+      ],
+      [
+        0,
+        "Bir Arada Yalnız",
+        "Ali Vatansever · 4 Aralık",
+        "Dram · Fatih Al, Esra Kızıldoğan, Onur Gözeten",
+        "Seanslar için Beyazperde"
+      ],
+      [
+        0,
+        "Kanlı Oyun",
+        "Bloody Tennis · Nikias Chryssos · 4 Aralık",
+        "Fantastik, gerilim, korku · Sandra Guldberg Kampp, Elina Löwensohn",
+        "Seanslar için Beyazperde"
+      ],
+      [
+        0,
+        "Okyanus Çetesi: Batık Hazine",
+        "Raziye Sultan · 4 Aralık",
+        "Animasyon, macera",
+        "Seanslar için Beyazperde"
+      ],
+      [
+        0,
+        "Nils ve Uçan Kaz: Bulutların Ötesinde",
+        "Jason A. Reisig, Leo Lewis Liao · 4 Aralık",
+        "Animasyon, aile",
+        "Seanslar için Beyazperde"
+      ]
+    ],
+    "halls": [
+      [
+        "Kadıköy Sineması",
+        "Kadıköy Pasajı No:25, General Asım Gündüz Cad. · 2 salon",
+        [
+          "2 Aile Arasında 12:00",
+          "İdeal Koca 13:00",
+          "Hayalet Şarkısı 14:40",
+          "2 Aile Arasında 15:00",
+          "The Debut 16:30",
+          "2 Aile Arasında 17:50",
+          "Dune: Çöl Gezegeni Bölüm Üç 18:40",
+          "Birdenbire 20:45",
+          "İdeal Koca 21:30"
+        ],
+        "https://www.beyazperde.com/sinemalar/sinema-T0194/"
+      ],
+      [
+        "Moda Sahnesi / Sinema",
+        "Bahariye Cad., Kadıköy · bağımsız program",
+        [],
+        "https://www.beyazperde.com/sinemalar/bolgeye/154111/"
+      ],
+      [
+        "Paribu Cineverse Akasya",
+        "Acıbadem, Çeçen Sk. No:25, Üsküdar · 5 salon",
+        [],
+        "https://www.beyazperde.com/sinemalar/bolgeye/154111/"
+      ]
+    ]
+  }
 }
