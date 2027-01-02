@@ -1,74 +1,60 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T07:35:00+03:00",
-  "updated_text": "1 Ocak 2027, 07:35",
+  "updated": "2027-01-02T07:30:00+03:00",
+  "updated_text": "2 Ocak 2027, 07:30",
   "news": [
     [
-      "Güvenlik",
-      "1 Oca",
-      "Vali Gül: Yeni yıla huzur içinde girildi",
-      "İstanbul Valisi Davut Gül, 2027'nin ilk saatlerinde Taksim Meydanı'nda yaptığı açıklamada kutlamaların sorunsuz geçtiğini söyledi ve görevdeki güvenlik ve acil durum ekiplerine teşekkür etti. Polis Taksim ve İstiklal'de sabaha kadar görevde; Gül, Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş ile Sarıyer Hamidiye Etfal Hastanesi'nde yılın ilk bebeklerinin ailelerini ziyaret etti.",
-      "https://ankahaber.net/haber/istanbul-valisi-davut-gul-den-yilbasi-gecesi-aciklamasi-guvenlik-tedbirleri-suruyor-efa9d048",
-      "ANKA"
+      "Gündem",
+      "2 Oca",
+      "İki başbakan yeni yıla İstanbul'da girdi",
+      "İtalya Başbakanı Giorgia Meloni 2026'nın son gününde Kapalıçarşı'yı resmî olmayan bir ziyaretle gezdi, esnafla sohbet edip Türk kahvesi içti ve yeni yılı İstanbul'da lise arkadaşlarıyla karşıladı. Yunanistan Başbakanı Kiryakos Miçotakis eşiyle birlikte Fener Rum Patrikhanesi'ndeki yılın ilk ayinine katıldı ve Patrik Bartholomeos ile görüştü.",
+      "https://sabah.com.tr/gundem/2027/01/02/iki-basbakan-yeni-yila-istanbulda-girdi",
+      "Sabah"
+    ],
+    [
+      "Yaşam",
+      "2 Oca",
+      "Yılın ilk bebeklerine ziyaret",
+      "Aile ve Sosyal Hizmetler Bakanı Mahinur Özdemir Göktaş ve İstanbul Valisi Davut Gül, 2027'nin ilk bebeklerinin doğduğu Sarıyer'deki Şişli Hamidiye Etfal Hastanesi'nde aileleri ziyaret etti; bebeklere altın ve hediyeler verildi.",
+      "https://www.sabah.com.tr/yasam/2027nin-ilk-bebeklerine-ziyaret-7734642",
+      "Sabah"
     ],
     [
       "Gündem",
       "1 Oca",
       "Galata Köprüsü'nde Filistin yürüyüşü",
-      "TÜGVA, Milli İrade Platformu ve İnsanlık İttifakı'nın düzenlediği Büyük Filistin Yürüyüşü 1 Ocak sabahı 08.30'da Galata Köprüsü'nde; katılımcılar önce camilerde sabah namazı kılıyor. İstanbul Liman Başkanlığına göre köprü çevresinde deniz trafiği 04.00–12.00 arasında durduruldu.",
-      "https://www.milligazete.com.tr/buyuk-filistin-yuruyusu-2027-programi-nasil-sabah-namazi-nerede-kilinacak-yuruyus-ne-zaman-baslayacak-bulusma-noktasi-neresi",
-      "Milli Gazete"
+      "Milli İrade Platformu ve İnsanlık İttifakı çağrısıyla, TÜGVA öncülüğünde düzenlenen yürüyüşe AA'nın aktardığına göre yaklaşık 670 bin kişi katıldı. Bakanlar Mahinur Özdemir Göktaş, Akın Gürlek ve Osman Aşkın Bak da köprüdeydi; TGTV Mütevelli Heyeti Başkanı Bilal Erdoğan bir konuşma yaptı.",
+      "https://www.diken.com.tr/galata-koprusunde-filistin-eylemi-670-bin-kisi-katildi/",
+      "Diken"
     ],
     [
-      "Güvenlik",
-      "31 Ara",
-      "Yılbaşı için 52 bin personel sahada",
-      "İstanbul Valiliğine göre polis, jandarma ve sahil güvenlikten 52.239 personel 1.667 noktada görevde; 8.018 kara aracı, 24 deniz aracı, 4 helikopter ve 13 dron kullanılıyor. Taksim, İstiklal, Nişantaşı, Beşiktaş ve Kadıköy'de ek önlem alındı; sekiz ilçeye ağır tonajlı araç girişi 1 Ocak 12.00'ye kadar yasak, Galata Köprüsü 31 Aralık 22.00'den beri trafiğe kapalı.",
-      "https://www.yeniasir.com.tr/yasam/2026/12/31/istanbulda-yilbasi-asayisi-52-bin-personel-sahada",
-      "Yeni Asır"
-    ],
-    [
-      "Ulaşım",
-      "31 Ara",
-      "Metro yılbaşı gecesi sabaha kadar açık, 1 Ocak'ta İstanbulkart ücretsiz",
-      "Metro İstanbul'un duyurusuna göre M1A, M1B, M2, M3, M4, M5, M6, M8 ve M9 hatları yılbaşı gecesi kesintisiz çalıştı. T1 tramvayı Kabataş–Beyazıt, T5 Eminönü–Küçükpazar arasında 23.59'dan itibaren çalışmıyor; T3'ün yerine elektrikli İETT otobüsleri hizmet veriyor. 1 Ocak'ta kişiselleştirilmiş İstanbulkart sahipleri toplu ulaşımı ücretsiz kullanabiliyor.",
-      "https://www.cnnturk.com/turkiye/istanbulda-yilbasi-gecesi-kesintisiz-ulasim-9-metro-hatti-sabaha-kadar-acik-3518078",
-      "CNN Türk / AA"
-    ],
-    [
-      "Denetim",
-      "31 Ara",
-      "Yılbaşı gecesi taksi, vale ve fahiş fiyat denetimi",
-      "Vali Davut Gül'ün açıklamasına göre ekipler gece boyunca taksi, vale ve gıda işletmelerinde hijyen ve fahiş fiyat denetimi yaptı. Gül az sayıda fiyat şikâyeti geldiğini söyledi; görevlerin 1 Ocak öğlen saatlerinde sona ermesi planlanıyor.",
-      "https://www.ankaramasasi.com.tr/haber/2238511/istanbul-da-yilbasi-gecesi-taksi-vale-ve-fahis-fiyat-denetimi",
-      "Ankara Masası / AA"
+      "Hava",
+      "1 Oca",
+      "AKOM'dan lodos uyarısı",
+      "İBB Afet Koordinasyon Merkezi'ne göre lodos ve güneşle sıcaklıklar 14–16° ile mevsim normallerinin üzerinde; güneyli rüzgâr zaman zaman kuvvetli, saatte 10–40 km. Hafta sonu kuru geçecek, 4 Ocak Pazartesi'den itibaren hafif yağmur bekleniyor.",
+      "https://www.cumhuriyet.com.tr/turkiye/akom-dan-istanbul-a-lodos-uyarisi-sicakliklar-mevsim-normallerinin-uzerinde-seyredecek-2569735",
+      "Cumhuriyet"
     ],
     [
       "Ulaşım",
-      "30 Ara",
-      "1 Ocak'ta Marmaray ve havalimanı metrosu ücretsiz",
-      "Resmi Gazete'de yayımlanan Cumhurbaşkanı Kararı'yla 1 Ocak 2027 Cuma günü İstanbul'da Marmaray, Sirkeci–Kazlıçeşme raylı sistemi ve Gayrettepe–İstanbul Havalimanı–Halkalı metrosu gün boyu ücretsiz olacak. Karar Başkentray ve İzmir'deki İZBAN'ı da kapsıyor.",
-      "https://www.sondakika.com/guncel/haber-1-ocak-ta-ucretsiz-tasima-karari-resmi-gazete-de-20573831/",
-      "Son Dakika / DHA"
+      "1 Oca",
+      "Yılın ilk gününde trafik yüzde 8'de kaldı",
+      "İBB Trafik Yoğunluk Haritası'na göre resmî tatil olan 1 Ocak'ta saat 11.00'de yoğunluk yüzde 8'di; hafta içi zirve saatlerde bu oran yüzde 80–90'a çıkıyor. Köprüler ve ana arterler neredeyse boştu, yalnızca Haliç çevresi ile Çekmeköy ve Beykoz bağlantılarında kısa süreli yoğunluk görüldü.",
+      "https://notbir.com.tr/gundem/istanbul-da-trafik-yogunlugu-1-ocak-2027-de-yuzde-8-e-dustu-yollar-bombos-kaldi",
+      "Notbir"
+    ],
+    [
+      "Altyapı",
+      "1 Oca",
+      "2 Ocak'ta 13 ilçede planlı elektrik kesintisi",
+      "BEDAŞ ve AYEDAŞ'ın planlı bakım programına göre 2 Ocak'ta Avcılar, Bağcılar, Bakırköy, Başakşehir, Beyoğlu, Esenler, Eyüpsultan, Fatih, Küçükçekmece, Sarıyer, Silivri, Sultanbeyli ve Tuzla'nın bazı sokaklarında elektrik kesilecek. Kesintiler çoğunlukla 08.00–18.00 arasında; Bakırköy Ataköy'de 2 Ocak 23.30'dan 3 Ocak 04.00'e kadar sürecek.",
+      "https://dokuzeylul.com/istanbulda-2-ocak-elektrik-kesintisi-ilce-ilce-mahalle-ve-sokak-listesi",
+      "Dokuz Eylül"
     ]
   ],
   "culture": {
-    "lede": "Yeni yılın ilk haftasında (1–7 Ocak) mevlevihane ve caz geceleri, AKM'nin 2 Ocak yeni yıl konseri, Arter'in 4 Ocak çevrimiçi turu, 7 Ocak'ta Mario Frangoulis ve BlackBox söyleşisi, Müze Gazhane'deki Rüya Bir Teselli Uykusu sergisi, Salt Galata ve Arter'de süren sergiler, kış festivalleri ve önümüzdeki haftaların konserleri. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
+    "lede": "Yeni yılın ilk haftasında (2–8 Ocak) AKM'nin 2 Ocak yeni yıl konseri, Destanların Dansı, Arter'in 4 Ocak çevrimiçi turu, Ferit Odman Quintet'le başlayan Blue Room caz serisi, 7 Ocak'ta Mario Frangoulis ve BlackBox söyleşisi, 8 Ocak'ta Aida Garifullina–Murat Karahan konseri, Sanatorium'da açılan Akşama Doğru, Müze Gazhane'deki Rüya Bir Teselli Uykusu sergisi, Salt Galata ve Arter'de süren sergiler, kış festivalleri ve önümüzdeki haftaların konserleri. + düğmesiyle hatırlatma notu ekle; not bu tarayıcıda saklanır.",
     "week": [
-      [
-        "Cum",
-        "1 Oca",
-        "Kasımpaşa Mevlevihanesi Semazen Töreni",
-        "Kasımpaşa Mevlevihanesi, Beyoğlu · 17.00",
-        "Gösteri"
-      ],
-      [
-        "Cum",
-        "1 Oca",
-        "Hakan Başar Trio",
-        "BOVA Jazz Club, Beyoğlu · 22.30",
-        "Konser"
-      ],
       [
         "Cmt",
         "2 Oca",
@@ -105,6 +91,13 @@
         "Arter"
       ],
       [
+        "Çar",
+        "6 Oca",
+        "Blue Room caz serisi: Ferit Odman Quintet",
+        "Serinin ilk konseri · Paribu Art",
+        "Konser"
+      ],
+      [
         "Per",
         "7 Oca",
         "Mario Frangoulis",
@@ -117,6 +110,13 @@
         "Tiyatro Hafızası: Tülin Özen",
         "Söyleşi, moderatör Bahar Çuhadar · İş Bankası Resim Heykel Müzesi BlackBox, Beyoğlu · 18.30",
         "Söyleşi"
+      ],
+      [
+        "Cum",
+        "8 Oca",
+        "Aida Garifullina ve Murat Karahan",
+        "İstanbul Turkcell Basketbol Gelişim Merkezi",
+        "Konser"
       ],
       [
         "3 Oca'ya",
@@ -144,6 +144,13 @@
         "kadar",
         "Akıl Kârı Değil",
         "Sergi · Elgiz Müzesi, Maslak",
+        "Sergi"
+      ],
+      [
+        "16 Oca'ya",
+        "kadar",
+        "EVİN'Salon III",
+        "Sergi · EVİN · 11.00–19.00, pazar ve pazartesi kapalı",
         "Sergi"
       ],
       [
@@ -194,6 +201,13 @@
         "Arşivden çıktı: Türkiye'de Sanayi Mimarlığı",
         "Sergi · Salt Galata · ücretsiz",
         "Salt Galata"
+      ],
+      [
+        "20 Şub'a",
+        "kadar",
+        "Akşama Doğru",
+        "Grup sergisi, 7 Ocak'ta açılıyor · Sanatorium",
+        "Sergi"
       ],
       [
         "28 Şub'a",
@@ -291,9 +305,19 @@
         "Zorlu PSM"
       ],
       [
+        "2027-01-08",
+        "Aida Garifullina ve Murat Karahan",
+        "İstanbul Turkcell Basketbol Gelişim Merkezi"
+      ],
+      [
         "2027-01-09",
         "Fırınların Saati (1968) gösterimi",
         "Kadıköy Belediyesi Sinematek/Sinemaevi · 14.00 · 241 dk, iki arayla"
+      ],
+      [
+        "2027-01-09",
+        "Operanın Hikâyesi (Figen Ayhan)",
+        "Dört haftalık opera kursu başlıyor · İş Bankası Resim Heykel Müzesi BlackBox · 12.00–15.00"
       ],
       [
         "2027-01-13",
@@ -323,14 +347,14 @@
     ]
   },
   "cinema": {
-    "lede": "Bu hafta, 1 Ocak Cuma vizyona giren dokuz film (aralarında Kazım: Yarım Kalan, Werwulf ve Mürekkep) turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle; 4 Aralık'ta girip dört haftayı dolduran filmler listeden çıkarıldı. Kadıköy Sineması seansları Beyazperde'deki 30 Aralık Çarşamba programından; güncel programa ulaşılamadı.",
+    "lede": "Bu hafta, 1 Ocak Cuma vizyona giren dokuz film (aralarında Kazım: Yarım Kalan, Werwulf ve Mürekkep) turuncu çizgiyle, son dört haftada girip hâlâ gösterimde olabilecekler gri çizgiyle. Kadıköy Sineması seansları Beyazperde'deki 1 Ocak Cuma programından; 2 Ocak programı henüz yayımlanmamıştı.",
     "films": [
       [
         1,
         "Kazım: Yarım Kalan",
         "Özcan Alper · 1 Ocak",
         "Biyografi, dram, müzik · Cem Yiğit Üzümoğlu, Şifanur Gül, Serra Arıtürk",
-        "Seanslar için Beyazperde"
+        "Kadıköy Sineması · 13:30, 15:40, 18:20, 21:10, 23:00"
       ],
       [
         1,
@@ -344,14 +368,14 @@
         "Mürekkep",
         "Ink · Danny Boyle · 1 Ocak",
         "Dram · Guy Pearce, Jack O'Connell, Claire Foy",
-        "Seanslar için Beyazperde"
+        "Kadıköy Sineması · 13:30, 21:00"
       ],
       [
         1,
         "Nazik Canavar",
         "Gentle Monster · Marie Kreutzer · 1 Ocak",
         "Dram · Léa Seydoux, Laurence Rupp, Jella Haase",
-        "Seanslar için Beyazperde"
+        "Kadıköy Sineması · 16:15"
       ],
       [
         1,
@@ -400,7 +424,7 @@
         "Dune: Çöl Gezegeni Bölüm Üç",
         "Denis Villeneuve · 18 Aralık",
         "Timothée Chalamet, Zendaya, Jason Momoa",
-        "Kadıköy Sineması · 18:40"
+        "Seanslar için Beyazperde"
       ],
       [
         0,
@@ -428,7 +452,7 @@
         "Hayalet Şarkısı",
         "Geister · Fatih Akın · 11 Aralık",
         "Dram, fantastik, romantik · Eren M. Güvercin, Mariam Dawoud, Lama Alhalabi",
-        "Kadıköy Sineması · 14:40"
+        "Seanslar için Beyazperde"
       ],
       [
         0,
@@ -478,15 +502,15 @@
         "Kadıköy Sineması",
         "Kadıköy Pasajı No:25, General Asım Gündüz Cad. · 2 salon",
         [
-          "2 Aile Arasında 12:00",
-          "İdeal Koca 13:00",
-          "Hayalet Şarkısı 14:40",
-          "2 Aile Arasında 15:00",
-          "The Debut 16:30",
-          "2 Aile Arasında 17:50",
-          "Dune: Çöl Gezegeni Bölüm Üç 18:40",
-          "Birdenbire 20:45",
-          "İdeal Koca 21:30"
+          "Mürekkep 13:30",
+          "Kazım: Yarım Kalan 13:30",
+          "Kazım: Yarım Kalan 15:40",
+          "Nazik Canavar 16:15",
+          "Kazım: Yarım Kalan 18:20",
+          "2 Aile Arasında 18:20",
+          "Mürekkep 21:00",
+          "Kazım: Yarım Kalan 21:10",
+          "Kazım: Yarım Kalan 23:00"
         ],
         "https://www.beyazperde.com/sinemalar/sinema-T0194/"
       ],
